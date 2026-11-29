@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-materiales",
  "formato": 1,
- "serie": 1795953592,
- "fecha_unix": 1795953592,
- "fecha": "2026-11-29T12:59:52+01:00",
+ "serie": 1795983171,
+ "fecha_unix": 1795983171,
+ "fecha": "2026-11-29T21:12:51+01:00",
  "clave_id": "a3d210574e6a6c7c",
  "version_productos": "2026-11-12b",
  "productos": {
@@ -315,21 +315,21 @@
   {
    "ruta": "temas/TEMA_05_OGC_Analisis_mercado_segmentacion.pdf",
    "tipo": "pdf",
-   "blob": "b/6fa6df28445aa9c17d35bed784f014bf.bin",
-   "bytes": 759592,
-   "sha256": "0a5f5c893fb0130e2b83a97d2865070a552b92604e22789be06816815eb2c081",
-   "bytes_cifrado": 759625,
-   "sha256_cifrado": "31f18a06a005c3762f499228515fbb887f91a7de4b06b6319242f22e76aa2d22",
-   "origen_sha256": "cb7c78132f0b3a9b4172d181dc8de55412baad044e650653b7c7f0beadf321eb",
+   "blob": "b/8f10efee07ef45133ca42cdca26787d6.bin",
+   "bytes": 759608,
+   "sha256": "3c31a2673081b3affe0e2fae2c9f6b14ff2f42743615f247b26e6e23a1799c49",
+   "bytes_cifrado": 759641,
+   "sha256_cifrado": "1a6c3966b8ad830628e1278889023b4706c82dacd7bd9b5d09de86bfeb80906a",
+   "origen_sha256": "ec4dfbb7835b4add9c5e50e4cd0eadd2331b6bb907ef002121510dc83d0ef07a",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 729828,
+    "xref": 729844,
     "size": 1477,
     "raiz": "1 0 R",
     "encrypt": "1476 0 R",
-    "id": "[<8468723d69acc3f83a17bf23dfa461a3><1bb0862df474d51eb70adc75b6dc852a>]",
+    "id": "[<f54cd6bbec639e94e30c0a73d7b1ad41><ab6b26486ca09f4a5b44a8ca8646159b>]",
     "formato": 1,
-    "clave": "920ad789f2cf6a9339f184d390b718b94a7a30b2a8f620a3d41a1b114f02cf5c",
+    "clave": "3ea4d064fae2ca23ceea8232710f41b6965f21e5ecd040000f27bed088b4e4b9",
     "paginas": 25,
     "logo": [
      600,
@@ -350,7 +350,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_06_OGC_Investigacion_de_mercados.pdf",
@@ -435,21 +435,21 @@
   {
    "ruta": "temas/TEMA_08_OGC_Estadistica_descriptiva_y_numeros_indices.pdf",
    "tipo": "pdf",
-   "blob": "b/e72d1a6a1fc4627562a0f788813f0446.bin",
-   "bytes": 875437,
-   "sha256": "ba35446d928559e9477b57170947bdef006471187c70b3bb0ac934c787953549",
-   "bytes_cifrado": 875470,
-   "sha256_cifrado": "9bc6491ec633f117db140de14506b1b155124aaa65b6bd4e917feb6a97319b5d",
-   "origen_sha256": "49d768e22742823e7a37cea5dddf76bc38e4f37ff446d1abf1c3f4eaf48250a4",
+   "blob": "b/7a1185e336c0484d1f6761a217abf8c6.bin",
+   "bytes": 875421,
+   "sha256": "2ed51b9b18632487c2567c409e00a0fc0efa7e7c40f07e2ed5e5a5fe5ca0efac",
+   "bytes_cifrado": 875454,
+   "sha256_cifrado": "db16ddcd8f85d053872ec6f5b1ed904492de0b7652a79d642627e14a5b5d7f76",
+   "origen_sha256": "86dc0a910a341c83e4c4350af905899d83c278c17aead554c5e9798f7ee44f75",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 841713,
+    "xref": 841697,
     "size": 1675,
     "raiz": "1 0 R",
     "encrypt": "1674 0 R",
-    "id": "[<a5510f32559f753c2f16cafbcb475e3f><c18351e61a415902c84f7cd43ae5d9c6>]",
+    "id": "[<142e6a55047b2d40e504e9ff73c91055><ab6b26486ca09f4a5b44a8ca8646159b>]",
     "formato": 1,
-    "clave": "7dda5a0fcad210171ee68d8218b5db4783386e04859a63387841bc265a01810d",
+    "clave": "fafcd6372fc20163513503d385a864362a1b2ff5346d0bed0e94e0007e14f268",
     "paginas": 21,
     "logo": [
      600,
@@ -470,26 +470,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_09_OGC_Marketing_en_la_empresa.pdf",
    "tipo": "pdf",
-   "blob": "b/01acecb91a04437696e3786d2b50b1d9.bin",
-   "bytes": 825064,
-   "sha256": "5a8b508dd24e7e333be188fe42bf84c4d3b495a5a86b88edb984895499a24262",
-   "bytes_cifrado": 825097,
-   "sha256_cifrado": "ea077b8f8624137c6283afcde3c2adad36639c644d7f01f723c216d2d3dc90b8",
-   "origen_sha256": "9c748bb00925fd1ce9b7d00432c25a9217f729181a603002d2bac6ca90267309",
+   "blob": "b/85519e7f95c34b005042be5f36e27f5f.bin",
+   "bytes": 825096,
+   "sha256": "7f7dbd971d8678b4eda45e08b4c578809a94ea9e2fe6289a47b29e903eab4760",
+   "bytes_cifrado": 825129,
+   "sha256_cifrado": "e75d3ee52914646807f1f1a9a8d2abfb9067989ba6dcd7e02bd9e33199f26613",
+   "origen_sha256": "4385a9aee04f671ea1ffc8f4fffc547c5da6bcaacc05290081bfdd8b4f2d16fd",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 795500,
+    "xref": 795532,
     "size": 1467,
     "raiz": "1 0 R",
     "encrypt": "1466 0 R",
-    "id": "[<4c18f6cbaea22cffa7ed951e1deb9862><c18351e61a415902c84f7cd43ae5d9c6>]",
+    "id": "[<94c82584fd1d427342952504439b549d><ab6b26486ca09f4a5b44a8ca8646159b>]",
     "formato": 1,
-    "clave": "0013b66d93dbe8f0d92bb36cb2a556a742a38007c9b87eb0415904b0cf9ab04f",
+    "clave": "c78cb38f159585b6ffbc693289996af6ba2e91f7e79a649a8ba31ba4aed4523c",
     "paginas": 23,
     "logo": [
      600,
@@ -510,7 +510,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_10_OGC_Politica_de_producto.pdf",
@@ -1034,21 +1034,21 @@
   {
    "ruta": "temas/TEMA_23_OGC_Empresa_empresario_formas_juridicas.pdf",
    "tipo": "pdf",
-   "blob": "b/c02bcf2b65c739757fcb3832b386a860.bin",
-   "bytes": 772528,
-   "sha256": "bc79faac6460345ced02e73fcdc2b6eb4d7b5710150640a06b52f9710ef39729",
-   "bytes_cifrado": 772561,
-   "sha256_cifrado": "855f00a786d182e4e01eaaa4103f935431cc0dfdabdc6059fddb4c2833b405bf",
-   "origen_sha256": "5a6310f123fcafd12926b9f4691e0b2716c8b443228e3f2e451f8cc201de0618",
+   "blob": "b/359e13f3c7899596eedd6274afb5d85e.bin",
+   "bytes": 772498,
+   "sha256": "3ab0db2b51cccd343613795d03ae835f539ead4a6a8048f0c90637e5f69347c9",
+   "bytes_cifrado": 772531,
+   "sha256_cifrado": "52811d0f23ccff306791e7b5ef83963e5ce2b07581bc6cbdc704e80b294b40ff",
+   "origen_sha256": "fc5293fca80a394607c3c1574dc3ecdbcd0e3fc3a8f6957b526e06a89585c690",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 749704,
-    "size": 1130,
+    "xref": 749654,
+    "size": 1131,
     "raiz": "1 0 R",
-    "encrypt": "1129 0 R",
-    "id": "[<1127a9dbdb403112a52db0a5ac2d6149><b17dca281adbb641c0b46bffd81a5f2e>]",
+    "encrypt": "1130 0 R",
+    "id": "[<8d364408bd8736b4262f70bb143375d2><ab6b26486ca09f4a5b44a8ca8646159b>]",
     "formato": 1,
-    "clave": "bfc921f0a75182b4f22849d6af0ddf94339c4c346353269302ed0d408f20094e",
+    "clave": "37fc9d856c929ebeb89e43f38b8ff9faf32ce5d14bd3ca75ce8b93d33903582d",
     "paginas": 23,
     "logo": [
      600,
@@ -1069,26 +1069,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_24_OGC_Proyecto_empresarial_viabilidad_constitucion.pdf",
    "tipo": "pdf",
-   "blob": "b/39df39a04296f5d2aaf7e199981457b5.bin",
-   "bytes": 785830,
-   "sha256": "6f5c2f6b543f3c4a56e15713df165cec53d09e10bd8cc3d129cefdb2ab8ff4d3",
-   "bytes_cifrado": 785863,
-   "sha256_cifrado": "e8f28130781e36cef7ee09189e5c6967dabd3ec119f898dd91de9856774746e1",
-   "origen_sha256": "75fec0e5b722494fde54c1d3389cd374c101464ca3fc25986a7c74c984f415fb",
+   "blob": "b/a70285e6f9092a1b8cfba77cd1b213de.bin",
+   "bytes": 786945,
+   "sha256": "8f32a7f6d68ad1f5023836b89cff6deb5844fbf5f56fc170331ca47f2639123a",
+   "bytes_cifrado": 786978,
+   "sha256_cifrado": "f95345b5d899ffa4b63d5818cffe3999fd9bd073a99315b8d8b7762982a480f6",
+   "origen_sha256": "1ac55e55c5c0a3c99e45a60ec390a011ecc991ab15a0922e4bf5b0bf96a20065",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 759466,
-    "size": 1307,
+    "xref": 760561,
+    "size": 1308,
     "raiz": "1 0 R",
-    "encrypt": "1306 0 R",
-    "id": "[<8153b33558d491b8b834e6537e117069><b17dca281adbb641c0b46bffd81a5f2e>]",
+    "encrypt": "1307 0 R",
+    "id": "[<ae68b5af3c740a17c9d46c7a5ac1406e><ab6b26486ca09f4a5b44a8ca8646159b>]",
     "formato": 1,
-    "clave": "bedb231fc09633162ba6faca3766b953e195feb519f1b9c7bff1f8a14aad3521",
+    "clave": "a2e22820fc8a389dcbfb59ab5d2006b9fb4b9f92a189bf4ea2f6f4c51e710033",
     "paginas": 22,
     "logo": [
      600,
@@ -1109,26 +1109,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_25_OGC_Gestion_recursos_humanos.pdf",
    "tipo": "pdf",
-   "blob": "b/ecec10f4997a214fa7d3c25dcbe8fd35.bin",
-   "bytes": 813626,
-   "sha256": "6c7e2e1c8820a87eb5d3b03fc4ea7dfbdd321182a7e4b1080030e3b633f5bd10",
-   "bytes_cifrado": 813659,
-   "sha256_cifrado": "e61db109464a7c29769db9d44ac81c4fecc1cc49c96c52107e4e694795b3e61a",
-   "origen_sha256": "a46408811df8309bac61b643f2a374bbf2066f555fa23942b7fa11a97df498bb",
+   "blob": "b/b8e4043287aa8dc478eecfd9a53af719.bin",
+   "bytes": 813642,
+   "sha256": "8a6f5cdd911a8c22255c58d80715e21a0f1b07e5709dee5dd6d68c4f19557539",
+   "bytes_cifrado": 813675,
+   "sha256_cifrado": "a1913b86eede18efe683c8e48077c4bd13679555460fb07bb33e3aa10b233aff",
+   "origen_sha256": "e2c01901fe008bc82fd1f2795def88c3d9ae8e23a481f0e3a27ddb494856f48c",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 787662,
+    "xref": 787678,
     "size": 1287,
     "raiz": "1 0 R",
     "encrypt": "1286 0 R",
-    "id": "[<3e1324e707b6123f8238eae38724a6de><b17dca281adbb641c0b46bffd81a5f2e>]",
+    "id": "[<aad66b6e35063d9f8b2194cab76caf1c><ab6b26486ca09f4a5b44a8ca8646159b>]",
     "formato": 1,
-    "clave": "aa980e6ddff33c4379ebd82caae36a11f100b16cee58c3f2adb3ba479d66debe",
+    "clave": "4ad36254a8234da8dae1ce0830e7f6f6c5ee62c683e7fd324a65af3b1a1fa268",
     "paginas": 24,
     "logo": [
      600,
@@ -1149,7 +1149,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_26_OGC_Impuestos_indirectos_IVA.pdf",
@@ -1314,21 +1314,21 @@
   {
    "ruta": "temas/TEMA_30_OGC_Legislacion_laboral_contrato_trabajo.pdf",
    "tipo": "pdf",
-   "blob": "b/51bedb3b93cfe084b1436eb4b332165b.bin",
-   "bytes": 782890,
-   "sha256": "ed36d9c2e243645ab6c247345e16dd0d4786f536568f77788261885c0839188a",
-   "bytes_cifrado": 782923,
-   "sha256_cifrado": "52c0519da4884cefa01821f8b12410876f8e768f71737e67f609d076475f5ce7",
-   "origen_sha256": "016c1ca43c546f711074b2e713c0dad5900b4e20f854ba7fc570bd2d9a42b39e",
+   "blob": "b/6a1b5256a48dbb825d5a62d5c879b9d4.bin",
+   "bytes": 783605,
+   "sha256": "dc2947b6543f01027896737aca17a5fabe6d35b252c094951bf79cd19b1f7dac",
+   "bytes_cifrado": 783638,
+   "sha256_cifrado": "f87bcda9b8b20a0089250273b640a5262c0235873baa669aec63dbb11a144c9c",
+   "origen_sha256": "b925bb9994de9dfe43ac75ed2ecc3506b38ec84ff3cc1e24de729f7abbb26b2d",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 761546,
-    "size": 1056,
+    "xref": 762241,
+    "size": 1057,
     "raiz": "1 0 R",
-    "encrypt": "1055 0 R",
-    "id": "[<f4df43d669b1486e8ffba7028fe367e3><251597f97a0b152977e973ec83abcad5>]",
+    "encrypt": "1056 0 R",
+    "id": "[<ae3eee505fe454bb49165e56acb38185><ab6b26486ca09f4a5b44a8ca8646159b>]",
     "formato": 1,
-    "clave": "fbf8d8dde6e416123521a9df332cd5d4a8ea160f9b00d9aab889171f7a386041",
+    "clave": "48cf8b6c4048cae183313639ed96974fea5853fa2bc99bac34fd74623d055516",
     "paginas": 23,
     "logo": [
      600,
@@ -1349,7 +1349,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_31_OGC_Sistema_Seguridad_Social.pdf",
@@ -1714,21 +1714,21 @@
   {
    "ruta": "temas/TEMA_40_OGC_Entorno_internacional_competencia.pdf",
    "tipo": "pdf",
-   "blob": "b/b8e558a112baa826b025e5645ce59a8a.bin",
-   "bytes": 755278,
-   "sha256": "43153a5a8b50600dac512828c04b1ecfea19b8b66a5907e9813ab085d7e8b3b3",
-   "bytes_cifrado": 755311,
-   "sha256_cifrado": "ebe63429eefcecc4b92dce7e5cdf3039fbdd05cabb7a6e056ab36a293ce085c8",
-   "origen_sha256": "4643e801c75d147ae45870fd7ce195e702e66c8090df066e4c4cb2ccefed9c1e",
+   "blob": "b/317ae5e995df102a7eed69242cc7350a.bin",
+   "bytes": 755419,
+   "sha256": "c4109f0c898d5a170f1d79601d32f1fca5f130e7c0797d4d2f2832e33f305bde",
+   "bytes_cifrado": 755452,
+   "sha256_cifrado": "677940e20d740a6340d93ab3e7b37a725e95ed448702948cde3941389769820c",
+   "origen_sha256": "6c90fc411400d4584e12577383c09c159c05bbd2b9bb591421c5b91bc0190b56",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 732794,
-    "size": 1113,
+    "xref": 732915,
+    "size": 1114,
     "raiz": "1 0 R",
-    "encrypt": "1112 0 R",
-    "id": "[<00ab79baa944cab570d1203139588ec9><888c31b5714c28f4468ebb5ac79ece82>]",
+    "encrypt": "1113 0 R",
+    "id": "[<805a528dc49f4bcc186b6c731fd562e2><f2c363aa55443e7d32edc97771d0b790>]",
     "formato": 1,
-    "clave": "1c5b84220586fda9c6104d1e5b6f6b773a51e1f2fa9a843fdb332c02f0e01634",
+    "clave": "d7c8c35aa30c1b294a3b76c5f89337ac4c024a5740f3d0de3c029f5acb96c460",
     "paginas": 22,
     "logo": [
      600,
@@ -1749,27 +1749,27 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_41_OGC_Organizaciones_internacionales_politica_comercial_UE.pdf",
    "tipo": "pdf",
-   "blob": "b/fd4a8877e4b83730340527b6553e6eef.bin",
-   "bytes": 770196,
-   "sha256": "5387309a8ecfa56c8b282dda6c22c5cee4f8ffc16898db465d8fb1f3493c8af6",
-   "bytes_cifrado": 770229,
-   "sha256_cifrado": "3c6bf5c775394f878198271b77468782f96acadab0f4bfa143ff075825615f4a",
-   "origen_sha256": "785381f4a32825b1b12366316d9dcf27044c7cb7640e881a23b27ee9a61c320d",
+   "blob": "b/30ea06449e01f0c352ce36236581fe7a.bin",
+   "bytes": 773310,
+   "sha256": "6fa2e82e19ecdec2915e29824cd33912582d575e3ef7d39447911d9785172c27",
+   "bytes_cifrado": 773343,
+   "sha256_cifrado": "2c251e494fa2db7d1bb4cd330af2fafba4d76020f9c413f8fc9cc4ba721b90be",
+   "origen_sha256": "ff3ec9d07efe50e9773d8fdc8472ee32bc5049049e5b57ef831d0df04bf6a10b",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 748972,
-    "size": 1050,
+    "xref": 751986,
+    "size": 1055,
     "raiz": "1 0 R",
-    "encrypt": "1049 0 R",
-    "id": "[<2c6aa4ccc2afb0a8523774bc4c9c6fe2><888c31b5714c28f4468ebb5ac79ece82>]",
+    "encrypt": "1054 0 R",
+    "id": "[<4af874db2447f5cd2010d1ee73d64b08><f2c363aa55443e7d32edc97771d0b790>]",
     "formato": 1,
-    "clave": "6ca77bc6c05194fdb6ee3dec0e6c0f440591f25b71b7f1623815eae8dbf8c89d",
-    "paginas": 22,
+    "clave": "4589b896013d8030274c2374139fc9c52a098ce253986d93ad8cd60bb987c5bb",
+    "paginas": 23,
     "logo": [
      600,
      306
@@ -1785,11 +1785,11 @@
        841.889763779528
       ],
       "rot": 0,
-      "paginas": 22
+      "paginas": 23
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_42_OGC_Investigacion_mercados_internacionales.pdf",
@@ -2114,21 +2114,21 @@
   {
    "ruta": "temas/TEMA_50_OGC_Seguro_transporte_mercancias.pdf",
    "tipo": "pdf",
-   "blob": "b/7288b9220b5804c82ccd8b40505bd2d1.bin",
-   "bytes": 776213,
-   "sha256": "fe010f08eb5a90c6536d6ee8f62fad668b6115504c47c1fa9e836ef78fb72650",
-   "bytes_cifrado": 776246,
-   "sha256_cifrado": "7cc10610b4a2303b4799db7a09f604aa402047be10b928230351cd4b09016b81",
-   "origen_sha256": "f6062918c155c5df11a547e42f452458e15fd163313305607a3780cf03d69778",
+   "blob": "b/3c2d41c85f6ad5a5f8fef9cf953c5c28.bin",
+   "bytes": 776229,
+   "sha256": "493be62027d9036bbd7231ea3e96b9908bb1169abab84715ae0149b86bb70fca",
+   "bytes_cifrado": 776262,
+   "sha256_cifrado": "2633994559b08b0cb3480289d7f4ffe816ac3a1be72eb7b26ca417f3bc942fc3",
+   "origen_sha256": "4384e35edb88786949adb876547815043374b0f87d40787b4313cfe75c6a9d5f",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 749129,
+    "xref": 749145,
     "size": 1343,
     "raiz": "1 0 R",
     "encrypt": "1342 0 R",
-    "id": "[<3adcddba824fbdc988057719ccb95961><e6b4ad9a09646922160ae303ef3ae8a7>]",
+    "id": "[<c46637ba81fa455300a9e8db1a5d295d><f2c363aa55443e7d32edc97771d0b790>]",
     "formato": 1,
-    "clave": "0b5f02ebeb352ba4acee0a468b1c1e086594a583050e4b3f482abdb8a0b5da69",
+    "clave": "ea36b2aeb7d49dbdfdc7b00f2dfbe81d017a8217b82ace1c18e46792783694d6",
     "paginas": 22,
     "logo": [
      600,
@@ -2149,26 +2149,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_51_OGC_Sistema_financiero_nacional_internacional.pdf",
    "tipo": "pdf",
-   "blob": "b/4fe755de4868eddc497ee9a06f14190d.bin",
-   "bytes": 825395,
-   "sha256": "4357ab4a959fc87a70f3d648d072863cac25a664deb7c470994deaf512dc44ce",
-   "bytes_cifrado": 825428,
-   "sha256_cifrado": "4d774e65134356b22c9dc6b46eec12b04c3879e1170a6215759085bbe08c078f",
-   "origen_sha256": "a7d31660e6961a65c7b1dfc1d8bdfc7eeba9e9f2cc1893505cdafa1246c3af96",
+   "blob": "b/5c5b180d797e1c2588da7ecf5cb6d878.bin",
+   "bytes": 825481,
+   "sha256": "764fd84ec9a51d29be10d3f7631a738dd0ddbdfa1ba57fdf423a2ee6dfd4b35c",
+   "bytes_cifrado": 825514,
+   "sha256_cifrado": "ed255b695fcdef74bf98bbebbb5053f03796b51ef7df397a08e3335ed4814e56",
+   "origen_sha256": "3c51c25bdc2d7646b95acca0f3c44ff00fa364e161f639db3522e471e828a37b",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 805031,
+    "xref": 805117,
     "size": 1007,
     "raiz": "1 0 R",
     "encrypt": "1006 0 R",
-    "id": "[<dfae5edfdcf48d6cdba358e3afec856f><11d49f2086c795225715e7bda53e2993>]",
+    "id": "[<c7626cc5bfa7294ff9e044822284166b><f2c363aa55443e7d32edc97771d0b790>]",
     "formato": 1,
-    "clave": "9641cda42d33cdd5ae0d3c4434338d9430240415d4b51acd3fc6431cad2acb0f",
+    "clave": "6c17dc627a10617646892f140d2e8550284fcff95696d31c0e7a33546ca44786",
     "paginas": 22,
     "logo": [
      600,
@@ -2189,7 +2189,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_52_OGC_Capitalizacion_actualizacion_simple.pdf",
@@ -2314,21 +2314,21 @@
   {
    "ruta": "temas/TEMA_55_OGC_Emprestitos.pdf",
    "tipo": "pdf",
-   "blob": "b/eff835ac179f345dde5459f9772b7abd.bin",
-   "bytes": 855735,
-   "sha256": "7df1287dffaeba7798f952c288502c71de1bfc2010740598d5f8af597621e58a",
-   "bytes_cifrado": 855768,
-   "sha256_cifrado": "6d1e5c3a6e2727189dad0a8a47f0847e3dadbb9c224f038371bade0d0a1dd01a",
-   "origen_sha256": "b3b0de034cbbf55941e5a20791c418008f1571c5d31b2ba8d02128bab381779e",
+   "blob": "b/54cc914736e717d69ce194ce893d1bd3.bin",
+   "bytes": 855832,
+   "sha256": "ec01cf9105aaffe893fe3ac73f5f89f617614af98aa68df83762d5e39ae672be",
+   "bytes_cifrado": 855865,
+   "sha256_cifrado": "45e02f7c62333edaf5623987af61d006e9448c28da01eec33cc39f116cfd20a7",
+   "origen_sha256": "8204051b6ecb8319b7918f3d44878ea739c43acd774ed9e7a384877aa7e1c21c",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 824731,
+    "xref": 824828,
     "size": 1539,
     "raiz": "1 0 R",
     "encrypt": "1538 0 R",
-    "id": "[<b37f4d32c571f408ae465f864fffd2e8><11d49f2086c795225715e7bda53e2993>]",
+    "id": "[<9d9d33b95e3845b17cb0e5ea28d54a66><f2c363aa55443e7d32edc97771d0b790>]",
     "formato": 1,
-    "clave": "3a036761398b1406f845221665928cd2aaa885384f0bfcf5a8d2c5e62f1805db",
+    "clave": "6ce2c262b4d809464286987ca64542a061380a66d983b7487a51708f9f15afcb",
     "paginas": 22,
     "logo": [
      600,
@@ -2349,7 +2349,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_56_OGC_Mercado_de_divisas.pdf",
@@ -2434,21 +2434,21 @@
   {
    "ruta": "temas/TEMA_58_OGC_Financiacion_comercio_internacional.pdf",
    "tipo": "pdf",
-   "blob": "b/4de0d52608931557148613212ec6c90d.bin",
-   "bytes": 824585,
-   "sha256": "e05dc9042851805190c9fc8e1371a0a559a6301e918e2e3bc715e922ebb1495c",
-   "bytes_cifrado": 824618,
-   "sha256_cifrado": "04bc2f3a7e8a15bdbdc7da23f1725e1467b9aedd257133f642e4ce6c9bb89bf0",
-   "origen_sha256": "35441b3829afaccd857adfa8c6707ba05fb36c76bac565d697f8d8407772dd0c",
+   "blob": "b/6a25acf8aeea0ccf755a4be136985949.bin",
+   "bytes": 824612,
+   "sha256": "c0d6ff9d01680cf79c5df9b625b39e9ce0b8b0ee39963ae8feb3f253efbf5355",
+   "bytes_cifrado": 824645,
+   "sha256_cifrado": "0120031207c4b1cba6f67b5f7f66c2790c19ff75a08b2c2c535f059dcfb4e5cf",
+   "origen_sha256": "06ee3e03b6149b0d632e4a020e150c271ed874996b5a1a16761fdb586885b110",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 796581,
+    "xref": 796608,
     "size": 1389,
     "raiz": "1 0 R",
     "encrypt": "1388 0 R",
-    "id": "[<b08c40019feb2caf5e755f8f913c1b82><dabd0f72c6fe6fbb48919bb6b9fc5819>]",
+    "id": "[<78cc189009fcb477a92bfc084c188aa7><f2c363aa55443e7d32edc97771d0b790>]",
     "formato": 1,
-    "clave": "d8ffd1a1ee61557ddea693df6a3adf5c939df5bf14deb358d64c70632232afd7",
+    "clave": "dfa22fec2b1276b6819c2f7255a0ed328a1c4f7c9d9484e9bc26390e0c3d66af",
     "paginas": 23,
     "logo": [
      600,
@@ -2469,7 +2469,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_59_OGC_Seguro_credito_exportacion.pdf",
@@ -2634,21 +2634,21 @@
   {
    "ruta": "temas/TEMA_63_OGC_Remesa_simple_documentaria.pdf",
    "tipo": "pdf",
-   "blob": "b/594190ffa10cd221ff244380fdbb8856.bin",
-   "bytes": 839294,
-   "sha256": "bc1ffec7f1f820d782d3f29c4b84cc5b726bbcf177ee6a6d0002966827e279d8",
-   "bytes_cifrado": 839327,
-   "sha256_cifrado": "b19052624a75a7ea471e31e8348e9816391baab5c4b8e9fee15ca6f0dab26195",
-   "origen_sha256": "4778976f7237f6b33708865b18e0355cb706b2107c5fe762ac96d5b021b00f88",
+   "blob": "b/7381481808584df1496faac46b754ba5.bin",
+   "bytes": 839387,
+   "sha256": "fec435efac524494c6f40745b2249f1a2c6f156a10cdb357091a08352e313f40",
+   "bytes_cifrado": 839420,
+   "sha256_cifrado": "f2e5d663aeba3a06dde8a835a5afdda534aefcc72c449686ac424545ad425f07",
+   "origen_sha256": "73a240098e878cf9e9df2afaf9e8ff94632a8b4885e0e567efc4ef38a21bad4d",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 812690,
+    "xref": 812783,
     "size": 1319,
     "raiz": "1 0 R",
     "encrypt": "1318 0 R",
-    "id": "[<d16002a490b3ecf545a157cfcb2de43f><6362b5ae6ccbb885c1d1e33d2027d5fc>]",
+    "id": "[<55baf8f7453a3b1bec18a0aee712e8e8><f2c363aa55443e7d32edc97771d0b790>]",
     "formato": 1,
-    "clave": "39c0560e69f8f1907b1106fe5c4665387ef0c63e73d6514af2ed07a9b2a88e1d",
+    "clave": "4e9c2e93437e812f1fef543bcbb7c0c1652f741c6a92af5585cdf2f789a49752",
     "paginas": 23,
     "logo": [
      600,
@@ -2669,7 +2669,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_64_OGC_Garantias_bancarias.pdf",
@@ -2834,21 +2834,21 @@
   {
    "ruta": "temas/TEMA_68_OGC_Centros_de_distribucion_de_cargas.pdf",
    "tipo": "pdf",
-   "blob": "b/78adad0c218172fe538db97716010006.bin",
-   "bytes": 769013,
-   "sha256": "2e499072841969cb572e4e57d2e0c0b0ffde876bfeb19d604ca9e5fd0f646219",
-   "bytes_cifrado": 769046,
-   "sha256_cifrado": "ecc8f8b0e91324539e8b5b2233afe0b5cb299687e4163dd9199d3f128d25a442",
-   "origen_sha256": "4ed5b3e881101f2c041ac8b254f7593a4016aef58f17820aea3b5c03cf9a6e29",
+   "blob": "b/bb974f71cccfbf3c5ec6e016970b999c.bin",
+   "bytes": 769823,
+   "sha256": "5ca3ebecc182cef9368f58dc5195fb3c5b57bf2505130c7901cabcc8cd531fb4",
+   "bytes_cifrado": 769856,
+   "sha256_cifrado": "71b0650801b8b40448dec7650d727841077f0ea2fbcd9487ddec13e9acf6b679",
+   "origen_sha256": "0ee799189d6d28ad74d2339cc9a3323df91e4f69f81d9fb6c50c43187ddb095f",
    "actualizado": "2026-11-29",
    "mapa": {
-    "xref": 740309,
-    "size": 1424,
+    "xref": 741099,
+    "size": 1425,
     "raiz": "1 0 R",
-    "encrypt": "1423 0 R",
-    "id": "[<46988858227171d7e0190f5da2019e81><ea2dcc24d2ffc48e468a5becc87df133>]",
+    "encrypt": "1424 0 R",
+    "id": "[<7f0ade5688dd14cc7e93c2c9bd34e10f><f2c363aa55443e7d32edc97771d0b790>]",
     "formato": 1,
-    "clave": "2008cf07bf21c09c175caa69d99c44eebd94b90d30bda87c9a43592c11b49d3f",
+    "clave": "a6b4d6ff0ca8b64bde5fdf13760cce72f46b2bac9c0d405bf721c9687be71ccf",
     "paginas": 22,
     "logo": [
      600,
@@ -2869,7 +2869,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
   },
   {
    "ruta": "temas/TEMA_69_OGC_Infraestructura_transporte_terrestre.pdf",
@@ -4628,6 +4628,216 @@
    "antes": "El tema citaba menos autores de libros en el texto y, en algunos casos, no incluía a los autores clásicos de la materia.",
    "ahora": "Cada tema cita al menos seis autores de libros en el texto (dos de ellos de los últimos cinco años) y al menos dos informes o estudios con datos, además de los autores clásicos que un tribunal espera ver.",
    "alcance": "amplio"
+  },
+  {
+   "id": "75863880198aa72e",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_05_OGC_Analisis_mercado_segmentacion.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 18",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "007ebb09682a1595",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_08_OGC_Estadistica_descriptiva_y_numeros_indices.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 16",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "052dcd33ca5b2536",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_09_OGC_Marketing_en_la_empresa.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 17",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "fba2d9104a02e660",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_23_OGC_Empresa_empresario_formas_juridicas.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 5, 12, 17, 18, 22",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "4bae91d8b9c403d1",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_24_OGC_Proyecto_empresarial_viabilidad_constitucion.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 8, 16, 17, 21",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "19b431b2a52ee5a5",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_25_OGC_Gestion_recursos_humanos.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 18",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "8bf133bdbd772646",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_30_OGC_Legislacion_laboral_contrato_trabajo.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 6, 17",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "9ec4334db414e741",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_40_OGC_Entorno_internacional_competencia.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 7, 17",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "1712c0f094e3586a",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_41_OGC_Organizaciones_internacionales_politica_comercial_UE.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 5, 11, 17, 21",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "379159d87e0f4660",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_50_OGC_Seguro_transporte_mercancias.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 17",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "b0f242292db32893",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_51_OGC_Sistema_financiero_nacional_internacional.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 4, 5, 20, 22",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "95bc0fa205e6af02",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_55_OGC_Emprestitos.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 9, 16",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "de7b10df8d429665",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_58_OGC_Financiacion_comercio_internacional.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 16",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "a59d56adce8386ac",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_63_OGC_Remesa_simple_documentaria.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 16",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "1f8b1c860f890f68",
+   "fecha": "2026-11-29",
+   "fecha_unix": 1795983171,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_68_OGC_Centros_de_distribucion_de_cargas.pdf",
+   "titulo": "",
+   "nota": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados.",
+   "ubicacion": "págs. 11, 16, 21",
+   "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
+   "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
   }
  ],
  "claves_envueltas": {
