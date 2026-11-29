@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-redes",
  "formato": 1,
- "serie": 1795968083,
- "fecha_unix": 1795968083,
- "fecha": "2026-11-29T17:01:23+01:00",
+ "serie": 1795982130,
+ "fecha_unix": 1795982130,
+ "fecha": "2026-11-29T20:55:30+01:00",
  "cuenta_ig": "preparadorogc",
  "publicaciones": [
   {
@@ -3665,6 +3665,893 @@
    "pie_ig": "Si la nota no llega, lo útil es entender por qué. La mejor decisión de esos días es no tomar ninguna grande.\n\nEn el carrusel: las primeras 24 horas, cómo pedir ver tu examen, el diagnóstico por partes, el dato de la práctica en Ceuta 2026, siete pasos para la primera semana y tres criterios para decidir.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #opositar",
    "pie_fb": "Si la nota no llega, lo útil es entender por qué. La mejor decisión de esos días es no tomar ninguna grande.\n\nEn el carrusel: las primeras 24 horas, cómo pedir ver tu examen, el diagnóstico por partes, el dato de la práctica en Ceuta 2026, siete pasos para la primera semana y tres criterios para decidir.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/que-hacer-si-no-apruebas-oposiciones-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a93&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #opositar",
    "enlace": "https://organizacionygestioncomercial.es/blog/que-hacer-si-no-apruebas-oposiciones-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a93&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A94",
+   "carpeta": "2027-07-29_empezar-siguiente-convocatoria-oposiciones-ogc",
+   "descripcion": "A94 imagen estilo Bloques (1 imagen 4:5)",
+   "fecha": "2027-08-01",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-08-01T11:30:00Z",
+   "tipo": "IMAGE",
+   "formato": "imagen",
+   "medios": [
+    {
+     "ruta": "medios/a94/imagen-7c994eee45.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 253898,
+     "sha256": "7c994eee45b538e33f37813a08fca63dc33d1e820a9e9ee6966c44edaa864bca",
+     "alt": "Imagen de Preparador OGC con la etiqueta «Estudio · Siguiente convocatoria». Cifra destacada «5 meses». de agosto a diciembre para volver a opositar sin esperar a las bases. Agosto: balance y descanso con fecha. Septiembre: un supuesto por semana. Octubre: temas del bloque más débil. Noviembre: la programación. Diciembre: primer simulacro completo y nota de referencia. Fuente: Plan orientativo del artículo. Sirve en cualquier comunidad: los 71 temas son los mismos. Pie con organizacionygestioncomercial.es y @preparadorogc.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "5 meses de agosto a diciembre para volver a opositar sin esperar a las bases.\n\n· Agosto: balance y descanso con fecha. Septiembre: un supuesto por semana.\n· Octubre: temas del bloque más débil. Noviembre: la programación.\n· Diciembre: primer simulacro completo y nota de referencia.\n\nSi vas a volver a opositar a Organización y Gestión Comercial (OGC), el mejor mes para empezar es el siguiente. El plan no depende de fechas que aún no existen, y el temario de 71 temas es el mismo en toda España.\n\nEl artículo completo está en el enlace de la biografía. Guárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #opositar",
+   "pie_fb": "5 meses de agosto a diciembre para volver a opositar sin esperar a las bases.\n\n· Agosto: balance y descanso con fecha. Septiembre: un supuesto por semana.\n· Octubre: temas del bloque más débil. Noviembre: la programación.\n· Diciembre: primer simulacro completo y nota de referencia.\n\nSi vas a volver a opositar a Organización y Gestión Comercial (OGC), el mejor mes para empezar es el siguiente. El plan no depende de fechas que aún no existen, y el temario de 71 temas es el mismo en toda España.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/empezar-siguiente-convocatoria-oposiciones-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a94&utm_content=feed\nGuárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #opositar",
+   "enlace": "https://organizacionygestioncomercial.es/blog/empezar-siguiente-convocatoria-oposiciones-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a94&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A42",
+   "carpeta": "2027-02-23_origen-preferencial-ahorro-arancelario-ejercicio-ogc",
+   "descripcion": "A42 carrusel estilo Apuntes (8 diapositivas)",
+   "fecha": "2027-08-07",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-08-07T11:30:00Z",
+   "tipo": "CAROUSEL",
+   "formato": "carrusel",
+   "medios": [
+    {
+     "ruta": "medios/a42/c01-b0adabe3ed.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 276299,
+     "sha256": "b0adabe3edf151792f0eef88d893729d0e6e9e35f9fa451c83d883318047264b",
+     "alt": "Portada. SUPUESTO RÁPIDO · TEMA 47. ¿Cuánto ahorra una declaración de origen? Un supuesto de aduanas resuelto. Regla de origen, derechos, IVA a la importación y ahorro real sobre 120.000 €",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a42/c02-039bbe69cc.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 235908,
+     "sha256": "039bbe69ccc3f16d28857bf71d59ec1718846bf0c4fc9fb12687b8d1ec553abe",
+     "alt": "«El enunciado».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a42/c03-45989b0d0b.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 250790,
+     "sha256": "45989b0d0b0f0e5a860ebc20dd27598ef72229d2f8b3dac35132b1dac24045d6",
+     "alt": "«a) ¿Es originaria?».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a42/c04-558d5fb047.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 239864,
+     "sha256": "558d5fb047c369ca1f8ac335ce1eaf463550b9e0dc343ac39d8cfd18a3372e04",
+     "alt": "«b) y c) Derechos e IVA».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a42/c05-4048e38f24.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 224846,
+     "sha256": "4048e38f2403c786e791f75e125d34b7439d2b9b199622ecbd2d6ef2e02efd8d",
+     "alt": "Cifra destacada: 9.616,80 €. de ahorro real: 9.600 € de derechos y 16,80 € de coste financiero evitado. En aduana se pagan 11.616 € menos, pero 2.016 € son IVA deducible: solo un adelanto de 60 días al 5 %.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a42/c06-fc060f19ac.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 217025,
+     "sha256": "fc060f19acfa6f2a04f131fd6a146eaa51edf4d1f6d9502893e7fa9991adca15",
+     "alt": "«Errores que penalizan».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a42/c07-d18ee0d37a.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 234293,
+     "sha256": "d18ee0d37a2cfe2f05fd9fd160316264fe0177952b964a8857bf3214227e2849",
+     "alt": "«Cómo se estudia».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a42/c08-32bc30035f.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 249253,
+     "sha256": "32bc30035fe4f9a132fa7509e67b9c27a2616277338e7163966593a07a9327d8",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «origen preferencial ejercicio» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "Una importadora compra componentes a un país con acuerdo preferencial con la UE. ¿Puede entrar con el derecho reducido y cuánto se ahorra de verdad? Origen, valor en aduana, arancel e IVA, en cadena.\n\nEn el carrusel: el enunciado, la regla de origen (41,7 % de materiales sin origen), los derechos y el IVA con y sin preferencia, el ahorro real de 9.616,80 €, los errores que penalizan y cómo se estudian los temas 46, 47 y 48.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #aduanas",
+   "pie_fb": "Una importadora compra componentes a un país con acuerdo preferencial con la UE. ¿Puede entrar con el derecho reducido y cuánto se ahorra de verdad? Origen, valor en aduana, arancel e IVA, en cadena.\n\nEn el carrusel: el enunciado, la regla de origen (41,7 % de materiales sin origen), los derechos y el IVA con y sin preferencia, el ahorro real de 9.616,80 €, los errores que penalizan y cómo se estudian los temas 46, 47 y 48.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/origen-preferencial-ahorro-arancelario-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a42&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #aduanas",
+   "enlace": "https://organizacionygestioncomercial.es/blog/origen-preferencial-ahorro-arancelario-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a42&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A44",
+   "carpeta": "2027-03-01_seguro-credito-exportacion-ejercicio-ogc",
+   "descripcion": "A44 vídeo estilo Fichas (4:5, 12 s, con música)",
+   "fecha": "2027-08-13",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-08-13T11:30:00Z",
+   "tipo": "REELS",
+   "formato": "video",
+   "medios": [
+    {
+     "ruta": "medios/a44/video-02278be9e2.mp4",
+     "tipo": "video/mp4",
+     "bytes": 2093783,
+     "sha256": "02278be9e2488d728dc3c1085f407efab82dab718868fa3bc74edba68bcc0769",
+     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC. Portada. Supuesto rápido · Tema 59. Un cliente te deja a deber 85.000 € y tienes seguro: ¿cuánto cobras?. Prima, límite de crédito e indemnización (póliza supuesta) Cifra destacada: 3.600 € Prima. El 0,30 % de 1.200.000 € de ventas previstas. Cifra destacada: 54.000 € Indemnización. El 90 % del límite de crédito (60.000 €), no de la factura. Cifra destacada: 34.600 € Pérdida. 31.000 € sin cubrir más la prima. Sin seguro, 85.000 €. Recuadro «La trampa»: El límite de crédito manda. Pide ampliarlo antes de enviar el pedido. Riesgos no negociables: el Estado, a través de CESCE (Ley 8/2014). Cierre: el desarrollo completo, en el blog; busca «seguro de crédito a la exportación ejercicio» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350,
+     "segundos": 11.93
+    }
+   ],
+   "pie_ig": "Un cliente te deja a deber 85.000 € y tienes seguro: ¿cuánto cobras?\n\n1) Prima: 3.600 €. 2) Indemnización: 54.000 €. 3) Pérdida: 34.600 €.\n\nLa trampa: el límite de crédito manda. Pide ampliarlo antes de enviar el pedido.\n\nLa explicación completa, en el blog (enlace en la biografía). Busca «seguro de crédito a la exportación ejercicio».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #exportacion",
+   "pie_fb": "Un cliente te deja a deber 85.000 € y tienes seguro: ¿cuánto cobras?\n\n1) Prima: 3.600 €. 2) Indemnización: 54.000 €. 3) Pérdida: 34.600 €.\n\nLa trampa: el límite de crédito manda. Pide ampliarlo antes de enviar el pedido.\n\nLa explicación completa, en el blog: https://organizacionygestioncomercial.es/blog/seguro-credito-exportacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a44&utm_content=feed\nBusca «seguro de crédito a la exportación ejercicio».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #exportacion",
+   "enlace": "https://organizacionygestioncomercial.es/blog/seguro-credito-exportacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a44&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A45",
+   "carpeta": "2027-03-04_forfaiting-factoring-exportacion-ejercicio-ogc",
+   "descripcion": "A45 carrusel estilo Titular (8 diapositivas)",
+   "fecha": "2027-08-19",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-08-19T11:30:00Z",
+   "tipo": "CAROUSEL",
+   "formato": "carrusel",
+   "medios": [
+    {
+     "ruta": "medios/a45/c01-9603c07bf4.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 205886,
+     "sha256": "9603c07bf47ce48bab547a2b744ce95e558a6f115d0689f639d49e88e3e29394",
+     "alt": "Portada. SUPUESTO RÁPIDO · TEMA 58. Forfaiting o factoring: cuánto cuesta cobrar hoy una venta a plazo. Cuatro letras de 50.000 € y una factura de 100.000 €, resueltas",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a45/c02-0112633953.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 156676,
+     "sha256": "01126339532030b514676fdd8427376c0613df24493488639111fe8690589619",
+     "alt": "«El enunciado».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a45/c03-da1d6ac01c.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 132724,
+     "sha256": "da1d6ac01cc35cab6096cb12629c815854d3af93ccab627cedc9950a056b2823",
+     "alt": "«a) Las cuatro letras».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a45/c04-1584adec13.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 153654,
+     "sha256": "1584adec13381f7409b1ee3d8d981c9095647c0c5c9462b54d69bb186a3fc3db",
+     "alt": "Cifra destacada: 187.628,62 € neto del forfaiting. cobra al contado por las cuatro letras, tras 166,67 € de comisión de compromiso. Coste: 12.371,38 €, el 6,2 % del nominal. Coste anual equivalente (la TIR de los flujos): 5,28 %.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a45/c05-04b38fefdc.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 130373,
+     "sha256": "04b38fefdcf7832471639000d23bbe1d93db90f7ad275468a403eb79f7899a3d",
+     "alt": "«b) El factoring».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a45/c06-2848830d9e.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 199969,
+     "sha256": "2848830d9e03364f9b8ffd08d958f7119104eafadba441b5210b84ceac564801",
+     "alt": "Comparativa Forfaiting frente a Factoring. Plazo: Letras hasta dos años / Factura a 90 días. Riesgo: El del banco avalista / El del deudor de la factura. Qué paga la comisión: La financiación / Gestión del cobro y cobertura de insolvencia. Contratación: Operación a operación / Contrato marco.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a45/c07-e39bae4b73.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 131419,
+     "sha256": "e39bae4b73686b04c4a63648d376adea4b54ac45c0db8ba7eea84c6489fd812a",
+     "alt": "«Errores que penalizan».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a45/c08-71c0a2c5f0.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 191024,
+     "sha256": "71c0a2c5f0175590fb96eaa7608f9e2b1c59ded8317908687b6f1e65c3a2769b",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «forfaiting factoring ejercicio» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "Cuando un exportador vende a plazo, puede vender la financiación al banco. En el supuesto de OGC aparecen dos fórmulas con nombres parecidos y condiciones muy distintas: el forfaiting y el factoring.\n\nEn el carrusel: el enunciado, el descuento de las cuatro letras, lo que se cobra al contado (187.628,62 €), el coste del factoring (7,8 % sobre el anticipo), por qué no se comparan solo por el porcentaje y los errores que penalizan.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #financiacion",
+   "pie_fb": "Cuando un exportador vende a plazo, puede vender la financiación al banco. En el supuesto de OGC aparecen dos fórmulas con nombres parecidos y condiciones muy distintas: el forfaiting y el factoring.\n\nEn el carrusel: el enunciado, el descuento de las cuatro letras, lo que se cobra al contado (187.628,62 €), el coste del factoring (7,8 % sobre el anticipo), por qué no se comparan solo por el porcentaje y los errores que penalizan.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/forfaiting-factoring-exportacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a45&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #financiacion",
+   "enlace": "https://organizacionygestioncomercial.es/blog/forfaiting-factoring-exportacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a45&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A50",
+   "carpeta": "2027-03-19_balanza-comercial-tasa-cobertura-ejercicio-ogc",
+   "descripcion": "A50 carrusel estilo Noche (8 diapositivas)",
+   "fecha": "2027-08-25",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-08-25T11:30:00Z",
+   "tipo": "CAROUSEL",
+   "formato": "carrusel",
+   "medios": [
+    {
+     "ruta": "medios/a50/c01-180cb1f700.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 202715,
+     "sha256": "180cb1f700a8e66546c94bac6480f8629f6ac5203cc495e1ffa23527996baa42",
+     "alt": "Portada. SUPUESTO RÁPIDO · COMERCIO EXTERIOR. Saldo, tasa de cobertura y grado de apertura: un supuesto resuelto. Tres años de datos ficticios, la interpretación y un objetivo para 2027",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a50/c02-10e16d39fe.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 141562,
+     "sha256": "10e16d39fe0722a197895255e8298c6df1696e63311a18d5d867ae3fbe8d9761",
+     "alt": "«Las tres fórmulas».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a50/c03-dd215b7015.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 161910,
+     "sha256": "dd215b7015519590793d68f9b3cb08645ba55c0c25d2b01376a42f50b49b53ae",
+     "alt": "«Los resultados (millones de euros)».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a50/c04-2d5345e6d8.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 147193,
+     "sha256": "2d5345e6d8f61a608795409a6653bfac2a4b750c56505fbafd105fd119e5f142",
+     "alt": "Cifra destacada: 88,80 %. de tasa de cobertura en 2026: dos puntos más que en 2024. Las exportaciones crecen más que las importaciones (2,25 % frente a 1,05 % en 2026) y el déficit baja de 4.900 a 4.300 millones.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a50/c05-af3e43757a.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 153984,
+     "sha256": "af3e43757aa75a48cc45c12752bf6d28fadebeacb6f8c188acae671b42717a63",
+     "alt": "«c) La interpretación».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a50/c06-098dbb3457.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 147862,
+     "sha256": "098dbb34570ea324c2998964901ded0c27a2a91e657ad88439849ad1a03c3b89",
+     "alt": "«d) Un objetivo del 90 % en 2027».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a50/c07-097eb75e54.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 130868,
+     "sha256": "097eb75e547443f8ea8191c10f3b797ba5defecdcc8b7777703ec29541bf8293",
+     "alt": "«Errores que penalizan».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a50/c08-38aba13636.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 180641,
+     "sha256": "38aba136360e6a68c0a200d3da5675f2fb99209633c2d91d78c83cb7bce4a587",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «tasa de cobertura ejercicio» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "Los datos de comercio exterior de un país se resumen con tres indicadores: el saldo, la tasa de cobertura y el grado de apertura. En el supuesto de OGC se calculan y, sobre todo, se interpretan.\n\nEn el carrusel: las tres fórmulas, los resultados de tres años con datos ficticios, la tasa de cobertura del 88,80 %, la interpretación (y la trampa de la balanza de pagos), el objetivo del 90 % para 2027 y los errores que penalizan.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #comercioexterior",
+   "pie_fb": "Los datos de comercio exterior de un país se resumen con tres indicadores: el saldo, la tasa de cobertura y el grado de apertura. En el supuesto de OGC se calculan y, sobre todo, se interpretan.\n\nEn el carrusel: las tres fórmulas, los resultados de tres años con datos ficticios, la tasa de cobertura del 88,80 %, la interpretación (y la trampa de la balanza de pagos), el objetivo del 90 % para 2027 y los errores que penalizan.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/balanza-comercial-tasa-cobertura-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a50&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #comercioexterior",
+   "enlace": "https://organizacionygestioncomercial.es/blog/balanza-comercial-tasa-cobertura-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a50&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A51",
+   "carpeta": "2027-03-22_ratios-liquidez-endeudamiento-ejercicio-ogc",
+   "descripcion": "A51 imagen estilo Fichas (1 imagen 4:5)",
+   "fecha": "2027-08-31",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-08-31T11:30:00Z",
+   "tipo": "IMAGE",
+   "formato": "imagen",
+   "medios": [
+    {
+     "ruta": "medios/a51/imagen-8a54d2c3be.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 259378,
+     "sha256": "8a54d2c3be716b236bc892db7f38fb6552b9d43287ea831761b82daecdb059c6",
+     "alt": "Imagen de Preparador OGC con la etiqueta «Supuesto rápido · Tema 29». Cifra destacada «0,90». de prueba ácida, aunque el circulante sea de 1,80. El 50 % del activo corriente son existencias: sin venderlas, no cubre la deuda a corto. Endeudamiento: 58,33 %. Garantía: 1,71. Cobertura de intereses: 5 veces. Diagnóstico: solvente, pero depende del stock. Dato, interpretación y medida. Fuente: Ejercicio con datos supuestos: balance de 360.000 €, BAII de 42.000 € y 8.400 € de gastos financieros. Pie con organizacionygestioncomercial.es y @preparadorogc.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "0,90 de prueba ácida, aunque el circulante sea de 1,80.\n\n· El 50 % del activo corriente son existencias: sin venderlas, no cubre la deuda a corto.\n· Endeudamiento: 58,33 %. Garantía: 1,71. Cobertura de intereses: 5 veces.\n· Diagnóstico: solvente, pero depende del stock. Dato, interpretación y medida.\n\n«Analiza la situación financiera de la empresa» aparece en la parte práctica casi siempre detrás de un balance. Puntúa la elección de las ratios, el cálculo y, sobre todo, la lectura: una ratio sin interpretación no suma.\n\nEl artículo completo está en el enlace de la biografía. Guárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #analisisfinanciero",
+   "pie_fb": "0,90 de prueba ácida, aunque el circulante sea de 1,80.\n\n· El 50 % del activo corriente son existencias: sin venderlas, no cubre la deuda a corto.\n· Endeudamiento: 58,33 %. Garantía: 1,71. Cobertura de intereses: 5 veces.\n· Diagnóstico: solvente, pero depende del stock. Dato, interpretación y medida.\n\n«Analiza la situación financiera de la empresa» aparece en la parte práctica casi siempre detrás de un balance. Puntúa la elección de las ratios, el cálculo y, sobre todo, la lectura: una ratio sin interpretación no suma.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/ratios-liquidez-endeudamiento-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a51&utm_content=feed\nGuárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #analisisfinanciero",
+   "enlace": "https://organizacionygestioncomercial.es/blog/ratios-liquidez-endeudamiento-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a51&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A52",
+   "carpeta": "2027-03-25_van-tir-plazo-recuperacion-ejercicio-ogc",
+   "descripcion": "A52 vídeo estilo Infografía (4:5, 12 s, con música)",
+   "fecha": "2027-09-06",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-09-06T11:30:00Z",
+   "tipo": "REELS",
+   "formato": "video",
+   "medios": [
+    {
+     "ruta": "medios/a52/video-a6a3e4932e.mp4",
+     "tipo": "video/mp4",
+     "bytes": 1550000,
+     "sha256": "a6a3e4932e40952b2329561236086bc613528210935509665bc4226777dac8ef",
+     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC. Portada. Supuesto rápido · Tema 53. Una inversión de 45.000 €: ¿le conviene a la empresa?. VAN, TIR y plazo de recuperación, con un coste de capital del 6 % Cifra destacada: 9.144,79 € VAN. Positivo: devuelve el capital, paga el 6 % y crea valor. Cifra destacada: 13,35 % TIR. Supera el 6 %: el proyecto aguanta hasta ese coste de capital. Cifra destacada: 3,31 años Recuperación. Con los flujos descontados, 3,84: siempre más que el simple. Recuadro «Lo que completa la respuesta»: Comprobar el dato más débil. Sin el último flujo, el VAN sigue en 1.672,21 €. Si el VAN y la TIR eligen proyectos distintos, manda el VAN. Cierre: el desarrollo completo, en el blog; busca «VAN TIR ejercicio resuelto» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350,
+     "segundos": 11.93
+    }
+   ],
+   "pie_ig": "Una inversión de 45.000 €: ¿le conviene a la empresa?\n\n1) VAN: 9.144,79 €. 2) TIR: 13,35 %. 3) Recuperación: 3,31 años.\n\nLo que completa la respuesta: comprobar el dato más débil. Sin el último flujo, el VAN sigue en 1.672,21 €.\n\nLa explicación completa, en el blog (enlace en la biografía). Busca «VAN TIR ejercicio resuelto».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #finanzas",
+   "pie_fb": "Una inversión de 45.000 €: ¿le conviene a la empresa?\n\n1) VAN: 9.144,79 €. 2) TIR: 13,35 %. 3) Recuperación: 3,31 años.\n\nLo que completa la respuesta: comprobar el dato más débil. Sin el último flujo, el VAN sigue en 1.672,21 €.\n\nLa explicación completa, en el blog: https://organizacionygestioncomercial.es/blog/van-tir-plazo-recuperacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a52&utm_content=feed\nBusca «VAN TIR ejercicio resuelto».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #finanzas",
+   "enlace": "https://organizacionygestioncomercial.es/blog/van-tir-plazo-recuperacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a52&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A54",
+   "carpeta": "2027-03-31_amortizacion-inmovilizado-ejercicio-ogc",
+   "descripcion": "A54 imagen estilo Apuntes (1 imagen 4:5)",
+   "fecha": "2027-09-12",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-09-12T11:30:00Z",
+   "tipo": "IMAGE",
+   "formato": "imagen",
+   "medios": [
+    {
+     "ruta": "medios/a54/imagen-e0a8bdd155.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 343287,
+     "sha256": "e0a8bdd155ff9e7eceb16aff9f1fb71bc1bb5e32d18c75f344086dfab78e47e6",
+     "alt": "Imagen de Preparador OGC con la etiqueta «Supuesto rápido · Amortización». Cifra destacada «8.165,91 €». de cuota el primer año con porcentaje constante; con el método lineal, 4.200 €. Equipo de 24.000 €, 5 años y 3.000 € de valor residual. Tipo constante: 34,02 %. Suma de dígitos: 7.000 € el año 1 y 1.400 € el año 5. Los tres métodos suman 21.000 €. Mobiliario comprado el 1/4: contable 3.600 €, máximo fiscal 1.800 €: ajuste positivo de 1.800 €. Fuente: Ejercicio con datos supuestos. Coeficientes máximos: tabla del art. 12.1 de la Ley 27/2014. Pie con organizacionygestioncomercial.es y @preparadorogc.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "8.165,91 € de cuota el primer año con porcentaje constante; con el método lineal, 4.200 €.\n\n· Equipo de 24.000 €, 5 años y 3.000 € de valor residual. Tipo constante: 34,02 %.\n· Suma de dígitos: 7.000 € el año 1 y 1.400 € el año 5. Los tres métodos suman 21.000 €.\n· Mobiliario comprado el 1/4: contable 3.600 €, máximo fiscal 1.800 €: ajuste positivo de 1.800 €.\n\nLa amortización aparece en el supuesto de dos formas: como cálculo (la cuota de cada año con un método) y como criterio (por qué la contable y la fiscal no coinciden).\n\nEl artículo completo está en el enlace de la biografía. Guárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #contabilidad",
+   "pie_fb": "8.165,91 € de cuota el primer año con porcentaje constante; con el método lineal, 4.200 €.\n\n· Equipo de 24.000 €, 5 años y 3.000 € de valor residual. Tipo constante: 34,02 %.\n· Suma de dígitos: 7.000 € el año 1 y 1.400 € el año 5. Los tres métodos suman 21.000 €.\n· Mobiliario comprado el 1/4: contable 3.600 €, máximo fiscal 1.800 €: ajuste positivo de 1.800 €.\n\nLa amortización aparece en el supuesto de dos formas: como cálculo (la cuota de cada año con un método) y como criterio (por qué la contable y la fiscal no coinciden).\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/amortizacion-inmovilizado-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a54&utm_content=feed\nGuárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #contabilidad",
+   "enlace": "https://organizacionygestioncomercial.es/blog/amortizacion-inmovilizado-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a54&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A57",
+   "carpeta": "2027-04-09_descuento-pronto-pago-coste-financiero-ejercicio-ogc",
+   "descripcion": "A57 carrusel estilo Fichas (8 diapositivas)",
+   "fecha": "2027-09-18",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-09-18T11:30:00Z",
+   "tipo": "CAROUSEL",
+   "formato": "carrusel",
+   "medios": [
+    {
+     "ruta": "medios/a57/c01-d00ef2384b.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 214627,
+     "sha256": "d00ef2384bafa05b7bb3776b235e366d863d4e7e5d84857ba6bf9d266df27aef",
+     "alt": "Portada. SUPUESTO RÁPIDO · FINANZAS. «2/10 neto 30»: renunciar a ese 2 % cuesta más del 37 % anual. Pronto pago sobre 18.000 €, con el banco al 6 %",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a57/c02-45cbf60895.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 171425,
+     "sha256": "45cbf608956ac761fafdb809296563ea22015469672dad0461edc03e0e621e64",
+     "alt": "«El enunciado».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a57/c03-c0235acd2e.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 198564,
+     "sha256": "c0235acd2e128743abec043fdad1b361e41f3e444dc091e256b995c306b6c265",
+     "alt": "«b) El coste de no pagar antes».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a57/c04-fa22ff0314.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 175418,
+     "sha256": "fa22ff0314c666045389860f9c4a6b776e6c14f25454e960ba24281b7bf9210d",
+     "alt": "Cifra destacada: 302,01 €. de ahorro neto si pide prestado al 6 % para pagar el día 10. 360 € de descuento menos 57,99 € de intereses. Compensa porque el coste implícito (37-45 %) supera el 6 % del banco.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a57/c05-ac8dea7450.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 189006,
+     "sha256": "ac8dea7450c480234a078edf8bc7017c9728a5b6c2ebe8949733b3a820d2dadf",
+     "alt": "«d) ¿Pesa más el descuento o los días?».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a57/c06-227d72ed17.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 166972,
+     "sha256": "227d72ed17070abd91f7a3de809c84fa9123b35fb9415b8f6ceee73fccb3d1c9",
+     "alt": "«El límite legal».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a57/c07-b2b9c6e31c.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 164735,
+     "sha256": "b2b9c6e31c96cb0352e7069c7a87e04e646630c6cad07d1d5c5807db2804b75a",
+     "alt": "«Errores frecuentes».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a57/c08-554bf09d4c.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 225536,
+     "sha256": "554bf09d4c56b7106e8827927df52491404aad2f67bb7074465a3b588dfa7ec6",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «descuento por pronto pago ejercicio» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "«2/10 neto 30» parece una oferta inocente: un 2 % menos si pagas en 10 días. Pero renunciar a ese 2 % por esperar 20 días cuesta, en términos anuales, entre un 37 % y un 45 %.\n\nEn el carrusel: el enunciado, el coste anual de no pagar antes (37,24 % nominal y 44,59 % efectivo), el ahorro neto de 302,01 € pidiendo prestado al 6 %, la comparación de tres condiciones, el límite legal de la Ley 3/2004 y los errores frecuentes.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #finanzas",
+   "pie_fb": "«2/10 neto 30» parece una oferta inocente: un 2 % menos si pagas en 10 días. Pero renunciar a ese 2 % por esperar 20 días cuesta, en términos anuales, entre un 37 % y un 45 %.\n\nEn el carrusel: el enunciado, el coste anual de no pagar antes (37,24 % nominal y 44,59 % efectivo), el ahorro neto de 302,01 € pidiendo prestado al 6 %, la comparación de tres condiciones, el límite legal de la Ley 3/2004 y los errores frecuentes.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/descuento-pronto-pago-coste-financiero-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a57&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #finanzas",
+   "enlace": "https://organizacionygestioncomercial.es/blog/descuento-pronto-pago-coste-financiero-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a57&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A58",
+   "carpeta": "2027-04-12_rentabilidad-economica-financiera-apalancamiento-ejercicio-ogc",
+   "descripcion": "A58 imagen estilo Infografía (1 imagen 4:5)",
+   "fecha": "2027-09-21",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-09-21T11:30:00Z",
+   "tipo": "IMAGE",
+   "formato": "imagen",
+   "medios": [
+    {
+     "ruta": "medios/a58/imagen-345c5e9012.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 238338,
+     "sha256": "345c5e901265185181afeb794262827ea72c1d3245135691c71813e363e289f0",
+     "alt": "Imagen de Preparador OGC con la etiqueta «Supuesto rápido · Rentabilidad». Cifra destacada «15,75 %». de ROE con un ROA del 12 %: la deuda trabaja a favor de los socios. ROA = 96.000 / 800.000 = 12 %: margen del 8 % por una rotación de 1,5. La deuda cuesta un 3 %: cada euro prestado rinde 9 puntos más de lo que cuesta. Si el ROA cae al 2 %, el ROE baja al 0,75 % con deuda y al 1,50 % sin ella. Fuente: Ejercicio con datos supuestos: activo de 800.000 €, mitad deuda, e impuesto simplificado del 25 %. Pie con organizacionygestioncomercial.es y @preparadorogc.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "15,75 % de ROE con un ROA del 12 %: la deuda trabaja a favor de los socios.\n\n· ROA = 96.000 / 800.000 = 12 %: margen del 8 % por una rotación de 1,5.\n· La deuda cuesta un 3 %: cada euro prestado rinde 9 puntos más de lo que cuesta.\n· Si el ROA cae al 2 %, el ROE baja al 0,75 % con deuda y al 1,50 % sin ella.\n\nDespués de la liquidez, el tribunal pregunta por la rentabilidad: cuánto gana la empresa sobre lo que invierte (ROA) y cuánto ganan sus propietarios sobre lo que han puesto (ROE). La distancia entre las dos es el apalancamiento.\n\nEl artículo completo está en el enlace de la biografía. Guárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #rentabilidad",
+   "pie_fb": "15,75 % de ROE con un ROA del 12 %: la deuda trabaja a favor de los socios.\n\n· ROA = 96.000 / 800.000 = 12 %: margen del 8 % por una rotación de 1,5.\n· La deuda cuesta un 3 %: cada euro prestado rinde 9 puntos más de lo que cuesta.\n· Si el ROA cae al 2 %, el ROE baja al 0,75 % con deuda y al 1,50 % sin ella.\n\nDespués de la liquidez, el tribunal pregunta por la rentabilidad: cuánto gana la empresa sobre lo que invierte (ROA) y cuánto ganan sus propietarios sobre lo que han puesto (ROE). La distancia entre las dos es el apalancamiento.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/rentabilidad-economica-financiera-apalancamiento-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a58&utm_content=feed\nGuárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #rentabilidad",
+   "enlace": "https://organizacionygestioncomercial.es/blog/rentabilidad-economica-financiera-apalancamiento-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a58&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A60",
+   "carpeta": "2027-04-18_renta-constante-plan-ahorro-ejercicio-ogc",
+   "descripcion": "A60 carrusel estilo Apuntes (8 diapositivas)",
+   "fecha": "2027-09-24",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-09-24T11:30:00Z",
+   "tipo": "CAROUSEL",
+   "formato": "carrusel",
+   "medios": [
+    {
+     "ruta": "medios/a60/c01-506a69d4f6.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 247105,
+     "sha256": "506a69d4f6c1584638aa77b3ee01352aad138ac1d99d1ffde786a7164e404834",
+     "alt": "Portada. SUPUESTO RÁPIDO · TEMA 53. 30.000 € en cuatro años: la cuota mensual, paso a paso. Renta pospagable y prepagable, saldo intermedio y valor actual",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a60/c02-c7dd808027.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 209445,
+     "sha256": "c7dd8080279f253bc440875e37813b0107e88ab2333814adf6b820b6095a1942",
+     "alt": "«El enunciado».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a60/c03-80779a08c6.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 217468,
+     "sha256": "80779a08c60b7d44ec71bfad425beeda60cc45631160450a53e4e841392831ca",
+     "alt": "«a) El tipo mensual equivalente».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a60/c04-b936fb5abd.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 219607,
+     "sha256": "b936fb5abd7c9fc09aa6e8b79dc70837694edbb8c9f078e2a08901c4e6e8a438",
+     "alt": "«b) y c) La cuota».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a60/c05-0b5d87ba26.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 214138,
+     "sha256": "0b5d87ba26ada3e5279476c16b13cdee47e0169494e653995df5187e07a199d9",
+     "alt": "Cifra destacada: 14.556,75 €. de saldo a los 24 meses: menos de la mitad del objetivo. Se ha ingresado la mitad de las cuotas (14.148,12 €), pero los intereses se acumulan hacia el final.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a60/c06-1d10ed5102.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 195156,
+     "sha256": "1d10ed510254c01f515bd1ef45b9b73b2a0878f0741ace6042707fcd4e89ed6f",
+     "alt": "«e) La comprobación».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a60/c07-4760ef771b.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 194810,
+     "sha256": "4760ef771bcb5aa1e9bc560f46a51839308aeb034f32898cd7ea7f1fe3931b3f",
+     "alt": "«Errores frecuentes».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a60/c08-8e3bf258c9.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 237365,
+     "sha256": "8e3bf258c9cdf4135774fcd04ffc8c7f4e679d1b9ba996a2a2608c0b6367490f",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «rentas financieras ejercicio resuelto» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "Una empresa quiere reunir 30.000 € en cuatro años para renovar dos furgonetas. ¿Qué cuota mensual tiene que ingresar? Es una renta de valor final, la otra cara del préstamo por el sistema francés.\n\nEn el carrusel: el enunciado, el tipo mensual equivalente (0,24663 %, no 0,25 %), la cuota pospagable y prepagable, el saldo a los 24 meses, la comprobación con el valor actual y los errores frecuentes.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #matematicafinanciera",
+   "pie_fb": "Una empresa quiere reunir 30.000 € en cuatro años para renovar dos furgonetas. ¿Qué cuota mensual tiene que ingresar? Es una renta de valor final, la otra cara del préstamo por el sistema francés.\n\nEn el carrusel: el enunciado, el tipo mensual equivalente (0,24663 %, no 0,25 %), la cuota pospagable y prepagable, el saldo a los 24 meses, la comprobación con el valor actual y los errores frecuentes.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/renta-constante-plan-ahorro-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a60&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #matematicafinanciera",
+   "enlace": "https://organizacionygestioncomercial.es/blog/renta-constante-plan-ahorro-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a60&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A61",
+   "carpeta": "2027-04-21_punto-muerto-precio-ejercicio-ogc",
+   "descripcion": "A61 imagen estilo Noche (1 imagen 4:5)",
+   "fecha": "2027-09-27",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-09-27T11:30:00Z",
+   "tipo": "IMAGE",
+   "formato": "imagen",
+   "medios": [
+    {
+     "ruta": "medios/a61/imagen-95c0396d59.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 263056,
+     "sha256": "95c0396d59bb7b029a789e2e6ec2a96551fe032d4d2a64de41a8419e3edee113",
+     "alt": "Imagen de Preparador OGC con la etiqueta «Supuesto rápido · Tema 11». Cifra destacada «5.334». unidades para ganar lo mismo con una rebaja del 10 %, frente a las 4.000 previstas. Umbral: 36.000 / (24 − 14,40) = 3.750 unidades, 90.000 € de ventas. Con la rebaja, el margen unitario baja de 9,60 € a 7,20 €: se pierde el 25 %. Margen de seguridad: 6,25 %. Con la rebaja y 4.000 unidades, 7.200 € de pérdida. Fuente: Ejercicio con datos supuestos: precio de 24 € sin IVA y 36.000 € de costes fijos. Pie con organizacionygestioncomercial.es y @preparadorogc.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "5.334 unidades para ganar lo mismo con una rebaja del 10 %, frente a las 4.000 previstas.\n\n· Umbral: 36.000 / (24 − 14,40) = 3.750 unidades, 90.000 € de ventas.\n· Con la rebaja, el margen unitario baja de 9,60 € a 7,20 €: se pierde el 25 %.\n· Margen de seguridad: 6,25 %. Con la rebaja y 4.000 unidades, 7.200 € de pérdida.\n\nEl umbral de rentabilidad no se queda en la fórmula: el tribunal añade una rebaja, un objetivo de beneficio o un cambio de coste, y valora que interpretes el resultado.\n\nEl artículo completo está en el enlace de la biografía. Guárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #marketing",
+   "pie_fb": "5.334 unidades para ganar lo mismo con una rebaja del 10 %, frente a las 4.000 previstas.\n\n· Umbral: 36.000 / (24 − 14,40) = 3.750 unidades, 90.000 € de ventas.\n· Con la rebaja, el margen unitario baja de 9,60 € a 7,20 €: se pierde el 25 %.\n· Margen de seguridad: 6,25 %. Con la rebaja y 4.000 unidades, 7.200 € de pérdida.\n\nEl umbral de rentabilidad no se queda en la fórmula: el tribunal añade una rebaja, un objetivo de beneficio o un cambio de coste, y valora que interpretes el resultado.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/punto-muerto-precio-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a61&utm_content=feed\nGuárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #marketing",
+   "enlace": "https://organizacionygestioncomercial.es/blog/punto-muerto-precio-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a61&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A62",
+   "carpeta": "2027-04-24_numeros-indice-deflactacion-ejercicio-ogc",
+   "descripcion": "A62 vídeo estilo Fichas (4:5, 12 s, con música)",
+   "fecha": "2027-09-30",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-09-30T11:30:00Z",
+   "tipo": "REELS",
+   "formato": "video",
+   "medios": [
+    {
+     "ruta": "medios/a62/video-529dd821c2.mp4",
+     "tipo": "video/mp4",
+     "bytes": 2104365,
+     "sha256": "529dd821c2ca44eb764cf94c67ea3379819ba323c42970d8bb30cb3f69701030",
+     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC. Portada. Supuesto rápido · Tema 8. Las ventas suben un 22,71 % en tres años: ¿cuánto es crecimiento real?. Números índice y deflactación, con datos supuestos Cifra destacada: 13,2 % Crecimiento real. Ventas deflactadas con el índice de precios, base 2023 = 100. Cifra destacada: No se resta. 22,71 − 8,4 no da 13,2: se divide por el índice de precios. Cifra destacada: 112,50 Laspeyres. Paasche, 111,74: cantidades del año base frente a las del año actual. Recuadro «Cambio de base»: Las tasas de variación no cambian con la base. Compruébalo en el examen. El IPC del INE está en base 2025 desde los datos de enero de 2026. Cierre: el desarrollo completo, en el blog; busca «números índice ejercicio» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350,
+     "segundos": 11.93
+    }
+   ],
+   "pie_ig": "Las ventas suben un 22,71 % en tres años: ¿cuánto es crecimiento real?\n\n1) Crecimiento real: 13,2 %. 2) No se resta. 3) Laspeyres: 112,50.\n\nCambio de base: las tasas de variación no cambian con la base. Compruébalo en el examen.\n\nLa explicación completa, en el blog (enlace en la biografía). Busca «números índice ejercicio».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #estadistica",
+   "pie_fb": "Las ventas suben un 22,71 % en tres años: ¿cuánto es crecimiento real?\n\n1) Crecimiento real: 13,2 %. 2) No se resta. 3) Laspeyres: 112,50.\n\nCambio de base: las tasas de variación no cambian con la base. Compruébalo en el examen.\n\nLa explicación completa, en el blog: https://organizacionygestioncomercial.es/blog/numeros-indice-deflactacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a62&utm_content=feed\nBusca «números índice ejercicio».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #estadistica",
+   "enlace": "https://organizacionygestioncomercial.es/blog/numeros-indice-deflactacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a62&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A64",
+   "carpeta": "2027-04-30_estadistica-descriptiva-coeficiente-variacion-ejercicio-ogc",
+   "descripcion": "A64 imagen estilo Titular (1 imagen 4:5)",
+   "fecha": "2027-10-03",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-10-03T11:30:00Z",
+   "tipo": "IMAGE",
+   "formato": "imagen",
+   "medios": [
+    {
+     "ruta": "medios/a64/imagen-fdf51c5ad5.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 271892,
+     "sha256": "fdf51c5ad5901bb656f9ab647aace65f0f599aaa752b9d976411ce10975bb45e",
+     "alt": "Imagen de Preparador OGC con la etiqueta «Supuesto rápido · Tema 8». Cifra destacada «42,73 %». de coeficiente de variación en la tienda B, con la misma media que la A: 50 unidades al día. Tienda A: σ = 1,90 y coeficiente de variación del 3,79 %. La regular es la A. Mediana: 50 en A y 50,5 en B. Mirando solo el centro, parecerían iguales. Publicidad y ventas: r = 0,9964. Correlación no es causa: seis datos son pocos. Fuente: Ejercicio con datos supuestos; varianza poblacional (dividida entre n). Pie con organizacionygestioncomercial.es y @preparadorogc.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "42,73 % de coeficiente de variación en la tienda B, con la misma media que la A: 50 unidades al día.\n\n· Tienda A: σ = 1,90 y coeficiente de variación del 3,79 %. La regular es la A.\n· Mediana: 50 en A y 50,5 en B. Mirando solo el centro, parecerían iguales.\n· Publicidad y ventas: r = 0,9964. Correlación no es causa: seis datos son pocos.\n\nLa estadística descriptiva del tema 8 se pide con datos de ventas, visitas o pedidos. Lo que se valora no es la calculadora, sino que elijas la medida adecuada y digas qué significa.\n\nEl artículo completo está en el enlace de la biografía. Guárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #estadistica",
+   "pie_fb": "42,73 % de coeficiente de variación en la tienda B, con la misma media que la A: 50 unidades al día.\n\n· Tienda A: σ = 1,90 y coeficiente de variación del 3,79 %. La regular es la A.\n· Mediana: 50 en A y 50,5 en B. Mirando solo el centro, parecerían iguales.\n· Publicidad y ventas: r = 0,9964. Correlación no es causa: seis datos son pocos.\n\nLa estadística descriptiva del tema 8 se pide con datos de ventas, visitas o pedidos. Lo que se valora no es la calculadora, sino que elijas la medida adecuada y digas qué significa.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/estadistica-descriptiva-coeficiente-variacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a64&utm_content=feed\nGuárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #estadistica",
+   "enlace": "https://organizacionygestioncomercial.es/blog/estadistica-descriptiva-coeficiente-variacion-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a64&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A68",
+   "carpeta": "2027-05-12_evaluacion-unidad-didactica-rubrica-ogc",
+   "descripcion": "A68 carrusel estilo Noche (8 diapositivas)",
+   "fecha": "2027-10-06",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-10-06T11:30:00Z",
+   "tipo": "CAROUSEL",
+   "formato": "carrusel",
+   "medios": [
+    {
+     "ruta": "medios/a68/c01-a3bb9aa724.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 183086,
+     "sha256": "a3bb9aa724f34bdea78512e8ab224b0fece3a2693f33f73b74ef00c383700515",
+     "alt": "Portada. Programación · Evaluación. Cuánto pesa cada instrumento: evalúa tu unidad con números. Pesos, nota mínima y rúbrica, como te lo preguntará el tribunal",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a68/c02-bd0a96b935.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 153408,
+     "sha256": "bd0a96b9357cd72b648c01f2ac35c859e9bc1d46c25cb128d43e8f8b615c56a8",
+     "alt": "«La base normativa».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a68/c03-6b52d9fea0.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 150337,
+     "sha256": "6b52d9fea0e44cff0434005149009e6a363224b04a5d2ca351f543b6764ebf00",
+     "alt": "«Cuatro instrumentos, cuatro pesos».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a68/c04-860d75096f.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 133464,
+     "sha256": "860d75096f5c0d81174faee1496ee051a0aa01ed97c484a39c69da9702acdac2",
+     "alt": "Cifra destacada: 6,50 pero no aprueba. de media con un 3,5 en la prueba escrita y 8, 9 y 9,5 en el resto. Con una nota mínima de 4 en la prueba, no hace media: esa parte se recupera.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a68/c05-697b006a0d.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 146290,
+     "sha256": "697b006a0dc78a6f6754e7f3317f06edd1fdc47327d997669f09c48a9afe1610",
+     "alt": "«Una rúbrica de exposición».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a68/c06-e05ebf2883.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 155047,
+     "sha256": "e05ebf2883f75f7afee0bad68bd5f5aab36e2b13abd4e885358f5e206068208c",
+     "alt": "«De la unidad al resultado de aprendizaje».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a68/c07-bff4db1532.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 163572,
+     "sha256": "bff4db1532067b51ee43b4f6a45f9954744f26e9abe8115449f8cb616b9a5475",
+     "alt": "Lista de comprobación «Errores que se repiten»: Solo una prueba escrita en un módulo de criterios de ejecución. Pesos que no suman 100 o no salen de los criterios. Sin recuperación definida: cuándo, cómo y con qué nota máxima. Rúbricas con niveles que dicen lo mismo con otras palabras.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a68/c08-69582fa6c0.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 194817,
+     "sha256": "69582fa6c050c1297aba3178d593ee9b504bcc53e05aeac7652e7320eb0336a3",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «evaluación unidad didáctica FP» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "La evaluación suele ser el apartado más flojo de una unidad didáctica de Organización y Gestión Comercial (OGC), y es el que más se pregunta en el debate.\n\nEn el carrusel: la norma de la que parte, cuatro instrumentos con su peso (un 7,15 de ejemplo), qué hace la nota mínima con la media, una rúbrica de exposición en cinco indicadores, cómo pasar de la unidad al resultado de aprendizaje y los errores que se repiten.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #programaciondidactica",
+   "pie_fb": "La evaluación suele ser el apartado más flojo de una unidad didáctica de Organización y Gestión Comercial (OGC), y es el que más se pregunta en el debate.\n\nEn el carrusel: la norma de la que parte, cuatro instrumentos con su peso (un 7,15 de ejemplo), qué hace la nota mínima con la media, una rúbrica de exposición en cinco indicadores, cómo pasar de la unidad al resultado de aprendizaje y los errores que se repiten.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/evaluacion-unidad-didactica-rubrica-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a68&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #programaciondidactica",
+   "enlace": "https://organizacionygestioncomercial.es/blog/evaluacion-unidad-didactica-rubrica-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a68&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A77",
+   "carpeta": "2027-06-08_analisis-abc-almacen-ejercicio-ogc",
+   "descripcion": "A77 vídeo estilo Infografía (4:5, 12 s, con música)",
+   "fecha": "2027-10-09",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-10-09T11:30:00Z",
+   "tipo": "REELS",
+   "formato": "video",
+   "medios": [
+    {
+     "ruta": "medios/a77/video-49ca88a008.mp4",
+     "tipo": "video/mp4",
+     "bytes": 1399122,
+     "sha256": "49ca88a00834a6b181337f3a214d1205f6f5d8c93ddaa8d41f2c3f6a82f28ebf",
+     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC. Portada. Supuesto · Almacén. Análisis ABC: ¿qué controlas cada mes? Diez referencias, 185.000 € de consumo anual Cifra destacada: 83,2 % Grupo A. Tres referencias de diez concentran el 83,2 % del valor. Recuento mensual o continuo. Cifra destacada: 11,4 % Grupo B. Tres referencias más, hasta el 94,6 % acumulado. Recuento trimestral. Cifra destacada: 5,4 % Grupo C. Cuatro referencias. Recuento anual y lotes grandes. Recuadro «La trampa»: Ordena por valor, no por unidades. R07 es la segunda en unidades (8.000) y acaba en C: cada una vale 0,50 €. Cierre: el desarrollo completo, en el blog; busca «análisis ABC almacén ejercicio» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350,
+     "segundos": 11.93
+    }
+   ],
+   "pie_ig": "Análisis ABC: ¿qué controlas cada mes?\n\n1) Grupo A: 83,2 %. Tres referencias de diez concentran el 83,2 % del valor. Recuento mensual o continuo.\n2) Grupo B: 11,4 %. Tres referencias más, hasta el 94,6 % acumulado. Recuento trimestral.\n3) Grupo C: 5,4 %. Cuatro referencias. Recuento anual y lotes grandes.\n\nLa trampa: ordena por valor, no por unidades.\n\nLa explicación completa, en el blog (enlace en la biografía). Busca «análisis ABC almacén ejercicio».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #logistica",
+   "pie_fb": "Análisis ABC: ¿qué controlas cada mes?\n\n1) Grupo A: 83,2 %. Tres referencias de diez concentran el 83,2 % del valor. Recuento mensual o continuo.\n2) Grupo B: 11,4 %. Tres referencias más, hasta el 94,6 % acumulado. Recuento trimestral.\n3) Grupo C: 5,4 %. Cuatro referencias. Recuento anual y lotes grandes.\n\nLa trampa: ordena por valor, no por unidades.\n\nLa explicación completa, en el blog: https://organizacionygestioncomercial.es/blog/analisis-abc-almacen-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a77&utm_content=feed\nBusca «análisis ABC almacén ejercicio».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #logistica",
+   "enlace": "https://organizacionygestioncomercial.es/blog/analisis-abc-almacen-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a77&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A78",
+   "carpeta": "2027-06-11_palets-camion-metros-lineales-ejercicio-ogc",
+   "descripcion": "A78 carrusel estilo Titular (8 diapositivas)",
+   "fecha": "2027-10-12",
+   "hora": "13:30",
+   "zona": "Europe/Madrid",
+   "utc": "2027-10-12T11:30:00Z",
+   "tipo": "CAROUSEL",
+   "formato": "carrusel",
+   "medios": [
+    {
+     "ruta": "medios/a78/c01-67391a1152.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 211578,
+     "sha256": "67391a1152543e3c2558bf1961d8c00b494d5892f709e7bba6e5e3df72c69d8c",
+     "alt": "Portada. Supuesto · Transporte. ¿Cuántos palés caben en un camión? Manda lo que no habías mirado. Suelo, peso y metros lineales en un ejercicio de OGC resuelto",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a78/c02-19cb85d525.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 130208,
+     "sha256": "19cb85d52528cbe63e94b7d05a72946623124563b85555f9150f362ea918111a",
+     "alt": "«El enunciado».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a78/c03-bfeb6b148a.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 142770,
+     "sha256": "bfeb6b148a6b1dcee1725fa4075617f95f4d8e57c7a90f2145869b292cea36ed",
+     "alt": "«Palés en el suelo».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a78/c04-9b540ef5fd.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 130188,
+     "sha256": "9b540ef5fde6672849235233db2bc91b465db5f52395d042cb2101c0c6d3b44b",
+     "alt": "Cifra destacada: 30 palés manda el peso. es lo que se carga de verdad: 24.000 / 780 = 30,8. El suelo admite 33, pero el peso se queda en 23.400 kg, el 97,5 % de la carga útil.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a78/c05-d093323497.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 152338,
+     "sha256": "d093323497e3323f5d7ec5776c228b0604ac3b9b8d621ce4b7b4dde9d96b3f41",
+     "alt": "«El grupaje: metros lineales o kilos».",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a78/c06-c3dcdde8cd.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 135760,
+     "sha256": "c3dcdde8cd78362442bd6325db9ac730609daa5b515bff6a5d47ff494e77e144",
+     "alt": "Lista de comprobación «Errores que restan»: Contar por superficie: 13,6 · 2,45 / 0,96 = 34,7, y no existe medio palé. Ignorar el peso porque el suelo «cabe». Mezclar metros lineales y metros cuadrados. Cobrar el grupaje por espacio cuando manda el peso.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a78/c07-61cc848e58.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 114108,
+     "sha256": "61cc848e58708037eb88b63ee443df97a9f4d7837db8c4e748532e75f9440f78",
+     "alt": "Recuadro «Lo que mira el tribunal»: Las dos comprobaciones: suelo y peso. «33 palés» sin mirar el peso resuelve media pregunta.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a78/c08-5473a0665a.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 203418,
+     "sha256": "5473a0665aa974e2a6e41ce055267d0a4f3e74352e8bec767f6b0c30318193d8",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «palés en un camión metros lineales ejercicio» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "Cargar un camión tiene una trampa fija: el enunciado da dimensiones y pesos para que compruebes los dos límites, y casi siempre manda el que no habías mirado.\n\nEn el carrusel: el enunciado, los palés que caben en el suelo según la orientación, por qué el peso deja la carga en 30, cómo se cobra un grupaje (metros lineales o kilos) y los errores que restan.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #transporte",
+   "pie_fb": "Cargar un camión tiene una trampa fija: el enunciado da dimensiones y pesos para que compruebes los dos límites, y casi siempre manda el que no habías mirado.\n\nEn el carrusel: el enunciado, los palés que caben en el suelo según la orientación, por qué el peso deja la carga en 30, cómo se cobra un grupaje (metros lineales o kilos) y los errores que restan.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/palets-camion-metros-lineales-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a78&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #transporte",
+   "enlace": "https://organizacionygestioncomercial.es/blog/palets-camion-metros-lineales-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a78&utm_content=feed",
    "retenida": ""
   }
  ]
