@@ -1,8 +1,8 @@
 {
  "formato": 1,
  "plugin": "ogc-paginas",
- "version": "2.1.6",
- "generado": "2026-11-29T15:31:28+01:00",
+ "version": "2.2.0",
+ "generado": "2026-11-29T18:41:15+01:00",
  "protegidas": [
   "",
   "my-services",
@@ -4625,7 +4625,14 @@
   },
   "hash": "1f9e8094a1524cca464e990634900fbb03f527beb1ddc9ff6297cd64249a6f15"
  },
- "serie": 1795962688,
- "fecha_unix": 1795962688,
- "fecha": "2026-11-29T15:31:28+01:00"
+ "analitica": {
+  "meta_pixel_id": "",
+  "lead_rutas": [
+   "muestras-gratis/gracias"
+  ],
+  "politica_cookies": "/cookies/"
+ },
+ "serie": 1795974076,
+ "fecha_unix": 1795974076,
+ "fecha": "2026-11-29T18:41:16+01:00"
 }
