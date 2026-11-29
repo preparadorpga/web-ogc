@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-11-28T13:45:41.448Z",
+  "fecha": "2026-11-29T13:45:05.624Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2026-11-28T13:46:02+0000",
+        "texto": "POV: prepara Organización y Gestión Comercial con clases en ",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-11-27T17:53:05+0000",
         "texto": "Feliz Día del Docente 🍎\n\nA quienes ya enseñáis en Formación",
@@ -28,13 +35,6 @@
       },
       {
         "fecha": "2026-11-12T09:18:41+0000",
-        "texto": "",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      {
-        "fecha": "2026-11-12T09:10:16+0000",
         "texto": "",
         "reacciones": 0,
         "comentarios": 0,
@@ -132,6 +132,11 @@
     },
     {
       "dia": "2026-11-28",
+      "ig": 0,
+      "fb": 0
+    },
+    {
+      "dia": "2026-11-29",
       "ig": 0,
       "fb": 0
     }
