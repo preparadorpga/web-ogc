@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-materiales",
  "formato": 1,
- "serie": 1796158721,
- "fecha_unix": 1796158721,
- "fecha": "2026-12-01T21:58:41+01:00",
+ "serie": 1796158739,
+ "fecha_unix": 1796158739,
+ "fecha": "2026-12-01T21:58:59+01:00",
  "clave_id": "a3d210574e6a6c7c",
  "version_productos": "2026-11-12b",
  "productos": {
@@ -3640,7 +3640,8 @@
       "paginas": 6
      }
     ]
-   }
+   },
+   "novedades": "Nuria, te dejo en tu zona de descargas el Plan de estudio OGC: los 32 temas que más rentan y, al lado de cada uno, la práctica que conviene repasar a la vez. No hace falta hacerlo perfecto: hace falta hacerlo cada semana. Sigue el orden del plan, marca lo que vayas cerrando y verás cómo el temario deja de ser una montaña. Cualquier duda, me escribes. ¡Vamos a por ello! Vicente"
   }
  ],
  "muestras": [
@@ -4981,6 +4982,18 @@
    "antes": "Los pesos se redondeaban a dos decimales y el último RA o criterio de cada lista absorbía la diferencia (por ejemplo, 14,26 % en lugar de 14,29 %).",
    "ahora": "Los pesos se calculan con su valor exacto y se muestran con dos decimales; todos coinciden y la suma es exactamente 100 %. Cambian las tablas de ponderación, los cuadros de las unidades y el ejemplo de calificación.",
    "alcance": "menor"
+  },
+  {
+   "id": "7f160c8d1e777215",
+   "fecha": "2026-12-01",
+   "fecha_unix": 1796158739,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "estrategia/Plan_de_estudio_OGC_32_temas.pdf",
+   "titulo": "Plan de estudio OGC: 32 temas y su práctica",
+   "nota": "Nuria, te dejo en tu zona de descargas el Plan de estudio OGC: los 32 temas que más rentan y, al lado de cada uno, la práctica que conviene repasar a la vez. No hace falta hacerlo perfecto: hace falta hacerlo cada semana. Sigue el orden del plan, marca lo que vayas cerrando y verás cómo el temario deja de ser una montaña. Cualquier duda, me escribes. ¡Vamos a por ello! Vicente",
+   "ubicacion": "Documento nuevo en tu pack",
+   "alcance": "amplio"
   }
  ],
  "claves_envueltas": {
