@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-materiales",
  "formato": 1,
- "serie": 1796116414,
- "fecha_unix": 1796116414,
- "fecha": "2026-12-01T10:13:34+01:00",
+ "serie": 1796158721,
+ "fecha_unix": 1796158721,
+ "fecha": "2026-12-01T21:58:41+01:00",
  "clave_id": "a3d210574e6a6c7c",
  "version_productos": "2026-11-12b",
  "productos": {
@@ -118,7 +118,8 @@
    "incluye": [
     "temario",
     "supuestos",
-    "programacion"
+    "programacion",
+    "plan_estudio"
    ]
   },
   "pack_clases": {
@@ -133,6 +134,13 @@
    "nombre": "Pack Programación OGC (6 programaciones modelo + 5 h: 4 h de corrección de la programación y 1 h de clase individual)",
    "incluye": [
     "programacion"
+   ]
+  },
+  "plan_estudio": {
+   "nombre": "Plan de estudio OGC: 32 temas y su práctica (PDF)",
+   "carpeta_zip": "plan_de_estudio",
+   "archivos": [
+    "estrategia/Plan_de_estudio_OGC_32_temas.pdf"
    ]
   }
  },
@@ -3582,6 +3590,57 @@
     ]
    },
    "novedades": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo. Además, la carga del módulo (128 horas, 4 semanales) cita el anexo II de la Orden de 11 de marzo de 2013."
+  },
+  {
+   "ruta": "estrategia/Plan_de_estudio_OGC_32_temas.pdf",
+   "tipo": "pdf",
+   "blob": "b/d67c44024e80e7574958e5ba6fb6a3dd.bin",
+   "bytes": 1160248,
+   "sha256": "c269645fe9040dfaf05250cdf06e688c573a491386bd4d5fd803ba1172e4421e",
+   "bytes_cifrado": 1160281,
+   "sha256_cifrado": "3caeff76a983db437253df080e951428fab085e555213138c9bcb6206a25710f",
+   "origen_sha256": "b966b01a2749a15f5eb280c1dec545b6b2fbb87e1c11c2536d87cbdd9c596e1e",
+   "actualizado": "2026-12-01",
+   "mapa": {
+    "xref": 1142813,
+    "size": 863,
+    "raiz": "1 0 R",
+    "encrypt": "862 0 R",
+    "id": "[<3d12739a724ce3f3bc2eaba067fcbd8b><3d12739a724ce3f3bc2eaba067fcbd8b>]",
+    "formato": 1,
+    "clave": "c50a59078df6f66b50f0c3cb43030255730923d63aa01c56a5c3d155be37c298",
+    "paginas": 7,
+    "logo": [
+     600,
+     306
+    ],
+    "sellos": [
+     {
+      "obj": 15,
+      "gen": 0,
+      "caja": [
+       0.0,
+       0.0,
+       595.91998,
+       841.91998
+      ],
+      "rot": 0,
+      "paginas": 1
+     },
+     {
+      "obj": 45,
+      "gen": 0,
+      "caja": [
+       0.0,
+       0.0,
+       595.91998,
+       842.88
+      ],
+      "rot": 0,
+      "paginas": 6
+     }
+    ]
+   }
   }
  ],
  "muestras": [
