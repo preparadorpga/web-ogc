@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-01T08:02:40.297Z",
+  "fecha": "2026-12-01T14:47:43.572Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
@@ -45,8 +45,16 @@
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 0,
-    "publicaciones": 6,
+    "publicaciones": 7,
     "ultimas": [
+      {
+        "fecha": "2026-12-01T14:47:32+0000",
+        "tipo": "VIDEO",
+        "texto": "¿Por dónde empiezas la programación de OGC?\n\n1) Por las base",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/reel/DgaOmAnBJP0/"
+      },
       {
         "fecha": "2026-11-28T13:45:31+0000",
         "tipo": "VIDEO",
@@ -78,14 +86,6 @@
         "me_gusta": 1,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/p/DgC7yEHn7LU/"
-      },
-      {
-        "fecha": "2026-11-19T16:54:06+0000",
-        "tipo": "CAROUSEL_ALBUM",
-        "texto": "",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/p/Df7jl21kUJ6/"
       }
     ]
   },
