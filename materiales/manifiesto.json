@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-materiales",
  "formato": 1,
- "serie": 1795983171,
- "fecha_unix": 1795983171,
- "fecha": "2026-11-29T21:12:51+01:00",
+ "serie": 1796116414,
+ "fecha_unix": 1796116414,
+ "fecha": "2026-12-01T10:13:34+01:00",
  "clave_id": "a3d210574e6a6c7c",
  "version_productos": "2026-11-12b",
  "productos": {
@@ -3346,21 +3346,21 @@
   {
    "ruta": "programacion/PROGRAMACION_OGC_0627_GESTION_ADMINISTRATIVA_COMERCIO_INTERNACIONAL_MURCIA.pdf",
    "tipo": "pdf",
-   "blob": "b/33b3a76e19709e09dbf828c6cae02ca8.bin",
-   "bytes": 1082527,
-   "sha256": "b0d2528f6f13271229cae401412adef1533b4ac2b5be71d46ffc6e084ce95b4f",
-   "bytes_cifrado": 1082560,
-   "sha256_cifrado": "e0f95d15e7432fb32e416f828044cb1a41f63d3240c95f64bbbd2dcb56e6f3bc",
-   "origen_sha256": "08bbe08fa3c8fe97e52ff2916875f2d833ce059b4f920a0558df23719bd16b77",
-   "actualizado": "2026-11-13",
+   "blob": "b/61e5be816119cd1f97b5c227958d654d.bin",
+   "bytes": 1082623,
+   "sha256": "7413e028bae2cdf93b7a454cb21466a88982b4358b1b081f43bf5efab0bc2a2e",
+   "bytes_cifrado": 1082656,
+   "sha256_cifrado": "296cb79b386deeedf9c79c9ca92bf6f54db552035dfb77bd30e9d61f54b4fc2c",
+   "origen_sha256": "a4cad60b506ad69d4605ff624e48fd6e1554b56918104add17953f2bda5945df",
+   "actualizado": "2026-12-01",
    "mapa": {
-    "xref": 1075792,
+    "xref": 1075888,
     "size": 328,
     "raiz": "1 0 R",
     "encrypt": "327 0 R",
-    "id": "[<8a4f8caf7c7a6985a6ce89dd33dff6f8><8a4f8caf7c7a6985a6ce89dd33dff6f8>]",
+    "id": "[<efd98e88089dde4cc946ea160dc87949><efd98e88089dde4cc946ea160dc87949>]",
     "formato": 1,
-    "clave": "5e8580c615763fefceb31123376504fdd19c61148fc9a8178450e6dbac246f5d",
+    "clave": "26633323dc286031ac9ad23f2c0ff7c3a8a8354b0bdfef5687d32a67ff472c54",
     "paginas": 69,
     "logo": [
      600,
@@ -3381,26 +3381,26 @@
      }
     ]
    },
-   "novedades": "Corrección de citas normativas en la evaluación de la formación en empresa. El RD 659/2023 solo dice que el tutor dual valora cada resultado de aprendizaje como «superado» o «no superado» (art. 18.7.a) y que la evaluación de los RA compartidos la hace el profesor del módulo, en coordinación con los tutores duales (art. 18.6). La escala de grado 1-4 y el reparto 50 % centro / 50 % empresa no están en el RD: ahora se presentan como criterio de esta programación. No cambia ninguna nota, peso, unidad ni página."
+   "novedades": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo."
   },
   {
    "ruta": "programacion/PROGRAMACION_OGC_0623_GESTION_ECONOMICA_FINANCIERA_MADRID.pdf",
    "tipo": "pdf",
-   "blob": "b/ea49024bf7087df07eaeffe5038f9def.bin",
-   "bytes": 1145240,
-   "sha256": "4fcf54341b5dd925e8a418138ff4077ec344ccc91105930f2258d80983467bd8",
-   "bytes_cifrado": 1145273,
-   "sha256_cifrado": "d72452c68cdcb659cb603583d368c2d1a86cdd86a5ede180221d8138517690e2",
-   "origen_sha256": "0cc81b161f073a2ac37a57edbc09974cbb619e463a730c4ae3d05add008928a3",
-   "actualizado": "2026-11-13",
+   "blob": "b/41a14ee8fc7a602d2103ee3b4afd039a.bin",
+   "bytes": 1145352,
+   "sha256": "bbee79f0684af90a9ed85f6e54f90f66d3114ae59019a13b31c086c32ded720b",
+   "bytes_cifrado": 1145385,
+   "sha256_cifrado": "038ad7e3b7112a9caaf9646e34b2a4fdf62b3082df50642a00949db9723f5f7c",
+   "origen_sha256": "6efacad7344e82eaddf0e0e379029fe7a6fc56599d3f5f5105db879db623e313",
+   "actualizado": "2026-12-01",
    "mapa": {
-    "xref": 1136925,
+    "xref": 1137037,
     "size": 407,
     "raiz": "1 0 R",
     "encrypt": "406 0 R",
-    "id": "[<317abaa2bb1c6f74c9244da6adcb8c6e><317abaa2bb1c6f74c9244da6adcb8c6e>]",
+    "id": "[<5e7f10a082303aa30d7a1ec0e872befb><5e7f10a082303aa30d7a1ec0e872befb>]",
     "formato": 1,
-    "clave": "54285269071e262cd63e6b4e13b4c98fe767becff2d8d9f3e896ecd87a4109d2",
+    "clave": "d9a612851f180d6a45e1e0e8acf7f6fd60077fcc52fff0572b9a256ffbc27288",
     "paginas": 70,
     "logo": [
      600,
@@ -3421,26 +3421,26 @@
      }
     ]
    },
-   "novedades": "Corrección de citas normativas en la evaluación de la formación en empresa. El RD 659/2023 solo dice que el tutor dual valora cada resultado de aprendizaje como «superado» o «no superado» (art. 18.7.a) y que la evaluación de los RA compartidos la hace el profesor del módulo, en coordinación con los tutores duales (art. 18.6). La escala de grado 1-4 y el reparto 50 % centro / 50 % empresa no están en el RD: ahora se presentan como criterio de esta programación. No cambia ninguna nota, peso, unidad ni página."
+   "novedades": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo."
   },
   {
    "ruta": "programacion/PROGRAMACION_OGC_0930_POLITICAS_MARKETING_CLM.pdf",
    "tipo": "pdf",
-   "blob": "b/b1b6c98273196ffbb8baeed3ab8c7325.bin",
-   "bytes": 1225621,
-   "sha256": "1c0b5be8349ebae8895987d0c4a62adaddbe7949524a092c1f4e8e087d4be0c8",
-   "bytes_cifrado": 1225654,
-   "sha256_cifrado": "76a0dfa276730646d47dc04f4bcfcc4f1076cfafe5746ce2b1b299cdea095614",
-   "origen_sha256": "b794b1010c1433bc0dd772c2ec8eb49b5ada226144bbe45feafb202b7ea253f8",
-   "actualizado": "2026-11-13",
+   "blob": "b/87a2731c21cd7fee851224c36a123342.bin",
+   "bytes": 1225589,
+   "sha256": "e4d7bb0dba0814acec465e16d0522fd0194e82b7d31759d4cb60d7eb2c8ea4eb",
+   "bytes_cifrado": 1225622,
+   "sha256_cifrado": "4771d157d1603545cc9459747d3ce381ce27defb2937b25b893509f42b464bab",
+   "origen_sha256": "ecbca31e4067994c537e031fb83fed02bcf406fbf2bc4377cdbb41c7b34c345d",
+   "actualizado": "2026-12-01",
    "mapa": {
-    "xref": 1217746,
+    "xref": 1217714,
     "size": 385,
     "raiz": "1 0 R",
     "encrypt": "384 0 R",
-    "id": "[<0304f771304c8bef9f76b305c1fc159b><0304f771304c8bef9f76b305c1fc159b>]",
+    "id": "[<dc55b55b95af2bacc62ca026907fecc5><dc55b55b95af2bacc62ca026907fecc5>]",
     "formato": 1,
-    "clave": "9d76f51a9dbdb8d7a5276bddc478bcbbe3cec7948a13c3b06d2a292879391511",
+    "clave": "176271dc6d741decc172e759bc412476c83d71dc2c5c149c9427182663aacae4",
     "paginas": 70,
     "logo": [
      600,
@@ -3461,26 +3461,26 @@
      }
     ]
    },
-   "novedades": "Corrección de citas normativas en la evaluación de la formación en empresa. El RD 659/2023 solo dice que el tutor dual valora cada resultado de aprendizaje como «superado» o «no superado» (art. 18.7.a) y que la evaluación de los RA compartidos la hace el profesor del módulo, en coordinación con los tutores duales (art. 18.6). La escala de grado 1-4 y el reparto 50 % centro / 50 % empresa no están en el RD: ahora se presentan como criterio de esta programación. No cambia ninguna nota, peso, unidad ni página."
+   "novedades": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo."
   },
   {
    "ruta": "programacion/PROGRAMACION_OGC_1010_INVESTIGACION_COMERCIAL_CV.pdf",
    "tipo": "pdf",
-   "blob": "b/4864ea7f47f2e9f491f563379f932e8e.bin",
-   "bytes": 1207963,
-   "sha256": "c6a499e683e9e98a01fa6f5b9cf9105d86878bce6a827678be97b8de8b5dc8b0",
-   "bytes_cifrado": 1207996,
-   "sha256_cifrado": "5b7e99062b9c2f488dfcc87ff245d6a7dfde127c7413cd82581715ec5842cdae",
-   "origen_sha256": "705045bfcadbe354ec12654c5ca54bc3deb4b4a491e3f9d4727d37bcc1c38733",
-   "actualizado": "2026-11-13",
+   "blob": "b/c59c323424ab0d955778954fc61cbd09.bin",
+   "bytes": 1208155,
+   "sha256": "2446982411f8bbcfdb8084467c7f6c5f569cbdd3fad972cdc740a1ce4cf12cfc",
+   "bytes_cifrado": 1208188,
+   "sha256_cifrado": "79e232653f8c96f2e67dc9125bc1653a9cfd5c7dcb20c663f7f7bf72be5484b6",
+   "origen_sha256": "fdece3141a3b7b8dcbcb8ae519d4ac3999186661036a030089252e4f2acd2176",
+   "actualizado": "2026-12-01",
    "mapa": {
-    "xref": 1199168,
+    "xref": 1199360,
     "size": 431,
     "raiz": "1 0 R",
     "encrypt": "430 0 R",
-    "id": "[<5e20d7ed7802427bf448a901e6231832><5e20d7ed7802427bf448a901e6231832>]",
+    "id": "[<86e73cf70fc20d71e71c83edaab998c3><86e73cf70fc20d71e71c83edaab998c3>]",
     "formato": 1,
-    "clave": "c943cda061e3595accb95951bfe431496ae3049077f471d6c762ba4fe16dd23b",
+    "clave": "9f231db60cec5bcc326dde204643d984abc5cdc88390352df1a18f66229342a2",
     "paginas": 70,
     "logo": [
      600,
@@ -3501,26 +3501,26 @@
      }
     ]
    },
-   "novedades": "Corrección de citas normativas en la evaluación de la formación en empresa. El RD 659/2023 solo dice que el tutor dual valora cada resultado de aprendizaje como «superado» o «no superado» (art. 18.7.a) y que la evaluación de los RA compartidos la hace el profesor del módulo, en coordinación con los tutores duales (art. 18.6). La escala de grado 1-4 y el reparto 50 % centro / 50 % empresa no están en el RD: ahora se presentan como criterio de esta programación. No cambia ninguna nota, peso, unidad ni página."
+   "novedades": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo."
   },
   {
    "ruta": "programacion/PROGRAMACION_OGC_0826_MEDIOS_PAGO_INTERNACIONALES_NAVARRA.pdf",
    "tipo": "pdf",
-   "blob": "b/02bfb7312b8cc8db7d915d151b31a6d7.bin",
-   "bytes": 1155298,
-   "sha256": "d46e2d00100dcdaf5b48278060e4c3f6db0743fb876b60e09cb55833fde25b4c",
-   "bytes_cifrado": 1155331,
-   "sha256_cifrado": "0e232caaf66208b417a379623f89ec6b5feda858accf1964a9b9e82a7c3c9cea",
-   "origen_sha256": "accb3aad8ed71b5d7d0f28a73563b97b5003293b92dee2fdc35863d913c6bf0d",
-   "actualizado": "2026-11-13",
+   "blob": "b/f4dc97dfa8c563adb0a0ff161cba231b.bin",
+   "bytes": 1155362,
+   "sha256": "913d3dd1fea0b6bbef01cce56a7ddae72a99c0c03c7c2c1c9f6ba6a078724720",
+   "bytes_cifrado": 1155395,
+   "sha256_cifrado": "250bfa20e4ceacff353f923faa89d3281ff117594fa10d8b68088e358f8edc37",
+   "origen_sha256": "7752e998271a58676437e85df7c5597f13b3712b0f624fd44fb6c93e2ca6443f",
+   "actualizado": "2026-12-01",
    "mapa": {
-    "xref": 1147543,
+    "xref": 1147607,
     "size": 379,
     "raiz": "1 0 R",
     "encrypt": "378 0 R",
-    "id": "[<d40d67a2986619cf43516b30becae0ef><d40d67a2986619cf43516b30becae0ef>]",
+    "id": "[<534ae44472d60ecb25f8d8416560743d><534ae44472d60ecb25f8d8416560743d>]",
     "formato": 1,
-    "clave": "68f317e9565cfa4678288e7d5b46aa7e90b944345802568b2715d5e9a893a38b",
+    "clave": "23bd7152fab55a3028c8ed081029ed516d5aa1d8743ebe4a221e29d5b581661f",
     "paginas": 69,
     "logo": [
      600,
@@ -3541,26 +3541,26 @@
      }
     ]
    },
-   "novedades": "Corrección de citas normativas en la evaluación de la formación en empresa. El RD 659/2023 solo dice que el tutor dual valora cada resultado de aprendizaje como «superado» o «no superado» (art. 18.7.a) y que la evaluación de los RA compartidos la hace el profesor del módulo, en coordinación con los tutores duales (art. 18.6). La escala de grado 1-4 y el reparto 50 % centro / 50 % empresa no están en el RD: ahora se presentan como criterio de esta programación. No cambia ninguna nota, peso, unidad ni página."
+   "novedades": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo."
   },
   {
    "ruta": "programacion/PROGRAMACION_OGC_0629_ORGANIZACION_TRANSPORTE_MERCANCIAS_ANDALUCIA.pdf",
    "tipo": "pdf",
-   "blob": "b/c8d6d2f89d5cc08c1a68bf2b7bfdbaae.bin",
-   "bytes": 952872,
-   "sha256": "c6aa125d497c9617d23108c9f906a51614522c43f36c7cb764faa8e06d5889cc",
-   "bytes_cifrado": 952905,
-   "sha256_cifrado": "e457892065bbdea5668ab897d0544b61a403dd9ca0d12c22223c1a5231aa9d8b",
-   "origen_sha256": "91cd601d79a11d7bd6a44032548531d736da3a1819e8d8c69f4968d0b84002ba",
-   "actualizado": "2026-11-13",
+   "blob": "b/087337171d9afe4c06b27a7e8efb1567.bin",
+   "bytes": 953240,
+   "sha256": "66017606f6edcd121682cd8787e41bb59ed220ff4ff15c39aaff54be55bb616c",
+   "bytes_cifrado": 953273,
+   "sha256_cifrado": "3ba1d4422f64f7b3793d7941a898ea576e66af327cb0211b2fd3c065d71f2ffa",
+   "origen_sha256": "d890ac279bdc3d0889f789084dfcf939c55c6eec1ed6a12c766678391735e747",
+   "actualizado": "2026-12-01",
    "mapa": {
-    "xref": 944418,
+    "xref": 944786,
     "size": 414,
     "raiz": "1 0 R",
     "encrypt": "413 0 R",
-    "id": "[<495a98fb156f856bdc8056350f549381><495a98fb156f856bdc8056350f549381>]",
+    "id": "[<de10481be5c6f3a9a612d4de477d081e><de10481be5c6f3a9a612d4de477d081e>]",
     "formato": 1,
-    "clave": "5e449b5c19b0932285db17c1bb255688e977484121392a88b2696365e4c4605c",
+    "clave": "47e60928c074d089af752a83cb35a5e9dbb62af0ad18e75651725ccbb7667882",
     "paginas": 70,
     "logo": [
      600,
@@ -3581,7 +3581,7 @@
      }
     ]
    },
-   "novedades": "Corrección de citas normativas en la evaluación de la formación en empresa. El RD 659/2023 solo dice que el tutor dual valora cada resultado de aprendizaje como «superado» o «no superado» (art. 18.7.a) y que la evaluación de los RA compartidos la hace el profesor del módulo, en coordinación con los tutores duales (art. 18.6). La escala de grado 1-4 y el reparto 50 % centro / 50 % empresa no están en el RD: ahora se presentan como criterio de esta programación. No cambia ninguna nota, peso, unidad ni página."
+   "novedades": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo. Además, la carga del módulo (128 horas, 4 semanales) cita el anexo II de la Orden de 11 de marzo de 2013."
   }
  ],
  "muestras": [
@@ -4837,6 +4837,90 @@
    "ubicacion": "págs. 11, 16, 21",
    "antes": "Algunas referencias tenían datos de edición o editorial sin confirmar.",
    "ahora": "Todas las referencias del tema están comprobadas y, donde faltaban, se han añadido clásicos de la materia.",
+   "alcance": "menor"
+  },
+  {
+   "id": "94f6a68a72aa58d4",
+   "fecha": "2026-12-01",
+   "fecha_unix": 1796116414,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "programacion/PROGRAMACION_OGC_0623_GESTION_ECONOMICA_FINANCIERA_MADRID.pdf",
+   "titulo": "",
+   "nota": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo.",
+   "ubicacion": "págs. 14, 15, 16, 23, 25, 27, 32, 34, 37, 40, 42, 47, 53, 54, 61, 62, 63, 64, 65, 67",
+   "antes": "Los pesos se redondeaban a dos decimales y el último RA o criterio de cada lista absorbía la diferencia (por ejemplo, 14,26 % en lugar de 14,29 %).",
+   "ahora": "Los pesos se calculan con su valor exacto y se muestran con dos decimales; todos coinciden y la suma es exactamente 100 %. Cambian las tablas de ponderación, los cuadros de las unidades y el ejemplo de calificación.",
+   "alcance": "menor"
+  },
+  {
+   "id": "decee06ff309b384",
+   "fecha": "2026-12-01",
+   "fecha_unix": 1796116414,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "programacion/PROGRAMACION_OGC_0627_GESTION_ADMINISTRATIVA_COMERCIO_INTERNACIONAL_MURCIA.pdf",
+   "titulo": "",
+   "nota": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo.",
+   "ubicacion": "págs. 12, 18, 21, 23, 25, 28, 30, 43, 46, 52, 65, 67",
+   "antes": "Los pesos se redondeaban a dos decimales y el último RA o criterio de cada lista absorbía la diferencia (por ejemplo, 14,26 % en lugar de 14,29 %).",
+   "ahora": "Los pesos se calculan con su valor exacto y se muestran con dos decimales; todos coinciden y la suma es exactamente 100 %. Cambian las tablas de ponderación, los cuadros de las unidades y el ejemplo de calificación.",
+   "alcance": "menor"
+  },
+  {
+   "id": "591bc442b970822e",
+   "fecha": "2026-12-01",
+   "fecha_unix": 1796116414,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "programacion/PROGRAMACION_OGC_0629_ORGANIZACION_TRANSPORTE_MERCANCIAS_ANDALUCIA.pdf",
+   "titulo": "",
+   "nota": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo. Además, la carga del módulo (128 horas, 4 semanales) cita el anexo II de la Orden de 11 de marzo de 2013.",
+   "ubicacion": "págs. 4, 5, 12, 13, 21, 23, 26, 28, 31, 37, 43, 46, 49, 53, 57, 64, 65, 68",
+   "antes": "Los pesos se redondeaban a dos decimales y el último RA o criterio de cada lista absorbía la diferencia (por ejemplo, 14,26 % en lugar de 14,29 %).",
+   "ahora": "Los pesos se calculan con su valor exacto y se muestran con dos decimales; todos coinciden y la suma es exactamente 100 %. Cambian las tablas de ponderación, los cuadros de las unidades y el ejemplo de calificación. En el 0629, la duración del módulo cita también el anexo II de la Orden de 11 de marzo de 2013 (BOJA núm. 78).",
+   "alcance": "menor"
+  },
+  {
+   "id": "aaef972a8d688cfd",
+   "fecha": "2026-12-01",
+   "fecha_unix": 1796116414,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "programacion/PROGRAMACION_OGC_0826_MEDIOS_PAGO_INTERNACIONALES_NAVARRA.pdf",
+   "titulo": "",
+   "nota": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo.",
+   "ubicacion": "págs. 11, 15, 18, 26, 28, 35, 36, 38, 40, 46, 59, 60, 61, 62, 65, 66, 67, 69",
+   "antes": "Los pesos se redondeaban a dos decimales y el último RA o criterio de cada lista absorbía la diferencia (por ejemplo, 14,26 % en lugar de 14,29 %).",
+   "ahora": "Los pesos se calculan con su valor exacto y se muestran con dos decimales; todos coinciden y la suma es exactamente 100 %. Cambian las tablas de ponderación, los cuadros de las unidades y el ejemplo de calificación.",
+   "alcance": "menor"
+  },
+  {
+   "id": "964e116c4dd7517e",
+   "fecha": "2026-12-01",
+   "fecha_unix": 1796116414,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "programacion/PROGRAMACION_OGC_0930_POLITICAS_MARKETING_CLM.pdf",
+   "titulo": "",
+   "nota": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo.",
+   "ubicacion": "págs. 13, 14, 17, 23, 27, 32, 38, 43, 46, 51, 64, 66, 67, 68",
+   "antes": "Los pesos se redondeaban a dos decimales y el último RA o criterio de cada lista absorbía la diferencia (por ejemplo, 14,26 % en lugar de 14,29 %).",
+   "ahora": "Los pesos se calculan con su valor exacto y se muestran con dos decimales; todos coinciden y la suma es exactamente 100 %. Cambian las tablas de ponderación, los cuadros de las unidades y el ejemplo de calificación.",
+   "alcance": "menor"
+  },
+  {
+   "id": "974c2435180ae8b1",
+   "fecha": "2026-12-01",
+   "fecha_unix": 1796116414,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "programacion/PROGRAMACION_OGC_1010_INVESTIGACION_COMERCIAL_CV.pdf",
+   "titulo": "",
+   "nota": "Ponderación con pesos exactos: todos los resultados de aprendizaje y criterios pesan exactamente lo mismo, sin que ninguno absorba el redondeo.",
+   "ubicacion": "págs. 14, 20, 23, 26, 29, 32, 35, 36, 42, 45, 47, 52, 53, 64, 66, 69",
+   "antes": "Los pesos se redondeaban a dos decimales y el último RA o criterio de cada lista absorbía la diferencia (por ejemplo, 14,26 % en lugar de 14,29 %).",
+   "ahora": "Los pesos se calculan con su valor exacto y se muestran con dos decimales; todos coinciden y la suma es exactamente 100 %. Cambian las tablas de ponderación, los cuadros de las unidades y el ejemplo de calificación.",
    "alcance": "menor"
   }
  ],
