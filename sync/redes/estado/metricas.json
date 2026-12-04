@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-04T08:08:57.036Z",
+  "fecha": "2026-12-04T21:13:14.078Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2026-12-04T21:13:11+0000",
+        "texto": "Para elegir preparador de Organización y Gestión Comercial (",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-12-01T14:48:01+0000",
         "texto": "¿Por dónde empiezas la programación de OGC?\n\n1) Por las base",
@@ -32,21 +39,22 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0
-      },
-      {
-        "fecha": "2026-11-22T13:40:35+0000",
-        "texto": "Castilla-La Mancha vuelve a convocar Organización y Gestión ",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
       }
     ]
   },
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 0,
-    "publicaciones": 7,
+    "publicaciones": 8,
     "ultimas": [
+      {
+        "fecha": "2026-12-04T21:12:56+0000",
+        "tipo": "CAROUSEL_ALBUM",
+        "texto": "Para elegir preparador de Organización y Gestión Comercial (",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/p/DgipHpQjSSB/"
+      },
       {
         "fecha": "2026-12-01T14:47:32+0000",
         "tipo": "VIDEO",
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/p/DgKsFGFjWcE/"
-      },
-      {
-        "fecha": "2026-11-22T13:40:15+0000",
-        "tipo": "CAROUSEL_ALBUM",
-        "texto": "Castilla-La Mancha vuelve a convocar Organización y Gestión ",
-        "me_gusta": 1,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/p/DgC7yEHn7LU/"
       }
     ]
   },
