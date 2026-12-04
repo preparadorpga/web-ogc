@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-03T08:01:48.462Z",
+  "fecha": "2026-12-04T08:03:28.102Z",
   "paginas": {
     "/": 200,
     "/tienda/": 200,
@@ -11,6 +11,11 @@
   "estado": "ok",
   "errores": [],
   "blog": [
+    {
+      "titulo": "La formación en empresa en la programación de OGC: régimen general, intensivo y cómo se evalúa",
+      "enlace": "https://organizacionygestioncomercial.es/blog/formacion-en-empresa-fp-dual-programacion-ogc/",
+      "fecha": "2026-12-04T08:00:00.000Z"
+    },
     {
       "titulo": "Crédito documentario en los supuestos de OGC: plazos, partes y coste con las UCP 600",
       "enlace": "https://organizacionygestioncomercial.es/blog/credito-documentario-ucp-600-supuestos-ogc/",
@@ -30,11 +35,6 @@
       "titulo": "Valor en aduana e IVA a la importación: un ejemplo con FCA resuelto y comentado",
       "enlace": "https://organizacionygestioncomercial.es/blog/supuesto-resuelto-incoterms-valor-en-aduana/",
       "fecha": "2026-11-22T08:00:00.000Z"
-    },
-    {
-      "titulo": "Incoterms 2020 en los supuestos de OGC: los nueve errores que más puntos quitan",
-      "enlace": "https://organizacionygestioncomercial.es/blog/errores-incoterms-2020-supuestos-ogc/",
-      "fecha": "2026-11-19T00:15:00.000Z"
     }
   ]
 }
