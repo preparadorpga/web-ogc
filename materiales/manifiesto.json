@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-materiales",
  "formato": 1,
- "serie": 1796158739,
- "fecha_unix": 1796158739,
- "fecha": "2026-12-01T21:58:59+01:00",
+ "serie": 1796371528,
+ "fecha_unix": 1796371528,
+ "fecha": "2026-12-04T09:05:28+01:00",
  "clave_id": "a3d210574e6a6c7c",
  "version_productos": "2026-11-12b",
  "productos": {
@@ -203,21 +203,21 @@
   {
    "ruta": "temas/TEMA_02_OGC_Microeconomia.pdf",
    "tipo": "pdf",
-   "blob": "b/ded43368f5c64e9f37ca958842b4f985.bin",
-   "bytes": 934892,
-   "sha256": "63b96c3846b94d8bff798c8f8d551f9520e1cc4d6a4997eb3e2eb0cbf6e9fc24",
-   "bytes_cifrado": 934925,
-   "sha256_cifrado": "dd162376bfa0fddaed23db8287b7921c4248088ddea39137b4955e04e1f0b767",
-   "origen_sha256": "3d1705d4405f6d6df8be4ca5c9638245349a6371639eb93f34db667fa38de53b",
-   "actualizado": "2026-11-29",
+   "blob": "b/4e38c5d3fa81c858b9e558d384594b10.bin",
+   "bytes": 935076,
+   "sha256": "73a211b51e4b7b286ac42702d209326a23930f380bd650c15d2ba901c81871f6",
+   "bytes_cifrado": 935109,
+   "sha256_cifrado": "ea0b40ecdaf6d8fc37e778458aa12354179cb569219206bb297e7cad9c93d590",
+   "origen_sha256": "42dd362325a4ddf79ae5dce2f38ad40bb7e886d0350a22b4a48b47f60cbb98d1",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 905008,
+    "xref": 905192,
     "size": 1483,
     "raiz": "1 0 R",
     "encrypt": "1482 0 R",
-    "id": "[<ec76c4288573e82188d8e1bafd03ef98><1bb0862df474d51eb70adc75b6dc852a>]",
+    "id": "[<e2467bec76d3c1ad01b9f0444cf4e8c6><ee0e4251b04190c4481457db1f81818d>]",
     "formato": 1,
-    "clave": "4db718982825766d24ba5d1cbd3d4725b563b32f7a582d6e278733408684a990",
+    "clave": "705a9b687e9269c1d560b589fc115cb3b8a5deb697fae01435adf098805f258a",
     "paginas": 25,
     "logo": [
      600,
@@ -238,26 +238,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Dato de inflación actualizado con la última publicación del INE."
   },
   {
    "ruta": "temas/TEMA_03_OGC_Macroeconomia_Balanza_de_Pagos.pdf",
    "tipo": "pdf",
-   "blob": "b/132c8edae3f3a19ec248a2c36aa9694c.bin",
-   "bytes": 816221,
-   "sha256": "bf938c040854382fafde2eca065b77240f1c3e4d5f3ce2c41c392fc26cd60ca8",
-   "bytes_cifrado": 816254,
-   "sha256_cifrado": "29f70c952ed371f3cc8fb5e56116cf9de5eeb059c9c989fe0ea28c8be4424e6b",
-   "origen_sha256": "f001702f5d774ebf8d0a6508fe536ca91ff12287195e86178d85b867842ace6f",
-   "actualizado": "2026-11-29",
+   "blob": "b/93e1e60e4c849500f50b48e80c2eabf4.bin",
+   "bytes": 819320,
+   "sha256": "0d324b683aa3b4317db20980309029f0f97ae949c7dea8647d0692f67f6a2ff6",
+   "bytes_cifrado": 819353,
+   "sha256_cifrado": "ed8532be23c11d0835ca8280e5d2b1b49694d8777a285ed58eb9bdba7a3d5b15",
+   "origen_sha256": "0fdc091d6073f1c2552eef293c9a11c19354aaecef514874e853668b0bfa8064",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 789137,
-    "size": 1343,
+    "xref": 792016,
+    "size": 1354,
     "raiz": "1 0 R",
-    "encrypt": "1342 0 R",
-    "id": "[<1df418ecbe8582ed4a33c0669bd8051f><1bb0862df474d51eb70adc75b6dc852a>]",
+    "encrypt": "1353 0 R",
+    "id": "[<7581a5f8a971689ad1103e3c6f9d85f4><ee0e4251b04190c4481457db1f81818d>]",
     "formato": 1,
-    "clave": "b1f079e2a2dc3d75db6e09114aef99c599905de47fcfbb4a7d45d0bf918b2fbf",
+    "clave": "17088b35741abc00e508c4204586add66e589e8f1546e19b23e03d9da23e0cf5",
     "paginas": 23,
     "logo": [
      600,
@@ -278,26 +278,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Inflación actualizada (tabla 3 con octubre definitivo y noviembre adelantado), PII del segundo trimestre de 2026 añadida, remisión a los temas 40-43 corregida y opción c) de la pregunta 18 del test redactada con precisión (la respuesta sigue siendo c)."
   },
   {
    "ruta": "temas/TEMA_04_OGC_Sectores_economicos_comercio_transporte.pdf",
    "tipo": "pdf",
-   "blob": "b/39165905a5f61a921f8c50a9a1ff225d.bin",
-   "bytes": 881140,
-   "sha256": "f4675da94b27b53f9c7cec62f842477557fa921281526bbce046e3aa8c9caad5",
-   "bytes_cifrado": 881173,
-   "sha256_cifrado": "5a49a2a1c2cb80e84395c7210d12d267d940dfa287b3848d5fef11cad9eaac52",
-   "origen_sha256": "0d4e565c85186d64aeb9bdaef1ceadcf2adc4c709744b96558cd0dcbfc2cd951",
-   "actualizado": "2026-11-29",
+   "blob": "b/12ff94a1c72adfbaa3e9997ecd05aea8.bin",
+   "bytes": 882953,
+   "sha256": "d653fdc4acac271cd4c978ecddeae6b24504feda13ec7ec2ef5a546556573e8a",
+   "bytes_cifrado": 882986,
+   "sha256_cifrado": "7c84e35213ae3b9e838ea7c4489a41d77f0a0df0ae8c09b7fadd17b3bb486eb5",
+   "origen_sha256": "13c94c844d00470dc539c596b50472f56c437be39288fb0028da102f67ec81a5",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 847976,
-    "size": 1647,
+    "xref": 849769,
+    "size": 1648,
     "raiz": "1 0 R",
-    "encrypt": "1646 0 R",
-    "id": "[<df80282d7f17d2fafed9cfb6353f86b3><1bb0862df474d51eb70adc75b6dc852a>]",
+    "encrypt": "1647 0 R",
+    "id": "[<4dd3e95486d304be8f553b610847a065><ee0e4251b04190c4481457db1f81818d>]",
     "formato": 1,
-    "clave": "55d59b4f8b9f7b4480f4bd340e4912c8a3ba383f2bdc4d733ee0037b62cbd20a",
+    "clave": "a90a6dfc3f0f80192c71cb886a9ccd94a19c65a4a1ec7b64cccff4db88b128ba",
     "paginas": 25,
     "logo": [
      600,
@@ -318,26 +318,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Corregido un redondeo en el ejemplo de Logista y actualizados el IPC y el comercio minorista de octubre de 2026."
   },
   {
    "ruta": "temas/TEMA_05_OGC_Analisis_mercado_segmentacion.pdf",
    "tipo": "pdf",
-   "blob": "b/8f10efee07ef45133ca42cdca26787d6.bin",
-   "bytes": 759608,
-   "sha256": "3c31a2673081b3affe0e2fae2c9f6b14ff2f42743615f247b26e6e23a1799c49",
-   "bytes_cifrado": 759641,
-   "sha256_cifrado": "1a6c3966b8ad830628e1278889023b4706c82dacd7bd9b5d09de86bfeb80906a",
-   "origen_sha256": "ec4dfbb7835b4add9c5e50e4cd0eadd2331b6bb907ef002121510dc83d0ef07a",
-   "actualizado": "2026-11-29",
+   "blob": "b/9d391bf8e66ef31a74953d0f6c98496f.bin",
+   "bytes": 759901,
+   "sha256": "ceedc15726a02a8595a2b867cc79840164445f90a2c26ee4eb3ebfd8decf61aa",
+   "bytes_cifrado": 759934,
+   "sha256_cifrado": "b3d3865e1aae6920b57aa96224620f311289bc594877b91115ee50e8d79f6a08",
+   "origen_sha256": "44865993b5e536e54e39f1fe6312be3219bc9a30a3e9bc2be3dae6305d36237d",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 729844,
+    "xref": 730137,
     "size": 1477,
     "raiz": "1 0 R",
     "encrypt": "1476 0 R",
-    "id": "[<f54cd6bbec639e94e30c0a73d7b1ad41><ab6b26486ca09f4a5b44a8ca8646159b>]",
+    "id": "[<ed861cff13339927034fcb649ee63b75><ee0e4251b04190c4481457db1f81818d>]",
     "formato": 1,
-    "clave": "3ea4d064fae2ca23ceea8232710f41b6965f21e5ecd040000f27bed088b4e4b9",
+    "clave": "a8857a21b6fd96386297f9494fc02d4953dc0d51baeacbc782df39659b95e979",
     "paginas": 25,
     "logo": [
      600,
@@ -358,26 +358,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
+   "novedades": "Población y hogares actualizados con la Estadística Continua de Población a 1 de octubre de 2026 y recalculados todos los ejemplos que dependen de ellos (embudo, segmentos, caso Lidl, test y esquema). Se corrige además un redondeo del mercado objetivo (560,9 en lugar de 561,0 con los datos anteriores)."
   },
   {
    "ruta": "temas/TEMA_06_OGC_Investigacion_de_mercados.pdf",
    "tipo": "pdf",
-   "blob": "b/495ff1b1262e626af9f6c973cbd58952.bin",
-   "bytes": 856701,
-   "sha256": "82dd5d2573ce89ca8577a7d75695f2f8a7b5c38a63c9e423ae53310f5766e176",
-   "bytes_cifrado": 856734,
-   "sha256_cifrado": "075afb72e2c40b2433fc6def20ff1294e639e3f387102e50a01be5e199b87159",
-   "origen_sha256": "6242e5e0e9e5427875f16f337b22447b584de957ede4f018e93abbedb98c5acb",
-   "actualizado": "2026-11-29",
+   "blob": "b/1738e14631ee6f760c4117798787e100.bin",
+   "bytes": 856717,
+   "sha256": "83238482213895c1c8742e3fd3a913b21aa092e3308049bba7cabbb08beda15c",
+   "bytes_cifrado": 856750,
+   "sha256_cifrado": "30884c64ce7a7f4f79905d6b0be344f8afa775bee3575cbf0c046dd63647ca9b",
+   "origen_sha256": "e502cf230cdcead3e3ae620b139c578b73a9ed3b0e740fa733da60c56c810da8",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 828177,
+    "xref": 828193,
     "size": 1415,
     "raiz": "1 0 R",
     "encrypt": "1414 0 R",
-    "id": "[<535d2368e4198e11460df9b6e1ff069a><1bb0862df474d51eb70adc75b6dc852a>]",
+    "id": "[<0818613acc102a52f4047ed9925694d7><ee0e4251b04190c4481457db1f81818d>]",
     "formato": 1,
-    "clave": "6232ea8fa6cd2a1226e4d8037281f7be992cb13a6d2bddaf10c6343e0f79ddd2",
+    "clave": "cf6d315e83fcb5d2d42da1e4e779ac3142280ef82ebce7e3feba5c2d9774d1a0",
     "paginas": 22,
     "logo": [
      600,
@@ -398,26 +398,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Fecha del Reglamento de IA redactada en presente, porque ya ha pasado."
   },
   {
    "ruta": "temas/TEMA_07_OGC_Analisis_estadistico_y_muestreo.pdf",
    "tipo": "pdf",
-   "blob": "b/404dd845abbaf94641a4ab6e5e0aee7f.bin",
-   "bytes": 802327,
-   "sha256": "1d39f67def348fe499de697c423d18b6697f7217ad6f0c603fc6f9082c00f5cf",
-   "bytes_cifrado": 802360,
-   "sha256_cifrado": "ec7ddfb0b179ebb2c52a67d363dab50760993a10550ef7fbee727dc1f49ab665",
-   "origen_sha256": "16b0350ab13e183a5429908a7c8402e23c371e28d7c0136f134ad3cd8ddf27af",
-   "actualizado": "2026-11-29",
+   "blob": "b/195f6279ff0adb5ebc66572404067306.bin",
+   "bytes": 802894,
+   "sha256": "63cd3fe8c56d8fed5f892807e8ecaed58d0a1b8fabf1a0d26186416da0f3a9cf",
+   "bytes_cifrado": 802927,
+   "sha256_cifrado": "de4271b6cc5124ebf4bde5d7ab42744dd11f6e07a6e870dbe706d90041c9bc0b",
+   "origen_sha256": "386850df6c1975337307c2c912f1418257ac1a0dfe3cfbd7a8133f9fd01d1ada",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 774043,
-    "size": 1403,
+    "xref": 774590,
+    "size": 1404,
     "raiz": "1 0 R",
-    "encrypt": "1402 0 R",
-    "id": "[<39fe7f6690511b44827c2acc2ed6814e><1bb0862df474d51eb70adc75b6dc852a>]",
+    "encrypt": "1403 0 R",
+    "id": "[<6ac09fa518597ca844a313423a61525a><dca0733dc83d5a1a93579e11260c66a5>]",
     "formato": 1,
-    "clave": "5f1694d984a8a5229bc0971cdf67715103010ff79b98b2aac2b89b1ccfb76ab3",
+    "clave": "ada468e911970e940d4d3aac31d4d5291275a41e5b155e4ac340d738d81947d7",
     "paginas": 22,
     "logo": [
      600,
@@ -438,26 +438,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Ejemplo 7 actualizado con los hogares de la ECP a 1 de octubre de 2026 y aclarado de dónde salen los 384 hogares compradores."
   },
   {
    "ruta": "temas/TEMA_08_OGC_Estadistica_descriptiva_y_numeros_indices.pdf",
    "tipo": "pdf",
-   "blob": "b/7a1185e336c0484d1f6761a217abf8c6.bin",
-   "bytes": 875421,
-   "sha256": "2ed51b9b18632487c2567c409e00a0fc0efa7e7c40f07e2ed5e5a5fe5ca0efac",
-   "bytes_cifrado": 875454,
-   "sha256_cifrado": "db16ddcd8f85d053872ec6f5b1ed904492de0b7652a79d642627e14a5b5d7f76",
-   "origen_sha256": "86dc0a910a341c83e4c4350af905899d83c278c17aead554c5e9798f7ee44f75",
-   "actualizado": "2026-11-29",
+   "blob": "b/3d3dc0e06ae007ebc571db3323467064.bin",
+   "bytes": 877024,
+   "sha256": "c064620ac3ced20307f13d06f360d615303e2fdbf06a2c3334b183ba3a7adfc2",
+   "bytes_cifrado": 877057,
+   "sha256_cifrado": "62cd9946180cd11926c8134fb5d0fe943d6007e6e3e92d97d4ca97beb36e65ed",
+   "origen_sha256": "e1fcd2c71d48418b960660091edb2500c1f57c953d637990506567ab094e4373",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 841697,
-    "size": 1675,
+    "xref": 843240,
+    "size": 1678,
     "raiz": "1 0 R",
-    "encrypt": "1674 0 R",
-    "id": "[<142e6a55047b2d40e504e9ff73c91055><ab6b26486ca09f4a5b44a8ca8646159b>]",
+    "encrypt": "1677 0 R",
+    "id": "[<4d870cd015f87a3a4b23b7f61f63d16b><dca0733dc83d5a1a93579e11260c66a5>]",
     "formato": 1,
-    "clave": "fafcd6372fc20163513503d385a864362a1b2ff5346d0bed0e94e0007e14f268",
+    "clave": "a5af09307fa64729265b0ef596fb7219cfb5aca402e4f7eacd3921f8193fc26f",
     "paginas": 21,
     "logo": [
      600,
@@ -478,66 +478,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
+   "novedades": "IPC y comercio minorista actualizados con las notas del INE de noviembre."
   },
   {
    "ruta": "temas/TEMA_09_OGC_Marketing_en_la_empresa.pdf",
    "tipo": "pdf",
-   "blob": "b/85519e7f95c34b005042be5f36e27f5f.bin",
-   "bytes": 825096,
-   "sha256": "7f7dbd971d8678b4eda45e08b4c578809a94ea9e2fe6289a47b29e903eab4760",
-   "bytes_cifrado": 825129,
-   "sha256_cifrado": "e75d3ee52914646807f1f1a9a8d2abfb9067989ba6dcd7e02bd9e33199f26613",
-   "origen_sha256": "4385a9aee04f671ea1ffc8f4fffc547c5da6bcaacc05290081bfdd8b4f2d16fd",
-   "actualizado": "2026-11-29",
+   "blob": "b/1acf04d21fc000b41ab6405f49810eb3.bin",
+   "bytes": 827523,
+   "sha256": "8ee997f78bee6f1eba9da34314856f3a32cbaf237d80995eaf348c24d75bdc1d",
+   "bytes_cifrado": 827556,
+   "sha256_cifrado": "549025b25dfee99358463813134f7c2dc0036115b8d4858fae113a643a8a0363",
+   "origen_sha256": "e9026007546dabe508e5763cf23f5fc2215d243b26871dd4277da14015b6f31c",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 795532,
-    "size": 1467,
+    "xref": 797839,
+    "size": 1473,
     "raiz": "1 0 R",
-    "encrypt": "1466 0 R",
-    "id": "[<94c82584fd1d427342952504439b549d><ab6b26486ca09f4a5b44a8ca8646159b>]",
+    "encrypt": "1472 0 R",
+    "id": "[<26e14167c5952919ce8fb8d44fec7298><dca0733dc83d5a1a93579e11260c66a5>]",
     "formato": 1,
-    "clave": "c78cb38f159585b6ffbc693289996af6ba2e91f7e79a649a8ba31ba4aed4523c",
-    "paginas": 23,
-    "logo": [
-     600,
-     306
-    ],
-    "sellos": [
-     {
-      "obj": 10,
-      "gen": 0,
-      "caja": [
-       0.0,
-       0.0,
-       595.303937007874,
-       841.889763779528
-      ],
-      "rot": 0,
-      "paginas": 23
-     }
-    ]
-   },
-   "novedades": "Bibliografía verificada en catálogos y editoriales: corregidos datos de edición, editorial, traductor o coautores y añadidos autores clásicos comprobados."
-  },
-  {
-   "ruta": "temas/TEMA_10_OGC_Politica_de_producto.pdf",
-   "tipo": "pdf",
-   "blob": "b/f775ff906e907320ea1b8e61b963eb8f.bin",
-   "bytes": 879199,
-   "sha256": "74a2189652e63269d6c47285022ae562fc0ad0b7b8d0dc63c1d5658112def891",
-   "bytes_cifrado": 879232,
-   "sha256_cifrado": "6356d2813586a19302e21702357577b283d40a59fe383bf8d790d35b076da62d",
-   "origen_sha256": "01dd0b7523bc28ca58e022ef95011750f512180f5f2536b466d88d0f20856aa3",
-   "actualizado": "2026-11-29",
-   "mapa": {
-    "xref": 847795,
-    "size": 1559,
-    "raiz": "1 0 R",
-    "encrypt": "1558 0 R",
-    "id": "[<48926a04d3f534b14fccb6c8720eab32><c18351e61a415902c84f7cd43ae5d9c6>]",
-    "formato": 1,
-    "clave": "155ccca2dcb82376670c58c16ff90542bd5727ab8cb367bc2441f4779f3e306f",
+    "clave": "d9d2a33fedacbd57007ca96f0e5fc1d5cc5a84adece8bf7a00372b4a7a261426",
     "paginas": 24,
     "logo": [
      600,
@@ -558,7 +518,47 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Dato de inflación actualizado."
+  },
+  {
+   "ruta": "temas/TEMA_10_OGC_Politica_de_producto.pdf",
+   "tipo": "pdf",
+   "blob": "b/c5635a58c5c2d4e3dc85f6c1fb4d19fe.bin",
+   "bytes": 880906,
+   "sha256": "4ec264f95badd0993206924f4ae8165dfe878394337f96a2410fe2d8d054fd38",
+   "bytes_cifrado": 880939,
+   "sha256_cifrado": "1cf4c931ffb86e53c8e8d24558d6b04f4deb616ed95b0a0bf316089bc56add16",
+   "origen_sha256": "b7017ee4245d3a8c498f2e624e492d33f9d73e4097693efe92dd431f1c290812",
+   "actualizado": "2026-12-04",
+   "mapa": {
+    "xref": 849502,
+    "size": 1559,
+    "raiz": "1 0 R",
+    "encrypt": "1558 0 R",
+    "id": "[<693580249df140e9fb081b63d50ac0ca><dca0733dc83d5a1a93579e11260c66a5>]",
+    "formato": 1,
+    "clave": "8c5a27b2df81d176421c69643a86ebff6a45a2a99728639d4657622f0f427db5",
+    "paginas": 24,
+    "logo": [
+     600,
+     306
+    ],
+    "sellos": [
+     {
+      "obj": 10,
+      "gen": 0,
+      "caja": [
+       0.0,
+       0.0,
+       595.303937007874,
+       841.889763779528
+      ],
+      "rot": 0,
+      "paginas": 24
+     }
+    ]
+   },
+   "novedades": "Corregida una contradicción sobre envases: el Reglamento (UE) 2025/40 ya ha derogado la Directiva 94/62/CE (desde el 12/8/2026, con disposiciones transitorias). Índice y mapa del apartado 6 alineados con su título e IPC actualizado."
   },
   {
    "ruta": "temas/TEMA_11_OGC_Politica_de_precios.pdf",
@@ -723,21 +723,21 @@
   {
    "ruta": "temas/TEMA_15_OGC_Sistemas_gestion_informacion.pdf",
    "tipo": "pdf",
-   "blob": "b/04cd44935c0faf5992260f0bb0f728fc.bin",
-   "bytes": 744421,
-   "sha256": "b409725a07d7f20d6c5930a557467d8002d88115a36d0d15eaa21e05e75934d3",
-   "bytes_cifrado": 744454,
-   "sha256_cifrado": "3451e9edc12b61729862da5116bcbe4b67996490f6921ce10065d90ff993831c",
-   "origen_sha256": "2be043bb719d980873d83d71b3bdbd207334041591d3348362016523f1b7db85",
-   "actualizado": "2026-11-29",
+   "blob": "b/39b710d90009a34dc75c30982bd423b5.bin",
+   "bytes": 744295,
+   "sha256": "1a1a3b3c1b643c1a394747d9cfe0099ab5b0db2a0c2908af6979a2422d970523",
+   "bytes_cifrado": 744328,
+   "sha256_cifrado": "1e3d9b07c82a7b0f9d8c5e3d4ff1a9344a3f027038060db11368813afdd31602",
+   "origen_sha256": "4fa929436333043117cfa957485d64221cf475fe07b6e8eaa9f697da5bb3d833",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 719277,
+    "xref": 719151,
     "size": 1246,
     "raiz": "1 0 R",
     "encrypt": "1245 0 R",
-    "id": "[<e1fc4e27a2310310e186c33abef55725><26eb01067e2c7a98374502c1c51b6f41>]",
+    "id": "[<928f7b8c27094362340e84f59ae43b13><dca0733dc83d5a1a93579e11260c66a5>]",
     "formato": 1,
-    "clave": "43d1f843073fbb07f5b9581d6b15f08b39dbf5c22a8fc34ba42de9fbbdd088f0",
+    "clave": "55807e0d4cfb09d956e7c0b3794be1b9ee085d21ec8a52bdf957dec9617efe14",
     "paginas": 23,
     "logo": [
      600,
@@ -758,26 +758,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028»."
   },
   {
    "ruta": "temas/TEMA_16_OGC_Proceso_de_compra_proveedores.pdf",
    "tipo": "pdf",
-   "blob": "b/68b66e6fc303062482e926608abac7ba.bin",
-   "bytes": 843599,
-   "sha256": "0f7cf2ba1bf13dfdaf44679328380d0b14add24b1a1e47afcd7ee0c68ac889b3",
-   "bytes_cifrado": 843632,
-   "sha256_cifrado": "bf204960783c35fb713580c3773e3741dc2666ce1ffa0b813d48c173482eb94d",
-   "origen_sha256": "d7fae2749eff8dfa96cbcbc0d5ad7e246666e8a881d7d37045e492a1965b5d79",
-   "actualizado": "2026-11-29",
+   "blob": "b/e7582e41d441ef2bf12d5613632954fd.bin",
+   "bytes": 843250,
+   "sha256": "399ecc8146a316d4a5480268b9799e3b34e97e1bf6d6a64dea31f5ef4504eea3",
+   "bytes_cifrado": 843283,
+   "sha256_cifrado": "bf6144f711a28ad2cf46d3f50b7850dd33050ada9ece2a1b58df55e5be4f470f",
+   "origen_sha256": "1f6f6e0db88ec6559dd6a2e2c435a5656f8d452ef2b50d4f2430a05b41ab6b62",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 814055,
+    "xref": 813706,
     "size": 1466,
     "raiz": "1 0 R",
     "encrypt": "1465 0 R",
-    "id": "[<541c08d3927bdfbe898491102411e984><26eb01067e2c7a98374502c1c51b6f41>]",
+    "id": "[<8ac468cfffbd817347a3537dfa27288b><dca0733dc83d5a1a93579e11260c66a5>]",
     "formato": 1,
-    "clave": "040899ff85d8f2ad6f457f39b92bea366b8dc392fbd517cd0ca08fc7fac03a77",
+    "clave": "5d936df322ed3fcc696df15974c2ecf3f9162485be17006af16dcb9632853373",
     "paginas": 23,
     "logo": [
      600,
@@ -798,7 +798,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028»."
   },
   {
    "ruta": "temas/TEMA_17_OGC_Contrato_de_compraventa.pdf",
@@ -883,22 +883,22 @@
   {
    "ruta": "temas/TEMA_19_OGC_Terminal_punto_de_venta_medios_de_pago.pdf",
    "tipo": "pdf",
-   "blob": "b/9d0c220579da4e44d83982a506a87a2d.bin",
-   "bytes": 863333,
-   "sha256": "45d0a63b2fa909df46c8e62b4d8bc24d2a9823b3013f2410af75f55c60925642",
-   "bytes_cifrado": 863366,
-   "sha256_cifrado": "abcdeeb23869ae0056e40ed7068a80a072865760c638c65b7ef1cc3814a35668",
-   "origen_sha256": "150f335bce81e505c84cfa20efcfbbbc6a885f57bd497cd6469b569cba023941",
-   "actualizado": "2026-11-29",
+   "blob": "b/aa1cedaa5607227e3844a4597283216c.bin",
+   "bytes": 865076,
+   "sha256": "8ad230fa54dad5c8544252690b3fed7fa7daa015d937ffaf59ecc66e26a77497",
+   "bytes_cifrado": 865109,
+   "sha256_cifrado": "78502e49fc5937b93d4be8a5969f472d462460c4396592ab8af70f6d894d9d2a",
+   "origen_sha256": "516afac8444dbef02d70814d37fbdf675533fb8318672d5481d0e20b168f9371",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 835049,
-    "size": 1403,
+    "xref": 836712,
+    "size": 1407,
     "raiz": "1 0 R",
-    "encrypt": "1402 0 R",
-    "id": "[<9ee55253fdd1b10a1afecc39108e89a9><26eb01067e2c7a98374502c1c51b6f41>]",
+    "encrypt": "1406 0 R",
+    "id": "[<a72b67ed2cd7e25ade60951fbc443a51><dca0733dc83d5a1a93579e11260c66a5>]",
     "formato": 1,
-    "clave": "17bfd172e3a3197380525c391fbc0b165ba66a7d15bfe5a69abc927622bd433c",
-    "paginas": 23,
+    "clave": "c9ce49873c0a271ae03ce8556162fef6f1a1ca514f8a28af35954848a2ce1e81",
+    "paginas": 24,
     "logo": [
      600,
      306
@@ -914,11 +914,11 @@
        841.889763779528
       ],
       "rot": 0,
-      "paginas": 23
+      "paginas": 24
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028»."
   },
   {
    "ruta": "temas/TEMA_20_OGC_Proceso_de_comunicacion.pdf",
@@ -1162,21 +1162,21 @@
   {
    "ruta": "temas/TEMA_26_OGC_Impuestos_indirectos_IVA.pdf",
    "tipo": "pdf",
-   "blob": "b/1f041417bc96bf0859256432b4285d2a.bin",
-   "bytes": 796879,
-   "sha256": "8bf997424c805245ab8b0b3da3d931f476aa6a0b55ed0357d19a685fc9eb8746",
-   "bytes_cifrado": 796912,
-   "sha256_cifrado": "4fef61b97b4693b045a42bccedac96f050c235a624f8a08d6f938c441dda7b3e",
-   "origen_sha256": "569381090e1c42e47c6b307af01152b087c3386d0a8c12da5a8d17a5bf3bc102",
-   "actualizado": "2026-11-29",
+   "blob": "b/5b7af72108cb68ec200f8056d5822ecf.bin",
+   "bytes": 797169,
+   "sha256": "142f7a6d3da2df3995b2adc0a0b6374d31d79aca0c47d1a3d768f4e2a6081688",
+   "bytes_cifrado": 797202,
+   "sha256_cifrado": "faf6fa55572e852a6679d5926a1013b685382f06ddf1a9fb97adfde0b44c259b",
+   "origen_sha256": "773c187f3de5fa65fcebe05a8cce7f576c65f91d43f92f5a1c1e8ec60f129988",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 770715,
+    "xref": 771005,
     "size": 1297,
     "raiz": "1 0 R",
     "encrypt": "1296 0 R",
-    "id": "[<1437ab528bc59e70c78592cde26f53e5><b17dca281adbb641c0b46bffd81a5f2e>]",
+    "id": "[<e6ca739f759e1fa4df5773ceb9c1463a><008348b52fdcd050c1cacd7a9b3ea8f8>]",
     "formato": 1,
-    "clave": "ebe20122050402e141a1cc40d1fe57eba7ed7a8065e75bf8be5b2a1d3b3f2a28",
+    "clave": "6d62d045cd3750b42418ac32c05d98f6d37c4f243ce65a2a5170238dcd2a6656",
     "paginas": 23,
     "logo": [
      600,
@@ -1197,26 +1197,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028». Se añade también el nuevo régimen de declaración anual del IVA (REDA) para quien no supere 85.000 € desde 2027."
   },
   {
    "ruta": "temas/TEMA_27_OGC_Impuestos_directos_empresa.pdf",
    "tipo": "pdf",
-   "blob": "b/3b927d14ed072108b3817128a0c055cb.bin",
-   "bytes": 892594,
-   "sha256": "ad380c5561d8d52f73caece8caed7a9c7ae6c4c6b10288c14a94e4aea1ed61a9",
-   "bytes_cifrado": 892627,
-   "sha256_cifrado": "8bd463fe1c81394bd75f5486170d41e6ef4396cab114806e09ee2141f2590e4a",
-   "origen_sha256": "790fb23a0ff731213dc9a8f90114eba204c6756b4ea4704f5cb71f76cdfd9d6f",
-   "actualizado": "2026-11-29",
+   "blob": "b/ff0d07e7caeb971be55bf415c3ba66f2.bin",
+   "bytes": 892712,
+   "sha256": "1f7c56092ce51c966017ca3c4c307366b7815d891b9690c8692062c5968ae00b",
+   "bytes_cifrado": 892745,
+   "sha256_cifrado": "c12981a43c3fb99136e03e4aad277b30456b5fa2ad29770bcca2c682d1feca2b",
+   "origen_sha256": "0b70ff4b2a070e3fbac69fa0414fb6c463e379d43d3d7b6d059e5f9a8965a9c0",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 864150,
+    "xref": 864268,
     "size": 1411,
     "raiz": "1 0 R",
     "encrypt": "1410 0 R",
-    "id": "[<0579a9eb9556521cb77d58aedab0fc84><b17dca281adbb641c0b46bffd81a5f2e>]",
+    "id": "[<c851e867cb27bccdf05798e9422cf5b5><008348b52fdcd050c1cacd7a9b3ea8f8>]",
     "formato": 1,
-    "clave": "d048ea3182a791c9450423ad790ff0b57396ec8118168180b3b354b482d33cb8",
+    "clave": "c44addde153f31b3aa253b44be9f85a160213b1f915e1b32c21a28d4c420d76a",
     "paginas": 24,
     "logo": [
      600,
@@ -1237,26 +1237,26 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028». Además, desde 2027 el pago fraccionado del modelo 130 baja al 19 % si la cifra de negocios es inferior a 250.000 € y se exime del 130 a quien, con menos de 85.000 €, obtiene habitualmente cuota negativa (RDL 43/2026)."
   },
   {
    "ruta": "temas/TEMA_28_OGC_Contabilidad_Plan_General_Contable.pdf",
    "tipo": "pdf",
-   "blob": "b/b7b1b7129d842438364f2e0b9447659a.bin",
-   "bytes": 855448,
-   "sha256": "002bb4b9a9e60d211e0007294a29ca952f936bd805783366eb608d5e32529c6d",
-   "bytes_cifrado": 855481,
-   "sha256_cifrado": "9c00b02907d0159359380e4c343efc7dea1a232bae6c9a89cabd130f930ba330",
-   "origen_sha256": "e0c3091f215b7c894fa02c2169083edf6b50c4bfd3c2b3c6e7445f8e62263b76",
-   "actualizado": "2026-11-29",
+   "blob": "b/ecdbc9dfbcb9f3bc12b9badd43a3f4aa.bin",
+   "bytes": 855385,
+   "sha256": "b71cf54930e617930516f742a4b0ebf666ee63a762785e8203b55f78fa6321a9",
+   "bytes_cifrado": 855418,
+   "sha256_cifrado": "e4f204fc613b2bd217a6d583212241c23da81c7fd42b83394dc035afb541b89f",
+   "origen_sha256": "c5f4f1b34094fb20bc31e2279ba117bf66246588631cfcafeb7f22a79f4a96f5",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 823304,
+    "xref": 823241,
     "size": 1596,
     "raiz": "1 0 R",
     "encrypt": "1595 0 R",
-    "id": "[<d132c3fbd27e0e5c4bce19213c56b727><251597f97a0b152977e973ec83abcad5>]",
+    "id": "[<b3dd98663972cd609e830d4b536d497c><008348b52fdcd050c1cacd7a9b3ea8f8>]",
     "formato": 1,
-    "clave": "41991a3f73432acc7615a01e06c16cc59b85d12bc89190abf6cca6462e429975",
+    "clave": "8a5f77b53ba0439022665573f12638ba1ac2075e82ce323e0c9c2511d4eba945",
     "paginas": 21,
     "logo": [
      600,
@@ -1277,7 +1277,7 @@
      }
     ]
    },
-   "novedades": "Bibliografía ampliada y verificada: nuevos autores clásicos y recientes integrados en el desarrollo del tema, con sus referencias APA 7 en el apartado 11."
+   "novedades": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028»."
   },
   {
    "ruta": "temas/TEMA_29_OGC_Analisis_economico_financiero.pdf",
@@ -3081,21 +3081,21 @@
   {
    "ruta": "practica/PRACTICA_03_OGC_Empresa_fiscalidad_contabilidad_RRHH.pdf",
    "tipo": "pdf",
-   "blob": "b/c4a4abcb13a0bb0dfc7a9912a997ef9d.bin",
-   "bytes": 916642,
-   "sha256": "7daa005bb1c6cc464e61b44e28a9b486f59a13990dff8fbec4eb6b0ce08e6334",
-   "bytes_cifrado": 916675,
-   "sha256_cifrado": "5e027a672d7bc2bcf31f53e2d15f35c832b5b13a644b2c5f7d80470337309249",
-   "origen_sha256": "954ff1cd55a502a61719226807e1282f93e54a5d73d1ad6d1110fb7c5d3980f0",
-   "actualizado": "2026-11-12",
+   "blob": "b/e4d404f0195a0d433263aefd646c4b39.bin",
+   "bytes": 916812,
+   "sha256": "895cef52db176aadec560b7b18d3a42bddb1e36660661cebb92cb86a23f7ce79",
+   "bytes_cifrado": 916845,
+   "sha256_cifrado": "f787919e45a3f33e22d50df5b896fdda9ff2b9bb392e75170ab0dc678fafd11e",
+   "origen_sha256": "fc8c1f48a5110bd0cb9d65118df347ca4c30eaccf0bba0d75fd8c8a74408e67f",
+   "actualizado": "2026-12-04",
    "mapa": {
-    "xref": 843858,
+    "xref": 844028,
     "size": 3628,
     "raiz": "1 0 R",
     "encrypt": "3627 0 R",
-    "id": "[<7e8ac5ff7f777b8cc612d9af99cc4bb2><7f7040e20235a7158cb212d79dfca8ab>]",
+    "id": "[<42ece7f4e2dcb31dcddd428fec625d94><ed7f3a18c1bf151bf85d6db90cf1872a>]",
     "formato": 1,
-    "clave": "182aa323be91f8dd778d694b4ea726c193a20328f1a392cc73333ea185cad4fa",
+    "clave": "17fa6bc3a9f2f98f9ed36342c4ba03578945a33456954c0fa0195adc26bcf9a5",
     "paginas": 33,
     "logo": [
      600,
@@ -3115,7 +3115,8 @@
       "paginas": 33
      }
     ]
-   }
+   },
+   "novedades": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028»."
   },
   {
    "ruta": "practica/PRACTICA_04_OGC_Transporte_logistica_almacen.pdf",
@@ -4994,6 +4995,230 @@
    "nota": "Nuria, te dejo en tu zona de descargas el Plan de estudio OGC: los 32 temas que más rentan y, al lado de cada uno, la práctica que conviene repasar a la vez. No hace falta hacerlo perfecto: hace falta hacerlo cada semana. Sigue el orden del plan, marca lo que vayas cerrando y verás cómo el temario deja de ser una montaña. Cualquier duda, me escribes. ¡Vamos a por ello! Vicente",
    "ubicacion": "Documento nuevo en tu pack",
    "alcance": "amplio"
+  },
+  {
+   "id": "4b1025c3261f27b5",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "practica/PRACTICA_03_OGC_Empresa_fiscalidad_contabilidad_RRHH.pdf",
+   "titulo": "Supuesto práctico 3. Empresa, fiscalidad, contabilidad y RR. HH.",
+   "nota": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028».",
+   "ubicacion": "Marco teórico 1.8 (recuadro «Calendario VERI*FACTU»), caso práctico, apartado 7, y criterios de corrección. Ningún cálculo cambia.",
+   "antes": "VERI*FACTU obligatorio el 1 de enero de 2027 (contribuyentes del Impuesto sobre Sociedades) y el 1 de julio de 2027 (resto), con el aplazamiento a 2028 «anunciado y no publicado en el BOE».",
+   "ahora": "El Real Decreto-ley 43/2026, de 24 de noviembre (BOE de 25/11/2026), fija una fecha única: todos los obligados, también las sociedades, deben tener adaptados sus sistemas antes del 6 de octubre de 2028 (la misma fecha que la factura electrónica de las empresas de hasta 8 millones de euros).",
+   "alcance": "menor"
+  },
+  {
+   "id": "348f930191c4dad2",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_02_OGC_Microeconomia.pdf",
+   "titulo": "Tema 2. Microeconomía",
+   "nota": "Dato de inflación actualizado con la última publicación del INE.",
+   "ubicacion": "Apartado 1 (introducción), pág. 3; webgrafía.",
+   "antes": "IPC adelantado de octubre de 2026 (4,9 %).",
+   "ahora": "IPC definitivo de octubre de 2026 (4,9 %, subyacente 3,1 %; INE 13/11/2026) e indicador adelantado de noviembre (4,1 %, subyacente 2,6 %; INE 27/11/2026).",
+   "alcance": "menor"
+  },
+  {
+   "id": "58ed33519c2cf0a3",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_03_OGC_Macroeconomia_Balanza_de_Pagos.pdf",
+   "titulo": "Tema 3. Macroeconomía y balanza de pagos",
+   "nota": "Inflación actualizada (tabla 3 con octubre definitivo y noviembre adelantado), PII del segundo trimestre de 2026 añadida, remisión a los temas 40-43 corregida y opción c) de la pregunta 18 del test redactada con precisión (la respuesta sigue siendo c).",
+   "ubicacion": "Págs. 3, 7, 11, 13, 21 y 23 (introducción, tabla 3, condición de Marshall-Lerner en el test, apartado 4.5, esquema final y webgrafía).",
+   "antes": "Tabla 3 con octubre «adelantado» y septiembre sin subyacente; PII solo hasta 2025; test 18 c) «Las elasticidades suman más de uno».",
+   "ahora": "Septiembre y octubre de 2026: 4,9 % (subyacente 3,1 %); noviembre adelantado: 4,1 % (2,6 %). PII 2T 2026: −40,7 % del PIB; deuda externa bruta 168,4 %. Test 18 c): «La suma, en valor absoluto, de las elasticidades-precio de exportaciones e importaciones supera la unidad».",
+   "alcance": "menor"
+  },
+  {
+   "id": "dd70b39be25f8039",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_04_OGC_Sectores_economicos_comercio_transporte.pdf",
+   "titulo": "Tema 4. Sectores económicos, comercio y transporte",
+   "nota": "Corregido un redondeo en el ejemplo de Logista y actualizados el IPC y el comercio minorista de octubre de 2026.",
+   "ubicacion": "Págs. 4, 10, 15-16 y 18 (introducción, apartado 3.4, tabla 11, conclusión y webgrafía).",
+   "antes": "Tabla 11: total a tipos constantes 1.815,5 y efecto +31,5 millones (23,0 de 31,5). «75,6 % del VAB y 76,5 % del empleo en 2026».",
+   "ahora": "1.815,6 y +31,4 millones (23,0 de 31,4; Italia sigue siendo el 73 %). «75,6 % del VAB en 2025 y 76,5 % del empleo en el tercer trimestre de 2026». ICM de octubre: −1,0 % (serie corregida).",
+   "alcance": "menor"
+  },
+  {
+   "id": "8ab151ed92dc0c63",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_05_OGC_Analisis_mercado_segmentacion.pdf",
+   "titulo": "Tema 5. Análisis del mercado y segmentación",
+   "nota": "Población y hogares actualizados con la Estadística Continua de Población a 1 de octubre de 2026 y recalculados todos los ejemplos que dependen de ellos (embudo, segmentos, caso Lidl, test y esquema). Se corrige además un redondeo del mercado objetivo (560,9 en lugar de 561,0 con los datos anteriores).",
+   "ubicacion": "Págs. 3, 4, 6, 7, 8, 9, 11, 16, 18, 23 y 25 (introducción, ejemplo de gasto, tabla 3, PESTEL, tabla 7, caso Lidl, test, esquemas y webgrafía).",
+   "antes": "19.874.860 hogares (1/7/2026); alimentación 111.816 M€; tabla 3: potencial 2.514… con mercado objetivo 561,0.",
+   "ahora": "19.953.529 hogares (1/10/2026); 49,9 millones de habitantes; alimentación 112.259 M€; tabla 3: 6.983.735 / 2.514,1 · 5.586.988 / 2.011,3 · 3.910.892 / 1.407,9 · 1.564.357 / 563,2 · 156.436 / 56,3; cuota de Lidl 6,8 % (igual).",
+   "alcance": "amplio"
+  },
+  {
+   "id": "3600125fbc684ab1",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_06_OGC_Investigacion_de_mercados.pdf",
+   "titulo": "Tema 6. Investigación de mercados",
+   "nota": "Fecha del Reglamento de IA redactada en presente, porque ya ha pasado.",
+   "ubicacion": "Pág. 4.",
+   "antes": "«desde el 2 de diciembre de 2026» (en futuro).",
+   "ahora": "«es exigible desde el 2 de diciembre de 2026».",
+   "alcance": "menor"
+  },
+  {
+   "id": "3f67dc48a12aecd4",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_07_OGC_Analisis_estadistico_y_muestreo.pdf",
+   "titulo": "Tema 7. Análisis estadístico y muestreo",
+   "nota": "Ejemplo 7 actualizado con los hogares de la ECP a 1 de octubre de 2026 y aclarado de dónde salen los 384 hogares compradores.",
+   "ubicacion": "Pág. 11 (ejemplo 7) y webgrafía.",
+   "antes": "19.874.860 hogares; entre 6,58 y 7,73 millones (central 7,15); mercado 5.323 M€.",
+   "ahora": "19.953.529 hogares; entre 6,61 y 7,76 millones (central 7,18); mercado 5.344 M€; «los 384 hogares compradores de la muestra (el 36 % de 1.068)».",
+   "alcance": "menor"
+  },
+  {
+   "id": "3d5ec4d2c000d8e8",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_08_OGC_Estadistica_descriptiva_y_numeros_indices.pdf",
+   "titulo": "Tema 8. Estadística descriptiva y números índice",
+   "nota": "IPC y comercio minorista actualizados con las notas del INE de noviembre.",
+   "ubicacion": "Págs. 3 y 14 (apartado 1.3 y caso f) y webgrafía.",
+   "antes": "IPC adelantado de octubre de 2026 (4,9 %).",
+   "ahora": "IPC definitivo de octubre de 2026 (4,9 %, subyacente 3,1 %; INE 13/11/2026) e indicador adelantado de noviembre (4,1 %, subyacente 2,6 %; INE 27/11/2026). ICM de octubre: −0,9 % (original) y −1,0 % (corregida).",
+   "alcance": "menor"
+  },
+  {
+   "id": "1752d716f21743ee",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_09_OGC_Marketing_en_la_empresa.pdf",
+   "titulo": "Tema 9. El marketing en la empresa",
+   "nota": "Dato de inflación actualizado.",
+   "ubicacion": "Págs. 3-4 y webgrafía.",
+   "antes": "IPC del 4,9 % en septiembre de 2026.",
+   "ahora": "IPC del 4,9 % en octubre de 2026 y 4,1 % adelantado en noviembre.",
+   "alcance": "menor"
+  },
+  {
+   "id": "8723a50b439e061d",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_10_OGC_Politica_de_producto.pdf",
+   "titulo": "Tema 10. Política de producto",
+   "nota": "Corregida una contradicción sobre envases: el Reglamento (UE) 2025/40 ya ha derogado la Directiva 94/62/CE (desde el 12/8/2026, con disposiciones transitorias). Índice y mapa del apartado 6 alineados con su título e IPC actualizado.",
+   "ubicacion": "Págs. 1, 3, 4, 12 y 16 (índice, mapa, introducción, apartado de envase y etiquetado).",
+   "antes": "«y sustituirá progresivamente a la Directiva 94/62/CE»; índice «6. Ámbito internacional y aplicaciones».",
+   "ahora": "«y ha derogado desde esa fecha la Directiva 94/62/CE, salvo algunas disposiciones que siguen aplicándose de forma transitoria (art. 70)»; «6. Ámbito internacional y aplicaciones informáticas».",
+   "alcance": "menor"
+  },
+  {
+   "id": "0893cc7d346429d5",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_15_OGC_Sistemas_gestion_informacion.pdf",
+   "titulo": "Tema 15. Sistemas de gestión de la información",
+   "nota": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028».",
+   "ubicacion": "Págs. 13 (recuadro del calendario), 16, 18, 21, 22 y 23 (conclusión, normativa, test, preguntas de desarrollo y repaso). La pregunta del test sobre VERI*FACTU cambia: la respuesta correcta sigue siendo la d), ahora «6 de octubre de 2028».",
+   "antes": "VERI*FACTU obligatorio el 1 de enero de 2027 (contribuyentes del Impuesto sobre Sociedades) y el 1 de julio de 2027 (resto), con el aplazamiento a 2028 «anunciado y no publicado en el BOE».",
+   "ahora": "El Real Decreto-ley 43/2026, de 24 de noviembre (BOE de 25/11/2026), fija una fecha única: todos los obligados, también las sociedades, deben tener adaptados sus sistemas antes del 6 de octubre de 2028 (la misma fecha que la factura electrónica de las empresas de hasta 8 millones de euros).",
+   "alcance": "menor"
+  },
+  {
+   "id": "950ce5d8e52c4136",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_16_OGC_Proceso_de_compra_proveedores.pdf",
+   "titulo": "Tema 16. Proceso de compra y proveedores",
+   "nota": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028».",
+   "ubicacion": "Págs. 11, 18 y 23 (apartado 5.2, normativa y repaso).",
+   "antes": "VERI*FACTU obligatorio el 1 de enero de 2027 (contribuyentes del Impuesto sobre Sociedades) y el 1 de julio de 2027 (resto), con el aplazamiento a 2028 «anunciado y no publicado en el BOE».",
+   "ahora": "El Real Decreto-ley 43/2026, de 24 de noviembre (BOE de 25/11/2026), fija una fecha única: todos los obligados, también las sociedades, deben tener adaptados sus sistemas antes del 6 de octubre de 2028 (la misma fecha que la factura electrónica de las empresas de hasta 8 millones de euros).",
+   "alcance": "menor"
+  },
+  {
+   "id": "25f58980c13ca63b",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_19_OGC_Terminal_punto_de_venta_medios_de_pago.pdf",
+   "titulo": "Tema 19. Terminal punto de venta y medios de pago",
+   "nota": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028».",
+   "ubicacion": "Págs. 6, 14, 19 y 23 (calendario de los sistemas de facturación, tabla de normativa, bibliografía y repaso).",
+   "antes": "VERI*FACTU obligatorio el 1 de enero de 2027 (contribuyentes del Impuesto sobre Sociedades) y el 1 de julio de 2027 (resto), con el aplazamiento a 2028 «anunciado y no publicado en el BOE».",
+   "ahora": "El Real Decreto-ley 43/2026, de 24 de noviembre (BOE de 25/11/2026), fija una fecha única: todos los obligados, también las sociedades, deben tener adaptados sus sistemas antes del 6 de octubre de 2028 (la misma fecha que la factura electrónica de las empresas de hasta 8 millones de euros).",
+   "alcance": "menor"
+  },
+  {
+   "id": "06db5721f5b36ed2",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_26_OGC_Impuestos_indirectos_IVA.pdf",
+   "titulo": "Tema 26. Impuestos indirectos: el IVA",
+   "nota": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028». Se añade también el nuevo régimen de declaración anual del IVA (REDA) para quien no supere 85.000 € desde 2027.",
+   "ubicacion": "Pág. 11 (tabla de modelos: nuevo régimen voluntario de declaración anual, REDA, desde 2027), págs. 14, 19 y 23 (VERI*FACTU, normativa y repaso).",
+   "antes": "VERI*FACTU obligatorio el 1 de enero de 2027 (contribuyentes del Impuesto sobre Sociedades) y el 1 de julio de 2027 (resto), con el aplazamiento a 2028 «anunciado y no publicado en el BOE».",
+   "ahora": "El Real Decreto-ley 43/2026, de 24 de noviembre (BOE de 25/11/2026), fija una fecha única: todos los obligados, también las sociedades, deben tener adaptados sus sistemas antes del 6 de octubre de 2028 (la misma fecha que la factura electrónica de las empresas de hasta 8 millones de euros).",
+   "alcance": "menor"
+  },
+  {
+   "id": "771852d0023ed9b1",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_27_OGC_Impuestos_directos_empresa.pdf",
+   "titulo": "Tema 27. Impuestos directos sobre la empresa",
+   "nota": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028». Además, desde 2027 el pago fraccionado del modelo 130 baja al 19 % si la cifra de negocios es inferior a 250.000 € y se exime del 130 a quien, con menos de 85.000 €, obtiene habitualmente cuota negativa (RDL 43/2026).",
+   "ubicacion": "Págs. 7 (pagos fraccionados del modelo 130), 15, 20, 23 y 24 (VERI*FACTU, normativa, preguntas de desarrollo y repaso).",
+   "antes": "VERI*FACTU obligatorio el 1 de enero de 2027 (contribuyentes del Impuesto sobre Sociedades) y el 1 de julio de 2027 (resto), con el aplazamiento a 2028 «anunciado y no publicado en el BOE».",
+   "ahora": "El Real Decreto-ley 43/2026, de 24 de noviembre (BOE de 25/11/2026), fija una fecha única: todos los obligados, también las sociedades, deben tener adaptados sus sistemas antes del 6 de octubre de 2028 (la misma fecha que la factura electrónica de las empresas de hasta 8 millones de euros).",
+   "alcance": "menor"
+  },
+  {
+   "id": "0b271e7c5d9a1440",
+   "fecha": "2026-12-04",
+   "fecha_unix": 1796371528,
+   "grupo": "archivos",
+   "tipo": "actualizacion",
+   "ruta": "temas/TEMA_28_OGC_Contabilidad_Plan_General_Contable.pdf",
+   "titulo": "Tema 28. Contabilidad y Plan General Contable",
+   "nota": "Calendario de VERI*FACTU actualizado: el aplazamiento a octubre de 2028 ya es ley (Real Decreto-ley 43/2026, BOE de 25/11/2026). Las fechas de 2027 dejan de estar vigentes; si las tienes subrayadas, cámbialas por «antes del 6 de octubre de 2028».",
+   "ubicacion": "Págs. 13, 17 y 21 (aplicaciones informáticas, normativa y repaso).",
+   "antes": "VERI*FACTU obligatorio el 1 de enero de 2027 (contribuyentes del Impuesto sobre Sociedades) y el 1 de julio de 2027 (resto), con el aplazamiento a 2028 «anunciado y no publicado en el BOE».",
+   "ahora": "El Real Decreto-ley 43/2026, de 24 de noviembre (BOE de 25/11/2026), fija una fecha única: todos los obligados, también las sociedades, deben tener adaptados sus sistemas antes del 6 de octubre de 2028 (la misma fecha que la factura electrónica de las empresas de hasta 8 millones de euros).",
+   "alcance": "menor"
   }
  ],
  "claves_envueltas": {
