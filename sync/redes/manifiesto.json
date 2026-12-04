@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-redes",
  "formato": 1,
- "serie": 1795982130,
- "fecha_unix": 1795982130,
- "fecha": "2026-11-29T20:55:30+01:00",
+ "serie": 1796371497,
+ "fecha_unix": 1796371497,
+ "fecha": "2026-12-04T09:04:57+01:00",
  "cuenta_ig": "preparadorogc",
  "publicaciones": [
   {
@@ -908,14 +908,14 @@
      "tipo": "video/mp4",
      "bytes": 3129116,
      "sha256": "982e8b0d7b5a5bc1f68a4cfbc495d0114a135db05312b52f4fb3ef0aac56f9ac",
-     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC. Portada. Microlección · VeriFactu. VeriFactu: ¿desde cuándo es obligatorio?. Lo vigente: Real Decreto-ley 15/2025 Cifra destacada: 1/1/2027 Sociedades. Contribuyentes del Impuesto sobre Sociedades. Quedan fuera quienes llevan el SII. Cifra destacada: 1/7/2027 Resto. Autónomos en el IRPF, entidades en atribución de rentas y no residentes con establecimiento permanente, entre otros. Cifra destacada: 50.000 € por ejercicio Sanción. Para quien use un sistema que no cumple (art. 201 bis de la Ley General Tributaria). Recuadro «Error que se repite»: Mezclar VeriFactu con la factura electrónica B2B. Son dos normas con fechas distintas: RD 1007/2023 y RD 238/2026. Cierre: el desarrollo completo, en el blog; busca «VeriFactu 2027» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC. Portada. Microlección · VeriFactu. VeriFactu: ¿desde cuándo es obligatorio?. Lo vigente: Real Decreto-ley 43/2026 Cifra destacada: antes del 6/10/2028 Todos. Sociedades, autónomos y demás obligados, con la misma fecha. Quedan fuera quienes llevan el SII. Cifra destacada: Adiós a 2027. El 1/1/2027 y el 1/7/2027 del Real Decreto-ley 15/2025 ya no rigen. Cifra destacada: 50.000 € por ejercicio Sanción. Para quien use un sistema que no cumple (art. 201 bis de la Ley General Tributaria). Recuadro «Error que se repite»: Mezclar VeriFactu con la factura electrónica B2B. Son dos normas con fechas distintas: RD 1007/2023 y RD 238/2026. Cierre: el desarrollo completo, en el blog; busca «VeriFactu 2028» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
      "ancho": 1080,
      "alto": 1350,
      "segundos": 11.93
     }
    ],
-   "pie_ig": "VeriFactu: ¿desde cuándo es obligatorio?\n\n1) Sociedades: 1/1/2027. 2) Resto: 1/7/2027. 3) Sanción: 50.000 € por ejercicio.\n\nError que se repite: mezclar VeriFactu con la factura electrónica B2B.\n\nLa explicación completa, en el blog (enlace en la biografía). Busca «VeriFactu 2027».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #fiscalidad",
-   "pie_fb": "VeriFactu: ¿desde cuándo es obligatorio?\n\n1) Sociedades: 1/1/2027. 2) Resto: 1/7/2027. 3) Sanción: 50.000 € por ejercicio.\n\nError que se repite: mezclar VeriFactu con la factura electrónica B2B.\n\nLa explicación completa, en el blog: https://organizacionygestioncomercial.es/blog/verifactu-factura-electronica-2027-temas-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a17&utm_content=feed\nBusca «VeriFactu 2027».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #fiscalidad",
+   "pie_ig": "VeriFactu: ¿desde cuándo es obligatorio?\n\n1) Todos: antes del 6/10/2028. 2) Adiós a 2027. 3) Sanción: 50.000 € por ejercicio.\n\nError que se repite: mezclar VeriFactu con la factura electrónica B2B.\n\nLa explicación completa, en el blog (enlace en la biografía). Busca «VeriFactu 2028».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #fiscalidad",
+   "pie_fb": "VeriFactu: ¿desde cuándo es obligatorio?\n\n1) Todos: antes del 6/10/2028. 2) Adiós a 2027. 3) Sanción: 50.000 € por ejercicio.\n\nError que se repite: mezclar VeriFactu con la factura electrónica B2B.\n\nLa explicación completa, en el blog: https://organizacionygestioncomercial.es/blog/verifactu-factura-electronica-2027-temas-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a17&utm_content=feed\nBusca «VeriFactu 2028».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #fiscalidad",
    "enlace": "https://organizacionygestioncomercial.es/blog/verifactu-factura-electronica-2027-temas-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a17&utm_content=feed",
    "retenida": ""
   },
