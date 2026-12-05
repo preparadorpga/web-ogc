@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-04T08:03:06.400Z",
+  "fecha": "2026-12-05T08:01:32.381Z",
   "version_graph": "v24.0",
-  "commit_medios": "04f14fc34586d5ea5b1a6d1ecfe99e3cd7f83852",
+  "commit_medios": "2697d3d6754e402c9cd2e4f968bb6b577ddbd0f2",
   "pasos": [
     {
       "nombre": "Token válido y página encontrada",
@@ -16,27 +16,27 @@
     {
       "nombre": "Cupo de publicación de Instagram",
       "ok": true,
-      "detalle": "{\"quota_usage\":0,\"config\":{\"quota_total\":100,\"quota_duration\":86400}}"
+      "detalle": "{\"quota_usage\":1,\"config\":{\"quota_total\":100,\"quota_duration\":86400}}"
     },
     {
       "nombre": "Medio accesible (image/jpeg)",
       "ok": true,
-      "detalle": "https://raw.githubusercontent.com/preparadorpga/web-ogc/04f14fc34586d5ea5b1a6d1ecfe99e3cd7f83852/sync/redes/medios/a03/c01-89e7e755d3.jpg"
+      "detalle": "https://raw.githubusercontent.com/preparadorpga/web-ogc/2697d3d6754e402c9cd2e4f968bb6b577ddbd0f2/sync/redes/medios/a03/c01-89e7e755d3.jpg"
     },
     {
       "nombre": "Medio accesible (video/mp4)",
-      "ok": false,
-      "detalle": "Ningún servidor da medios/r01/video-fd9882ab79.mp4 como video/mp4: [{\"url\":\"https://raw.githubusercontent.com/preparadorpga/web-ogc/04f14fc34586d5ea5b1a6d1ecfe99e3cd7f83852/sync/redes/medios/r01/video-fd9882ab79.mp4\",\"estado\":200,\"tipo\":\"application/octet-stream\"},{\"url\":\"https://cdn.jsdelivr.net/gh/preparadorpga/web-ogc@04f14fc34586d5ea5b1a6d1ecfe99e3cd7f83852/sync/redes/medios/r01/video-fd9882ab79.mp4\",\"estado\":403,\"tipo\":\"text/plain\"}]"
+      "ok": true,
+      "detalle": "https://cdn.jsdelivr.net/gh/preparadorpga/web-ogc@2697d3d6754e402c9cd2e4f968bb6b577ddbd0f2/sync/redes/medios/r01/video-fd9882ab79.mp4"
     },
     {
       "nombre": "Instagram: contenedor de prueba creado y procesado (sin publicar)",
       "ok": true,
-      "detalle": "17965687788057517"
+      "detalle": "17965870572057517"
     },
     {
       "nombre": "Facebook: foto de prueba sin publicar",
       "ok": true,
-      "detalle": "122115503517543754 (borrada)"
+      "detalle": "122115864381543754 (borrada)"
     }
   ],
   "pagina": {
@@ -51,9 +51,9 @@
     "usuario": "preparadorogc"
   },
   "proxima": {
-    "id": "A06",
-    "utc": "2026-12-04T12:30:00Z",
-    "tipo": "CAROUSEL"
+    "id": "A07",
+    "utc": "2026-12-07T12:30:00Z",
+    "tipo": "IMAGE"
   },
-  "resultado": "CON ERRORES"
+  "resultado": "OK"
 }
