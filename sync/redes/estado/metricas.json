@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-07T12:12:29.333Z",
+  "fecha": "2026-12-07T12:31:16.748Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2026-12-07T12:31:12+0000",
+        "texto": "90,6 % de que salga al menos uno de tus temas si preparas 31",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-12-04T21:13:11+0000",
         "texto": "Para elegir preparador de Organización y Gestión Comercial (",
@@ -32,21 +39,22 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0
-      },
-      {
-        "fecha": "2026-11-25T13:57:06+0000",
-        "texto": "Las oposiciones de OGC las convocan las comunidades, que sig",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
       }
     ]
   },
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 0,
-    "publicaciones": 8,
+    "publicaciones": 9,
     "ultimas": [
+      {
+        "fecha": "2026-12-07T12:31:09+0000",
+        "tipo": "IMAGE",
+        "texto": "90,6 % de que salga al menos uno de tus temas si preparas 31",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/p/DgpbyoblyCE/"
+      },
       {
         "fecha": "2026-12-04T21:12:56+0000",
         "tipo": "CAROUSEL_ALBUM",
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/p/DgQQrLRju02/"
-      },
-      {
-        "fecha": "2026-11-25T13:57:03+0000",
-        "tipo": "IMAGE",
-        "texto": "Las oposiciones de OGC las convocan las comunidades, que sig",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/p/DgKsFGFjWcE/"
       }
     ]
   },
