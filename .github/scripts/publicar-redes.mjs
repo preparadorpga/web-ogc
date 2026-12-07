@@ -231,6 +231,7 @@ async function publicarCola() {
         fila[`${red}_error`] = limpiar(e.message).slice(0, 400);
         fila.intentos = (fila.intentos || 0) + 1;
         console.error("✘", p.id, red, limpiar(e.message));
+        process.exitCode = 1; // 07/12/2026 (lección de PGA): un fallo de la API deja la ejecución en rojo
       }
     }
     fila.estado = fila.instagram && fila.facebook ? "publicada" : (fila.intentos >= 3 ? "error" : "parcial");
