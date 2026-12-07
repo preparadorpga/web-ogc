@@ -1,14 +1,17 @@
 # Publica solo, sin el ordenador de Vicente, la cola de redes de Preparador OGC (sync/redes/manifiesto.json)
 # en Instagram @preparadorogc y en la página de Facebook Preparador OGC. Copia adaptada de redes.yml de PGA.
 # Secreto: META_ACCESS_TOKEN (usuario del sistema web-pga). Pausa: crear sync/redes/PAUSA.
-# Horarios (UTC): 12:40, 17:05 y 19:10 → 13:40, 18:05 y 20:10 en Madrid (horario de invierno; la cola acaba el 13/03/2027).
+# Horarios (UTC): 12:40, 13:25, 14:20, 17:05, 17:35 y 19:10 → 13:40, 14:25, 15:20, 18:05, 18:35 y 20:10 en Madrid (horario de invierno; la cola acaba el 13/03/2027).
 # Un push que toque sync/redes/prueba/ lanza un diagnóstico (no publica nada) y deja el resultado en sync/redes/estado/.
 name: Publicar redes OGC
 
 on:
   schedule:
     - cron: "40 12 * * *"
+    - cron: "25 13 * * *"  # reserva (07/12/2026): GitHub retrasó hasta 8 h las ejecuciones del 03 al 06/12
+    - cron: "20 14 * * *"  # reserva
     - cron: "5 17 * * *"   # 18:05 Madrid: felicitaciones de empresa (S01-S04) a las 18:00
+    - cron: "35 17 * * *"  # reserva de las felicitaciones
     - cron: "10 19 * * *"
   push:
     branches: [main]
