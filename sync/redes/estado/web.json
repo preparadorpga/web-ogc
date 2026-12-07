@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-06T20:54:43.863Z",
+  "fecha": "2026-12-07T08:03:57.808Z",
   "paginas": {
     "/": 200,
     "/tienda/": 200,
@@ -11,6 +11,11 @@
   "estado": "ok",
   "errores": [],
   "blog": [
+    {
+      "titulo": "Préstamo con sistema francés en el supuesto de OGC: cuota, cuadro y TAE con el euríbor de octubre",
+      "enlace": "https://organizacionygestioncomercial.es/blog/prestamo-sistema-frances-ejercicio-ogc/",
+      "fecha": "2026-12-07T08:00:00.000Z"
+    },
     {
       "titulo": "La formación en empresa en la programación de OGC: régimen general, intensivo y cómo se evalúa",
       "enlace": "https://organizacionygestioncomercial.es/blog/formacion-en-empresa-fp-dual-programacion-ogc/",
@@ -30,11 +35,6 @@
       "titulo": "Reforma aduanera de la UE y derecho de 3 euros: qué actualizar en los temas de OGC",
       "enlace": "https://organizacionygestioncomercial.es/blog/reforma-aduanera-ue-2026-temas-ogc/",
       "fecha": "2026-11-25T08:00:00.000Z"
-    },
-    {
-      "titulo": "Valor en aduana e IVA a la importación: un ejemplo con FCA resuelto y comentado",
-      "enlace": "https://organizacionygestioncomercial.es/blog/supuesto-resuelto-incoterms-valor-en-aduana/",
-      "fecha": "2026-11-22T08:00:00.000Z"
     }
   ]
 }
