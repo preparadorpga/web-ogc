@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-10T03:37:01.470Z",
+  "fecha": "2026-12-10T08:03:26.693Z",
   "paginas": {
     "/": 200,
     "/tienda/": 200,
@@ -11,6 +11,11 @@
   "estado": "ok",
   "errores": [],
   "blog": [
+    {
+      "titulo": "VeriFactu, aplazado a 2028, y factura electrónica: fechas y qué actualizar en los temas de OGC",
+      "enlace": "https://organizacionygestioncomercial.es/blog/verifactu-factura-electronica-2027-temas-ogc/",
+      "fecha": "2026-12-10T08:00:00.000Z"
+    },
     {
       "titulo": "Préstamo con sistema francés en el supuesto de OGC: cuota, cuadro y TAE con el euríbor de octubre",
       "enlace": "https://organizacionygestioncomercial.es/blog/prestamo-sistema-frances-ejercicio-ogc/",
@@ -30,11 +35,6 @@
       "titulo": "Cómo escribir el tema en la oposición de OGC: lo que puntúa según un tribunal",
       "enlace": "https://organizacionygestioncomercial.es/blog/como-escribir-tema-oposiciones-ogc/",
       "fecha": "2026-11-28T08:00:00.000Z"
-    },
-    {
-      "titulo": "Reforma aduanera de la UE y derecho de 3 euros: qué actualizar en los temas de OGC",
-      "enlace": "https://organizacionygestioncomercial.es/blog/reforma-aduanera-ue-2026-temas-ogc/",
-      "fecha": "2026-11-25T08:00:00.000Z"
     }
   ]
 }
