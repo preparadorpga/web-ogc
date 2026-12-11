@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-10T08:02:57.773Z",
+  "fecha": "2026-12-11T08:01:24.112Z",
   "version_graph": "v24.0",
-  "commit_medios": "9e5d675eed314717dcbf758a17b17786268ddd77",
+  "commit_medios": "2eb1aa8538f829c75ffad56813c55c4e2462682e",
   "pasos": [
     {
       "nombre": "Token válido y página encontrada",
@@ -16,27 +16,27 @@
     {
       "nombre": "Cupo de publicación de Instagram",
       "ok": true,
-      "detalle": "{\"quota_usage\":0,\"config\":{\"quota_total\":100,\"quota_duration\":86400}}"
+      "detalle": "{\"quota_usage\":1,\"config\":{\"quota_total\":100,\"quota_duration\":86400}}"
     },
     {
       "nombre": "Medio accesible (image/jpeg)",
       "ok": true,
-      "detalle": "https://raw.githubusercontent.com/preparadorpga/web-ogc/9e5d675eed314717dcbf758a17b17786268ddd77/sync/redes/medios/a03/c01-89e7e755d3.jpg"
+      "detalle": "https://raw.githubusercontent.com/preparadorpga/web-ogc/2eb1aa8538f829c75ffad56813c55c4e2462682e/sync/redes/medios/a03/c01-89e7e755d3.jpg"
     },
     {
       "nombre": "Medio accesible (video/mp4)",
       "ok": true,
-      "detalle": "https://cdn.jsdelivr.net/gh/preparadorpga/web-ogc@9e5d675eed314717dcbf758a17b17786268ddd77/sync/redes/medios/r01/video-fd9882ab79.mp4"
+      "detalle": "https://cdn.jsdelivr.net/gh/preparadorpga/web-ogc@2eb1aa8538f829c75ffad56813c55c4e2462682e/sync/redes/medios/r01/video-fd9882ab79.mp4"
     },
     {
       "nombre": "Instagram: contenedor de prueba creado y procesado (sin publicar)",
       "ok": true,
-      "detalle": "17966883453057517"
+      "detalle": "17967110199057517"
     },
     {
       "nombre": "Facebook: foto de prueba sin publicar",
       "ok": true,
-      "detalle": "122117569269543754 (borrada)"
+      "detalle": "122117857425543754 (borrada)"
     }
   ],
   "pagina": {
@@ -51,9 +51,9 @@
     "usuario": "preparadorogc"
   },
   "proxima": {
-    "id": "A08",
-    "utc": "2026-12-10T12:30:00Z",
-    "tipo": "REELS"
+    "id": "A09",
+    "utc": "2026-12-13T12:30:00Z",
+    "tipo": "CAROUSEL"
   },
   "resultado": "OK"
 }
