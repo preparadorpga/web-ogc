@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-redes",
  "formato": 1,
- "serie": 1797009546,
- "fecha_unix": 1797009546,
- "fecha": "2026-12-11T18:19:06+01:00",
+ "serie": 1797009567,
+ "fecha_unix": 1797009567,
+ "fecha": "2026-12-11T18:19:27+01:00",
  "cuenta_ig": "preparadorogc",
  "publicaciones": [
   {
@@ -348,9 +348,9 @@
    "carpeta": "2026-12-11_plazas-ogc-murcia-2027-reparto-provisional",
    "descripcion": "A95 carrusel estilo Infografía (6 diapositivas, novedad: Murcia 22 plazas, Vicente 11/12/2026)",
    "fecha": "2026-12-11",
-   "hora": "19:00",
+   "hora": "18:15",
    "zona": "Europe/Madrid",
-   "utc": "2026-12-11T18:00:00Z",
+   "utc": "2026-12-11T17:15:00Z",
    "tipo": "CAROUSEL",
    "formato": "carrusel",
    "medios": [
