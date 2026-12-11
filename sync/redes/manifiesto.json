@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-redes",
  "formato": 1,
- "serie": 1796868005,
- "fecha_unix": 1796868005,
- "fecha": "2026-12-10T03:00:05+01:00",
+ "serie": 1797009546,
+ "fecha_unix": 1797009546,
+ "fecha": "2026-12-11T18:19:06+01:00",
  "cuenta_ig": "preparadorogc",
  "publicaciones": [
   {
@@ -344,6 +344,77 @@
    "retenida": ""
   },
   {
+   "id": "A95",
+   "carpeta": "2026-12-11_plazas-ogc-murcia-2027-reparto-provisional",
+   "descripcion": "A95 carrusel estilo Infografía (6 diapositivas, novedad: Murcia 22 plazas, Vicente 11/12/2026)",
+   "fecha": "2026-12-11",
+   "hora": "19:00",
+   "zona": "Europe/Madrid",
+   "utc": "2026-12-11T18:00:00Z",
+   "tipo": "CAROUSEL",
+   "formato": "carrusel",
+   "medios": [
+    {
+     "ruta": "medios/a95/c01-ffb5ab6847.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 161869,
+     "sha256": "ffb5ab684746dd5fd32d0ff21a9c1e5df6004a17732b486152c1c2a36630fe30",
+     "alt": "Portada. Convocatorias · Región de Murcia. Murcia 2027: 22 plazas de OGC en el reparto provisional. Qué significa, qué falta para que sea definitivo y las fechas previstas.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a95/c02-c2b3592d75.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 123033,
+     "sha256": "c2b3592d75ac1ad0159a6d414f124817e2eeb8a507433a74c690d24693f47a0b",
+     "alt": "Cifra destacada: 22 plazas de OGC en Murcia en 2027. Distribución provisional por especialidades del 11/12/2026 (información sindical: SIDI). Incluyen la reserva de discapacidad y otros accesos. En 2025 también fueron 22.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a95/c03-d1f994ce78.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 176109,
+     "sha256": "d1f994ce7814f089587f99be7a3897fc93ef5842b4722d20b42a91ab111b4105",
+     "alt": "Mapa de España por comunidades: Plazas de OGC para 2027. CAT: 44 y NAV: 4, convocadas; MUR: 22; CV: 14; CLM: 10; EXT: 7; CTB: 2. Estado a 11/12/2026.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a95/c04-b23db9e48e.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 176911,
+     "sha256": "b23db9e48e4bcd17993b90a29b6e2d381ff1bae928c8fbba43c46e972e4f83df",
+     "alt": "Tabla «Qué falta para que sea definitivo»: reparto provisional de 22 plazas (11/12/2026); 380 plazas más en enero; convocatoria en el BORM prevista antes del 31/12/2026; instancias del 12/01 al 01/02/2027; primera prueba sin fecha oficial (en 2025, desde el 10 de junio).",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a95/c05-da46a8afc6.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 133986,
+     "sha256": "da46a8afc6fc51e4e9d3ba3895f213a1a7f1ea9add1822202bdaa83569e34b74",
+     "alt": "Recuadro «En el examen»: práctica y tema valen 5 puntos cada uno en la primera prueba (referencia: convocatoria de 2025).",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a95/c06-40214358d2.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 173947,
+     "sha256": "40214358d22e2f2f77b77597723a4dc9e0203cb6a004f67ebf7a3467a39fdbc4",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «plazas OGC Murcia 2027» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "Región de Murcia 2027: Organización y Gestión Comercial (OGC) tiene 22 plazas en la distribución provisional por especialidades conocida hoy, 11/12/2026 (información sindical). Incluyen la reserva de discapacidad y otros accesos, las mismas que en 2025.\n\nTodavía es provisional: en enero se repartirán 380 plazas más entre las especialidades convocadas y la cifra definitiva será la de la convocatoria en el BORM, prevista antes de fin de año. El plazo de instancias iría del 12 de enero al 1 de febrero de 2027.\n\nEn el carrusel: el dato, el mapa de plazas de OGC para 2027, qué falta y cómo es la primera prueba en Murcia.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposicionesMurcia",
+   "pie_fb": "Región de Murcia 2027: Organización y Gestión Comercial (OGC) tiene 22 plazas en la distribución provisional por especialidades conocida hoy, 11/12/2026 (información sindical). Incluyen la reserva de discapacidad y otros accesos, las mismas que en 2025.\n\nTodavía es provisional: en enero se repartirán 380 plazas más entre las especialidades convocadas y la cifra definitiva será la de la convocatoria en el BORM, prevista antes de fin de año. El plazo de instancias iría del 12 de enero al 1 de febrero de 2027.\n\nEn el carrusel: el dato, el mapa de plazas de OGC para 2027, qué falta y cómo es la primera prueba en Murcia.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/plazas-ogc-murcia-2027-reparto-provisional/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a95&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposicionesMurcia",
+   "enlace": "https://organizacionygestioncomercial.es/blog/plazas-ogc-murcia-2027-reparto-provisional/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a95&utm_content=feed",
+   "retenida": ""
+  },
+  {
    "id": "A09",
    "carpeta": "2026-12-07_comunidad-no-convoca-ogc-2027",
    "descripcion": "A09 carrusel estilo Titular (8 diapositivas)",
@@ -355,80 +426,80 @@
    "formato": "carrusel",
    "medios": [
     {
-     "ruta": "medios/a09/c01-5751881032.jpg",
+     "ruta": "medios/a09/c01-4f11e709f6.jpg",
      "tipo": "image/jpeg",
-     "bytes": 200992,
-     "sha256": "5751881032404cacd7ab3452d2035d270fde695532cc51417ee7916c02a25542",
+     "bytes": 196235,
+     "sha256": "4f11e709f654250ba8ef2103c5de53618bfda0a896c5d1c6f3b84488bca0dc0c",
      "alt": "Portada. Convocatorias · 2027. Si tu comunidad no convoca OGC en 2027: tres opciones reales. Presentarte en otra, proteger tu bolsa y preparar la siguiente con ventaja",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a09/c02-430b694c85.jpg",
+     "ruta": "medios/a09/c02-e4329037bf.jpg",
      "tipo": "image/jpeg",
-     "bytes": 162639,
-     "sha256": "430b694c85dbd41b5dd8e2c44186e4469acfa3e917aefcc507258cd0f37f4a7c",
-     "alt": "Mapa de España por comunidades: Dónde hay OGC para 2027. NAV: 4; CLM: 10; CV: 14; EXT: 7. Estado a 10/11/2026. Que una comunidad no convoque un año es habitual.",
+     "bytes": 172702,
+     "sha256": "e4329037bfcc309e34385300334c021745f3b46beac4737b930d38ef8f7d01fc",
+     "alt": "Mapa de España por comunidades: Dónde hay OGC para 2027. CAT: 44; NAV: 4; MUR: 22; CLM: 10; CV: 14; EXT: 7. Estado a 11/12/2026. Que una comunidad no convoque un año es habitual.",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a09/c03-147a24f426.jpg",
+     "ruta": "medios/a09/c03-8c50dcf660.jpg",
      "tipo": "image/jpeg",
-     "bytes": 264321,
-     "sha256": "147a24f426cb4e33e1adc9e185d013b4ff14251a53ec2a57d0fab0d4bc75104f",
+     "bytes": 261399,
+     "sha256": "8c50dcf660f3c61f5bab5a0be6cb5feb573cb49a69b35227233c25f7199ce50a",
      "alt": "«Opción 1: presentarte en otra comunidad».",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a09/c04-2e07ea9949.jpg",
+     "ruta": "medios/a09/c04-dbe2c189d9.jpg",
      "tipo": "image/jpeg",
-     "bytes": 201340,
-     "sha256": "2e07ea9949ed08d86bf10b99d439c066419db2304675a2a4e8807566b66d0398",
+     "bytes": 200149,
+     "sha256": "dbe2c189d97cc7eaa332325806cc7adefc45111f78991cff3220f341cdeea3d9",
      "alt": "«Tres comprobaciones antes de elegir».",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a09/c05-45b1f36d06.jpg",
+     "ruta": "medios/a09/c05-168297a6e8.jpg",
      "tipo": "image/jpeg",
-     "bytes": 252277,
-     "sha256": "45b1f36d0656e4376c54683f28c2c3a9c423f0e1a0e06664348f03340ec1c9a5",
+     "bytes": 251403,
+     "sha256": "168297a6e8309eef3f4cabfa5066a12ab323240746224fe174684f8ff5c9aaa7",
      "alt": "«Opción 2: proteger tu bolsa de interinos».",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a09/c06-02fbb029c4.jpg",
+     "ruta": "medios/a09/c06-f273804f49.jpg",
      "tipo": "image/jpeg",
-     "bytes": 228095,
-     "sha256": "02fbb029c431a7851c1861e525fd6350b8f219ac6f0a64adb1e08125673e9a32",
+     "bytes": 228058,
+     "sha256": "f273804f49ccefdfbf4f93f55082eeb34a01f9da61464d5080262b288fd16cf1",
      "alt": "«Opción 3: preparar la siguiente con ventaja».",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a09/c07-5c0de64295.jpg",
+     "ruta": "medios/a09/c07-4886bfc647.jpg",
      "tipo": "image/jpeg",
-     "bytes": 129800,
-     "sha256": "5c0de642957e368524e0844692968cb7416447ee91cc9e886113d649212f2016",
+     "bytes": 132834,
+     "sha256": "4886bfc647c7abf34a6c4cbf337695146d57896bdc18feec010c81d09fd12246",
      "alt": "Recuadro «Ojo con el año sabático»: Un año sin examen se convierte en un año sin escribir. Un tema redactado y un supuesto cronometrado cada dos semanas.",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a09/c08-e3dabe9e41.jpg",
+     "ruta": "medios/a09/c08-621e2a03eb.jpg",
      "tipo": "image/jpeg",
-     "bytes": 242998,
-     "sha256": "e3dabe9e41388be2d08bd1cda0659887046fef7218921a715f47b5e07f27ff9a",
+     "bytes": 243732,
+     "sha256": "621e2a03eb4d9932a29ee6e5a68cbcf5fef03d6b219994ef5d15f55bdf336d64",
      "alt": "Cierre: el desarrollo completo, en el blog; busca «comunidad no convoca OGC» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
      "ancho": 1080,
      "alto": 1350
     }
    ],
-   "pie_ig": "Si tu comunidad no convoca Organización y Gestión Comercial (OGC) en 2027, tienes tres opciones, y no se excluyen entre sí.\n\nEn el carrusel: dónde hay OGC para 2027 y dónde no está confirmada (situación a 10/11/2026), qué implica presentarte en otra comunidad, cómo proteger tu bolsa de interinos y cómo aprovechar el año para llegar con 45 temas y más baremo.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposiciones2027",
-   "pie_fb": "Si tu comunidad no convoca Organización y Gestión Comercial (OGC) en 2027, tienes tres opciones, y no se excluyen entre sí.\n\nEn el carrusel: dónde hay OGC para 2027 y dónde no está confirmada (situación a 10/11/2026), qué implica presentarte en otra comunidad, cómo proteger tu bolsa de interinos y cómo aprovechar el año para llegar con 45 temas y más baremo.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/comunidad-no-convoca-ogc-2027/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a09&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposiciones2027",
+   "pie_ig": "Si tu comunidad no convoca Organización y Gestión Comercial (OGC) en 2027, tienes tres opciones, y no se excluyen entre sí.\n\nEn el carrusel: dónde hay OGC para 2027 y dónde no está confirmada (situación a 11/12/2026), qué implica presentarte en otra comunidad, cómo proteger tu bolsa de interinos y cómo aprovechar el año para llegar con 45 temas y más baremo.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposiciones2027",
+   "pie_fb": "Si tu comunidad no convoca Organización y Gestión Comercial (OGC) en 2027, tienes tres opciones, y no se excluyen entre sí.\n\nEn el carrusel: dónde hay OGC para 2027 y dónde no está confirmada (situación a 11/12/2026), qué implica presentarte en otra comunidad, cómo proteger tu bolsa de interinos y cómo aprovechar el año para llegar con 45 temas y más baremo.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/comunidad-no-convoca-ogc-2027/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a09&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposiciones2027",
    "enlace": "https://organizacionygestioncomercial.es/blog/comunidad-no-convoca-ogc-2027/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a09&utm_content=feed",
    "retenida": ""
   },
