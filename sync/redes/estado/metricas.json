@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-11T08:01:38.846Z",
+  "fecha": "2026-12-11T17:21:11.389Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2026-12-11T17:21:07+0000",
+        "texto": "Región de Murcia 2027: Organización y Gestión Comercial (OGC",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-12-11T06:10:07+0000",
         "texto": "Siete meses hasta la primera prueba de OGC\n\n1) Unas 420 hora",
@@ -32,21 +39,22 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0
-      },
-      {
-        "fecha": "2026-11-28T13:46:02+0000",
-        "texto": "POV: prepara Organización y Gestión Comercial con clases en ",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
       }
     ]
   },
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 0,
-    "publicaciones": 10,
+    "publicaciones": 11,
     "ultimas": [
+      {
+        "fecha": "2026-12-11T17:20:54+0000",
+        "tipo": "CAROUSEL_ALBUM",
+        "texto": "Región de Murcia 2027: Organización y Gestión Comercial (OGC",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/p/Dg0QIWoDB3G/"
+      },
       {
         "fecha": "2026-12-11T06:09:45+0000",
         "tipo": "VIDEO",
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/reel/DgaOmAnBJP0/"
-      },
-      {
-        "fecha": "2026-11-28T13:45:31+0000",
-        "tipo": "VIDEO",
-        "texto": "POV: prepara Organización y Gestión Comercial con clases en ",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/reel/DgSZHN_h39i/"
       }
     ]
   },
