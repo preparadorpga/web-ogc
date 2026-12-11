@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-10T08:03:22.198Z",
+  "fecha": "2026-12-11T06:09:56.471Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
@@ -45,8 +45,16 @@
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 0,
-    "publicaciones": 9,
+    "publicaciones": 10,
     "ultimas": [
+      {
+        "fecha": "2026-12-11T06:09:45+0000",
+        "tipo": "VIDEO",
+        "texto": "Siete meses hasta la primera prueba de OGC\n\n1) Unas 420 hora",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/reel/DgzDS3pBepK/"
+      },
       {
         "fecha": "2026-12-07T12:31:09+0000",
         "tipo": "IMAGE",
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/reel/DgSZHN_h39i/"
-      },
-      {
-        "fecha": "2026-11-27T17:53:02+0000",
-        "tipo": "IMAGE",
-        "texto": "Feliz Día del Docente 🍎\n\nA quienes ya enseñáis en Formación",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/p/DgQQrLRju02/"
       }
     ]
   },
@@ -192,6 +192,11 @@
     },
     {
       "dia": "2026-12-10",
+      "ig": 0,
+      "fb": 0
+    },
+    {
+      "dia": "2026-12-11",
       "ig": 0,
       "fb": 0
     }
