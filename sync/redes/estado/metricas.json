@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-11T17:21:11.389Z",
+  "fecha": "2026-12-12T06:08:46.974Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
@@ -44,7 +44,7 @@
   },
   "instagram": {
     "usuario": "preparadorogc",
-    "seguidores": 0,
+    "seguidores": 2,
     "publicaciones": 11,
     "ultimas": [
       {
@@ -198,6 +198,11 @@
     {
       "dia": "2026-12-11",
       "ig": 0,
+      "fb": 0
+    },
+    {
+      "dia": "2026-12-12",
+      "ig": 2,
       "fb": 0
     }
   ]

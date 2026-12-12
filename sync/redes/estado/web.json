@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-11T17:21:14.039Z",
+  "fecha": "2026-12-12T06:08:49.510Z",
   "paginas": {
     "/": 200,
     "/tienda/": 200,
@@ -11,6 +11,11 @@
   "estado": "ok",
   "errores": [],
   "blog": [
+    {
+      "titulo": "Oposiciones de OGC en Murcia 2027: 22 plazas en el reparto provisional",
+      "enlace": "https://organizacionygestioncomercial.es/blog/plazas-ogc-murcia-2027-reparto-provisional/",
+      "fecha": "2026-12-11T17:00:00.000Z"
+    },
     {
       "titulo": "VeriFactu, aplazado a 2028, y factura electrónica: fechas y qué actualizar en los temas de OGC",
       "enlace": "https://organizacionygestioncomercial.es/blog/verifactu-factura-electronica-2027-temas-ogc/",
@@ -30,11 +35,6 @@
       "titulo": "Crédito documentario en los supuestos de OGC: plazos, partes y coste con las UCP 600",
       "enlace": "https://organizacionygestioncomercial.es/blog/credito-documentario-ucp-600-supuestos-ogc/",
       "fecha": "2026-12-01T08:00:00.000Z"
-    },
-    {
-      "titulo": "Cómo escribir el tema en la oposición de OGC: lo que puntúa según un tribunal",
-      "enlace": "https://organizacionygestioncomercial.es/blog/como-escribir-tema-oposiciones-ogc/",
-      "fecha": "2026-11-28T08:00:00.000Z"
     }
   ]
 }
