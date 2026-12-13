@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-12T08:01:39.770Z",
+  "fecha": "2026-12-13T08:01:25.570Z",
   "version_graph": "v24.0",
-  "commit_medios": "c3b37d2b6ef18e192f0a3ef868537c64a4e5a9ac",
+  "commit_medios": "81d3a82f4439b0a8c219e3f9862413764f1f7499",
   "pasos": [
     {
       "nombre": "Token válido y página encontrada",
@@ -16,27 +16,27 @@
     {
       "nombre": "Cupo de publicación de Instagram",
       "ok": true,
-      "detalle": "{\"quota_usage\":1,\"config\":{\"quota_total\":100,\"quota_duration\":86400}}"
+      "detalle": "{\"quota_usage\":0,\"config\":{\"quota_total\":100,\"quota_duration\":86400}}"
     },
     {
       "nombre": "Medio accesible (image/jpeg)",
       "ok": true,
-      "detalle": "https://raw.githubusercontent.com/preparadorpga/web-ogc/c3b37d2b6ef18e192f0a3ef868537c64a4e5a9ac/sync/redes/medios/a03/c01-89e7e755d3.jpg"
+      "detalle": "https://raw.githubusercontent.com/preparadorpga/web-ogc/81d3a82f4439b0a8c219e3f9862413764f1f7499/sync/redes/medios/a03/c01-89e7e755d3.jpg"
     },
     {
       "nombre": "Medio accesible (video/mp4)",
       "ok": true,
-      "detalle": "https://cdn.jsdelivr.net/gh/preparadorpga/web-ogc@c3b37d2b6ef18e192f0a3ef868537c64a4e5a9ac/sync/redes/medios/r01/video-fd9882ab79.mp4"
+      "detalle": "https://cdn.jsdelivr.net/gh/preparadorpga/web-ogc@81d3a82f4439b0a8c219e3f9862413764f1f7499/sync/redes/medios/r01/video-fd9882ab79.mp4"
     },
     {
       "nombre": "Instagram: contenedor de prueba creado y procesado (sin publicar)",
       "ok": true,
-      "detalle": "17967314691057517"
+      "detalle": "17967528066057517"
     },
     {
       "nombre": "Facebook: foto de prueba sin publicar",
       "ok": true,
-      "detalle": "122118155559543754 (borrada)"
+      "detalle": "122118427311543754 (borrada)"
     }
   ],
   "pagina": {
