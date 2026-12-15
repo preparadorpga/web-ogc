@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-redes",
  "formato": 1,
- "serie": 1797009567,
- "fecha_unix": 1797009567,
- "fecha": "2026-12-11T18:19:27+01:00",
+ "serie": 1797358193,
+ "fecha_unix": 1797358193,
+ "fecha": "2026-12-15T19:09:53+01:00",
  "cuenta_ig": "preparadorogc",
  "publicaciones": [
   {
@@ -501,6 +501,77 @@
    "pie_ig": "Si tu comunidad no convoca Organización y Gestión Comercial (OGC) en 2027, tienes tres opciones, y no se excluyen entre sí.\n\nEn el carrusel: dónde hay OGC para 2027 y dónde no está confirmada (situación a 11/12/2026), qué implica presentarte en otra comunidad, cómo proteger tu bolsa de interinos y cómo aprovechar el año para llegar con 45 temas y más baremo.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposiciones2027",
    "pie_fb": "Si tu comunidad no convoca Organización y Gestión Comercial (OGC) en 2027, tienes tres opciones, y no se excluyen entre sí.\n\nEn el carrusel: dónde hay OGC para 2027 y dónde no está confirmada (situación a 11/12/2026), qué implica presentarte en otra comunidad, cómo proteger tu bolsa de interinos y cómo aprovechar el año para llegar con 45 temas y más baremo.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/comunidad-no-convoca-ogc-2027/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a09&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposiciones2027",
    "enlace": "https://organizacionygestioncomercial.es/blog/comunidad-no-convoca-ogc-2027/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a09&utm_content=feed",
+   "retenida": ""
+  },
+  {
+   "id": "A96",
+   "carpeta": "2026-12-15_convocatoria-oposiciones-ogc-comunitat-valenciana-2027-inscripcion",
+   "descripcion": "A96 carrusel estilo Infografía (6 diapositivas, novedad: Comunitat Valenciana convocada, 14 plazas, Vicente 15/12/2026)",
+   "fecha": "2026-12-15",
+   "hora": "20:00",
+   "zona": "Europe/Madrid",
+   "utc": "2026-12-15T19:00:00Z",
+   "tipo": "CAROUSEL",
+   "formato": "carrusel",
+   "medios": [
+    {
+     "ruta": "medios/a96/c01-47caf4b614.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 179430,
+     "sha256": "47caf4b6142e4fbcc5fc06538215d45ec8d3b167dfa4da1b8a6353667de84a17",
+     "alt": "Portada. Convocatorias · Comunitat Valenciana. Ya está convocada: 14 plazas de OGC en la Comunitat Valenciana. Inscripción del 15 al 29 de diciembre de 2026.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a96/c02-133470760e.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 126437,
+     "sha256": "133470760ecbbe47eea9180ad723d7cd6b8204a18ad2137a69a277fa458b7438",
+     "alt": "Cifra destacada: 14 plazas de OGC en la Comunitat Valenciana en 2027. Orden 30/2026, DOGV n.º 10513, de 14/12/2026. 13 de turno libre y 1 de reserva por discapacidad. Código 265.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a96/c03-e2bcc189fb.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 159774,
+     "sha256": "e2bcc189fbe6fd994a5b664ca791f2682a0bebd980da15b9a1d2eb54b4ad89cc",
+     "alt": "Tabla «Cómo inscribirte»: plazo del 15 al 29/12/2026; solo por internet en el portal de la Conselleria; cuerpo 0590, especialidad 265; tasa de 32,10 €; pagar no es inscribirse.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a96/c04-22469703eb.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 144019,
+     "sha256": "22469703eb8a129ae3525e1607825895bfc7128ea9488a063e49b7ede5af34cd",
+     "alt": "Tabla «Las pruebas en 2027»: tema de 4 al azar en 2 horas; práctica de 2 horas y 30 minutos; mínimos de 1,25 en cada parte y 5 en total; programación de 60 páginas como máximo con 6 unidades, entrega del 15 al 30/06/2027; defensa de 45 minutos.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a96/c05-1e281617e9.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 126122,
+     "sha256": "1e281617e954f6465efbc84eb0ec1f64d90dc973cf6b01150a81e26e15158ff5",
+     "alt": "Recuadro «Sin valenciano»: OGC está en el anexo IV y no se exige el C1. Autobaremo del 12 al 18 de enero de 2027.",
+     "ancho": 1080,
+     "alto": 1350
+    },
+    {
+     "ruta": "medios/a96/c06-eed680ad16.jpg",
+     "tipo": "image/jpeg",
+     "bytes": 164482,
+     "sha256": "eed680ad16a4c381bca49c9b2cf13c6d554f3190b9db78267895538ea3eda695",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «convocatoria OGC Comunitat Valenciana 2027» en organizacionygestioncomercial.es/blog. Fuente: Orden 30/2026, DOGV n.º 10513, y logo de Preparador OGC.",
+     "ancho": 1080,
+     "alto": 1350
+    }
+   ],
+   "pie_ig": "Comunitat Valenciana 2027: ya está convocada. La Orden 30/2026 (DOGV n.º 10513, de 14/12/2026) reserva 14 plazas a Organización y Gestión Comercial (OGC): 13 de turno libre y 1 de reserva por discapacidad.\n\nLa inscripción va del 15 al 29 de diciembre de 2026, solo por internet en el portal de oposiciones de la Conselleria de Educación, con una tasa de 32,10 €. Pagar no es inscribirse: registra la solicitud y guarda el justificante. OGC sigue exenta del C1 de valenciano.\n\nEn el carrusel: las plazas, cómo inscribirte paso a paso y cómo son las pruebas en 2027 (la práctica dura 2 horas y 30 minutos).\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposicionesValencia",
+   "pie_fb": "Comunitat Valenciana 2027: ya está convocada. La Orden 30/2026 (DOGV n.º 10513, de 14/12/2026) reserva 14 plazas a Organización y Gestión Comercial (OGC): 13 de turno libre y 1 de reserva por discapacidad.\n\nLa inscripción va del 15 al 29 de diciembre de 2026, solo por internet en el portal de oposiciones de la Conselleria de Educación, con una tasa de 32,10 €. Pagar no es inscribirse: registra la solicitud y guarda el justificante. OGC sigue exenta del C1 de valenciano.\n\nEn el carrusel: las plazas, cómo inscribirte paso a paso y cómo son las pruebas en 2027 (la práctica dura 2 horas y 30 minutos).\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/convocatoria-oposiciones-ogc-comunitat-valenciana-2027-inscripcion/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a96&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposicionesValencia",
+   "enlace": "https://organizacionygestioncomercial.es/blog/convocatoria-oposiciones-ogc-comunitat-valenciana-2027-inscripcion/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a96&utm_content=feed",
    "retenida": ""
   },
   {
