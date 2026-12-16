@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-15T10:18:43.361Z",
+  "fecha": "2026-12-16T06:07:31.748Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2026-12-16T06:07:28+0000",
+        "texto": "Comunitat Valenciana 2027: ya está convocada. La Orden 30/20",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-12-14T04:00:37+0000",
         "texto": "Si tu comunidad no convoca Organización y Gestión Comercial ",
@@ -32,21 +39,22 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0
-      },
-      {
-        "fecha": "2026-12-04T21:13:11+0000",
-        "texto": "Para elegir preparador de Organización y Gestión Comercial (",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
       }
     ]
   },
   "instagram": {
     "usuario": "preparadorogc",
-    "seguidores": 2,
-    "publicaciones": 12,
+    "seguidores": 3,
+    "publicaciones": 13,
     "ultimas": [
+      {
+        "fecha": "2026-12-16T06:07:14+0000",
+        "tipo": "CAROUSEL_ALBUM",
+        "texto": "Comunitat Valenciana 2027: ya está convocada. La Orden 30/20",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/p/Dg_7BIXjRKD/"
+      },
       {
         "fecha": "2026-12-14T04:00:18+0000",
         "tipo": "CAROUSEL_ALBUM",
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/p/DgpbyoblyCE/"
-      },
-      {
-        "fecha": "2026-12-04T21:12:56+0000",
-        "tipo": "CAROUSEL_ALBUM",
-        "texto": "Para elegir preparador de Organización y Gestión Comercial (",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/p/DgipHpQjSSB/"
       }
     ]
   },
@@ -218,6 +218,11 @@
     {
       "dia": "2026-12-15",
       "ig": 2,
+      "fb": 0
+    },
+    {
+      "dia": "2026-12-16",
+      "ig": 3,
       "fb": 0
     }
   ]

@@ -1,40 +1,17 @@
 {
-  "fecha": "2026-12-15T10:18:46.433Z",
+  "fecha": "2026-12-16T06:07:33.927Z",
   "paginas": {
-    "/": 200,
-    "/tienda/": 200,
-    "/muestras-gratis/": 200,
-    "/convocatorias-ogc-por-comunidad/": 200,
-    "/blog/": 200
+    "/": "antibot",
+    "/tienda/": "antibot",
+    "/muestras-gratis/": "antibot",
+    "/convocatorias-ogc-por-comunidad/": "antibot",
+    "/blog/": "antibot"
   },
-  "antibot": false,
-  "estado": "ok",
-  "errores": [],
-  "blog": [
-    {
-      "titulo": "Oposiciones de OGC en Murcia 2027: 22 plazas en el reparto provisional",
-      "enlace": "https://organizacionygestioncomercial.es/blog/plazas-ogc-murcia-2027-reparto-provisional/",
-      "fecha": "2026-12-11T17:00:00.000Z"
-    },
-    {
-      "titulo": "VeriFactu, aplazado a 2028, y factura electrónica: fechas y qué actualizar en los temas de OGC",
-      "enlace": "https://organizacionygestioncomercial.es/blog/verifactu-factura-electronica-2027-temas-ogc/",
-      "fecha": "2026-12-10T08:00:00.000Z"
-    },
-    {
-      "titulo": "Préstamo con sistema francés en el supuesto de OGC: cuota, cuadro y TAE con el euríbor de octubre",
-      "enlace": "https://organizacionygestioncomercial.es/blog/prestamo-sistema-frances-ejercicio-ogc/",
-      "fecha": "2026-12-07T08:00:00.000Z"
-    },
-    {
-      "titulo": "La formación en empresa en la programación de OGC: régimen general, intensivo y cómo se evalúa",
-      "enlace": "https://organizacionygestioncomercial.es/blog/formacion-en-empresa-fp-dual-programacion-ogc/",
-      "fecha": "2026-12-04T08:00:00.000Z"
-    },
-    {
-      "titulo": "Crédito documentario en los supuestos de OGC: plazos, partes y coste con las UCP 600",
-      "enlace": "https://organizacionygestioncomercial.es/blog/credito-documentario-ucp-600-supuestos-ogc/",
-      "fecha": "2026-12-01T08:00:00.000Z"
-    }
-  ]
+  "antibot": true,
+  "estado": "antibot",
+  "errores": [
+    "feed: reto antibot de SiteGround (no es caída)"
+  ],
+  "blog": [],
+  "nota": "SiteGround pide un reto antibot a GitHub. No es una caída, pero hoy no se ha podido comprobar el contenido. Si se repite varios días, desactivar la protección antibot para estas comprobaciones en SiteGround (Seguridad › Protección contra bots) o mirar la web con el navegador."
 }
