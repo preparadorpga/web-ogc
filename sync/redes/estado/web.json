@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-16T21:23:26.286Z",
+  "fecha": "2026-12-17T18:03:25.633Z",
   "paginas": {
     "/": 200,
     "/tienda/": 200,
@@ -11,6 +11,11 @@
   "estado": "ok",
   "errores": [],
   "blog": [
+    {
+      "titulo": "Cuánto cuesta preparar las oposiciones de OGC: tasas, material y clases en 2027",
+      "enlace": "https://organizacionygestioncomercial.es/blog/cuanto-cuesta-preparar-oposiciones-ogc/",
+      "fecha": "2026-12-17T08:00:00.000Z"
+    },
     {
       "titulo": "Oposiciones de OGC en la Comunitat Valenciana 2027: convocatoria e inscripción",
       "enlace": "https://organizacionygestioncomercial.es/blog/convocatoria-oposiciones-ogc-comunitat-valenciana-2027-inscripcion/",
@@ -30,11 +35,6 @@
       "titulo": "Préstamo con sistema francés en el supuesto de OGC: cuota, cuadro y TAE con el euríbor de octubre",
       "enlace": "https://organizacionygestioncomercial.es/blog/prestamo-sistema-frances-ejercicio-ogc/",
       "fecha": "2026-12-07T08:00:00.000Z"
-    },
-    {
-      "titulo": "La formación en empresa en la programación de OGC: régimen general, intensivo y cómo se evalúa",
-      "enlace": "https://organizacionygestioncomercial.es/blog/formacion-en-empresa-fp-dual-programacion-ogc/",
-      "fecha": "2026-12-04T08:00:00.000Z"
     }
   ]
 }
