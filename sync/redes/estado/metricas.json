@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-18T18:26:11.462Z",
+  "fecha": "2026-12-19T17:17:53.764Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
@@ -45,8 +45,16 @@
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 4,
-    "publicaciones": 14,
+    "publicaciones": 15,
     "ultimas": [
+      {
+        "fecha": "2026-12-19T17:17:42+0000",
+        "tipo": "VIDEO",
+        "texto": "Opositar a Organización y Gestión Comercial (OGC): expectati",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/reel/DhI2DfrMXsa/"
+      },
       {
         "fecha": "2026-12-16T21:23:18+0000",
         "tipo": "IMAGE",
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/p/Dg0QIWoDB3G/"
-      },
-      {
-        "fecha": "2026-12-11T06:09:45+0000",
-        "tipo": "VIDEO",
-        "texto": "Siete meses hasta la primera prueba de OGC\n\n1) Unas 420 hora",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/reel/DgzDS3pBepK/"
       }
     ]
   },
@@ -232,6 +232,11 @@
     },
     {
       "dia": "2026-12-18",
+      "ig": 4,
+      "fb": 0
+    },
+    {
+      "dia": "2026-12-19",
       "ig": 4,
       "fb": 0
     }
