@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-redes",
  "formato": 1,
- "serie": 1797855289,
- "fecha_unix": 1797855289,
- "fecha": "2026-12-21T13:14:49+01:00",
+ "serie": 1797855356,
+ "fecha_unix": 1797855356,
+ "fecha": "2026-12-21T13:15:56+01:00",
  "cuenta_ig": "preparadorogc",
  "publicaciones": [
   {
@@ -807,11 +807,11 @@
    "formato": "video",
    "medios": [
     {
-     "ruta": "medios/a14/video-6dc5b37f4d.mp4",
+     "ruta": "medios/a14/video-db53f4a6b6.mp4",
      "tipo": "video/mp4",
-     "bytes": 1629585,
-     "sha256": "6dc5b37f4d4e75f0e20e854e8ca8772cc85433cdeb51e8463d9df84ec22124d7",
-     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC. Portada. Supuesto rápido · Tema 61. Crédito documentario: los plazos que se preguntan. Tres datos de las UCP 600 Cifra destacada: 5 días hábiles bancarios. Lo que tiene cada banco para decidir si la presentación es conforme (art. 14.b). Cifra destacada: 21 días naturales. Plazo máximo para presentar los documentos desde el embarque, si el crédito no fija otro (art. 14.c). Cifra destacada: Cláusula roja. La modalidad que se propone si el exportador necesita un anticipo antes de embarcar. Recuadro «Error que descalifica»: Decir que el banco comprueba la mercancía. Los bancos trabajan con documentos, no con mercancías (art. 5). Cierre: el desarrollo completo, en el blog; busca «crédito documentario supuesto OGC» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "bytes": 1808839,
+     "sha256": "db53f4a6b607a917a38bced5b2a99017686bacb090c45c3ff799b77c68e30e7b",
+     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC. Portada. Comercio exterior · Tema 61. Crédito documentario: los plazos que se preguntan. Tres datos de las UCP 600 Cifra destacada: 5 días hábiles bancarios. Lo que tiene cada banco para decidir si la presentación es conforme (art. 14.b). Cifra destacada: 21 días naturales. Plazo máximo para presentar los documentos desde el embarque, si el crédito no fija otro (art. 14.c). Cifra destacada: Cláusula roja. La modalidad que se propone si el exportador necesita un anticipo antes de embarcar. Recuadro «Error que descalifica»: Decir que el banco comprueba la mercancía. Los bancos trabajan con documentos, no con mercancías (art. 5). Cierre: el desarrollo completo, en el blog; busca «crédito documentario supuesto OGC» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
      "ancho": 1080,
      "alto": 1350,
      "segundos": 11.93
@@ -820,7 +820,7 @@
    "pie_ig": "Crédito documentario: los plazos que se preguntan\n\n1) 5 días hábiles bancarios. 2) 21 días naturales. 3) Cláusula roja.\n\nError que descalifica: decir que el banco comprueba la mercancía.\n\nLa explicación completa, en el blog (enlace en la biografía). Busca «crédito documentario supuesto OGC».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #comerciointernacional",
    "pie_fb": "Crédito documentario: los plazos que se preguntan\n\n1) 5 días hábiles bancarios. 2) 21 días naturales. 3) Cláusula roja.\n\nError que descalifica: decir que el banco comprueba la mercancía.\n\nLa explicación completa, en el blog: https://organizacionygestioncomercial.es/blog/credito-documentario-ucp-600-supuestos-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a14&utm_content=feed\nBusca «crédito documentario supuesto OGC».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #comerciointernacional",
    "enlace": "https://organizacionygestioncomercial.es/blog/credito-documentario-ucp-600-supuestos-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a14&utm_content=feed",
-   "retenida": "Supuesto con resultados: en redes y blog solo el planteamiento (Vicente, 10/12/2026)"
+   "retenida": ""
   },
   {
    "id": "S03",
@@ -1020,19 +1020,19 @@
    "formato": "imagen",
    "medios": [
     {
-     "ruta": "medios/a16/imagen-42f8098596.jpg",
+     "ruta": "medios/a16/imagen-87dd4f240a.jpg",
      "tipo": "image/jpeg",
-     "bytes": 294256,
-     "sha256": "42f8098596a8c6edc19507b64d79e4340271ec32fb1ca841b2b3425e429b39b7",
-     "alt": "Imagen de Preparador OGC con la etiqueta «Sistema francés». Cifra destacada «1.125,11 €». de cuota mensual por un préstamo de 60.000 € a 5 años. TIN: euríbor de octubre de 2026 (3,239 %) + 1,50 % = 4,739 %. Tipo mensual: 0,39492 %. Nunca el tipo anual con cuotas mensuales. TAE, con la comisión de apertura del 0,5 %: 5,06 %. Fuente: Euríbor a un año de octubre de 2026: Banco de España, 3/11/2026. Pie con organizacionygestioncomercial.es y @preparadorogc.",
+     "bytes": 320366,
+     "sha256": "87dd4f240af3095210a47a7945cba4369ceddb1da08606862bb7a63456509a9c",
+     "alt": "Imagen de Preparador OGC en estilo cuaderno con la etiqueta «Sistema francés». Cifra destacada «4 pasos» para plantear la cuota de un préstamo en el supuesto. Tipo nominal anual: euríbor más diferencial. Con cuotas mensuales, i = TIN / 12 y n = años × 12; nunca el tipo anual. Escribe la fórmula antes de sustituir: a = C · i / [1 − (1 + i) elevado a −n]. La TAE incluye la comisión de apertura (Orden EHA/2899/2011). Caso del blog: 60.000 € a 5 años; la resolución completa, en el material de supuestos. Pie con organizacionygestioncomercial.es y @preparadorogc.",
      "ancho": 1080,
      "alto": 1350
     }
    ],
-   "pie_ig": "1.125,11 € de cuota mensual por un préstamo de 60.000 € a 5 años.\n\n· TIN: euríbor de octubre de 2026 (3,239 %) + 1,50 % = 4,739 %.\n· Tipo mensual: 0,39492 %. Nunca el tipo anual con cuotas mensuales.\n· TAE, con la comisión de apertura del 0,5 %: 5,06 %.\n\nUn préstamo de 60.000 € a 5 años con sistema francés, resuelto paso a paso con el euríbor a un año de octubre de 2026 (3,239 %): el ejercicio de préstamos más frecuente en la parte práctica de Organización y Gestión Comercial (OGC).\n\nEl artículo completo está en el enlace de la biografía. Guárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #finanzas",
-   "pie_fb": "1.125,11 € de cuota mensual por un préstamo de 60.000 € a 5 años.\n\n· TIN: euríbor de octubre de 2026 (3,239 %) + 1,50 % = 4,739 %.\n· Tipo mensual: 0,39492 %. Nunca el tipo anual con cuotas mensuales.\n· TAE, con la comisión de apertura del 0,5 %: 5,06 %.\n\nUn préstamo de 60.000 € a 5 años con sistema francés, resuelto paso a paso con el euríbor a un año de octubre de 2026 (3,239 %): el ejercicio de préstamos más frecuente en la parte práctica de Organización y Gestión Comercial (OGC).\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/prestamo-sistema-frances-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a16&utm_content=feed\nGuárdala para tenerla a mano.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #finanzas",
+   "pie_ig": "Préstamo con sistema francés: 4 pasos para plantear la cuota en el supuesto.\n\n· Tipo nominal anual: euríbor + diferencial.\n· Con cuotas mensuales, i = TIN / 12 y n = años × 12. Nunca el tipo anual.\n· Escribe la fórmula antes de sustituir: a = C · i / [1 − (1 + i)^−n].\n· La TAE incluye la comisión de apertura (Orden EHA/2899/2011).\n\nEs el ejercicio de préstamos más frecuente en la parte práctica de Organización y Gestión Comercial (OGC). Cómo se plantea cada apartado, en el blog (enlace en la biografía); la resolución completa está en el material de supuestos.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #finanzas",
+   "pie_fb": "Préstamo con sistema francés: 4 pasos para plantear la cuota en el supuesto.\n\n· Tipo nominal anual: euríbor + diferencial.\n· Con cuotas mensuales, i = TIN / 12 y n = años × 12. Nunca el tipo anual.\n· Escribe la fórmula antes de sustituir: a = C · i / [1 − (1 + i)^−n].\n· La TAE incluye la comisión de apertura (Orden EHA/2899/2011).\n\nEs el ejercicio de préstamos más frecuente en la parte práctica de Organización y Gestión Comercial (OGC). Cómo se plantea cada apartado, en el blog (https://organizacionygestioncomercial.es/blog/prestamo-sistema-frances-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a16&utm_content=feed); la resolución completa está en el material de supuestos.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #finanzas",
    "enlace": "https://organizacionygestioncomercial.es/blog/prestamo-sistema-frances-ejercicio-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a16&utm_content=feed",
-   "retenida": "Supuesto con resultados: en redes y blog solo el planteamiento (Vicente, 10/12/2026)"
+   "retenida": ""
   },
   {
    "id": "A17",
