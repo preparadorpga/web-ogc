@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-redes",
  "formato": 1,
- "serie": 1797358193,
- "fecha_unix": 1797358193,
- "fecha": "2026-12-15T19:09:53+01:00",
+ "serie": 1797855289,
+ "fecha_unix": 1797855289,
+ "fecha": "2026-12-21T13:14:49+01:00",
  "cuenta_ig": "preparadorogc",
  "publicaciones": [
   {
@@ -639,20 +639,20 @@
    "formato": "video",
    "medios": [
     {
-     "ruta": "medios/a11/video-44075834e3.mp4",
+     "ruta": "medios/a11/video-f06f236f6b.mp4",
      "tipo": "video/mp4",
-     "bytes": 2690097,
-     "sha256": "44075834e3287aa553e5d126be5be6e5ea448e4072431aa5288bb0570799ef3f",
-     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC. Portada. Supuesto rápido · Tema 48. Importas en FCA: ¿sobre qué base pagas el IVA?. Un caso de 48.000 € en tres pasos Cifra destacada: 51.065,85 € Valor en aduana. Precio FCA, flete y seguro hasta Valencia. La comisión de compra no entra. Cifra destacada: 1.378,78 € Arancel. El 2,7 % del valor en aduana, no del precio de factura. Cifra destacada: 53.644,63 € Base del IVA. Suma el arancel, los gastos hasta Albacete y la comisión. Cuota del 21 %: 11.265,37 €. Recuadro «Error que penaliza»: Calcular el seguro sobre el precio FCA. La prima va sobre el 110 % de la mercancía con el flete: 195,85 €. Cierre: el desarrollo completo, en el blog; busca «valor en aduana ejemplo resuelto» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "bytes": 3295489,
+     "sha256": "f06f236f6b74a28d6ca58863623760c6430402f0b6d7f1f19542e08b4f7bb5c3",
+     "alt": "Vídeo de unos 12 segundos sin voz, con música instrumental original y rótulos animados de Preparador OGC en estilo cuaderno. Portada: Supuesto tipo · Tema 48. Importas en FCA: ¿en qué orden se calcula? Cómo se plantea, sin la resolución. Paso 1, el seguro: suma asegurada del 110 % de la mercancía con el flete; la prima, sobre esa suma. Paso 2, valor en aduana: precio, flete y seguro hasta la entrada en la UE; revisa qué gastos entran y cuáles no (arts. 70 a 72 del CAU). Paso 3, arancel e IVA: el arancel va sobre el valor en aduana; la base del IVA suma lo que pide el art. 83 de la Ley 37/1992. Recuadro «Error que penaliza»: calcular el seguro sobre el precio FCA solo; un error en el primer paso se arrastra hasta la cuota final. Cierre: el desarrollo completo, en el blog; busca «valor en aduana ejemplo» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
      "ancho": 1080,
      "alto": 1350,
      "segundos": 11.93
     }
    ],
-   "pie_ig": "Importas en FCA: ¿sobre qué base pagas el IVA?\n\n1) Valor en aduana: 51.065,85 €. 2) Arancel: 1.378,78 €. 3) Base del IVA: 53.644,63 €.\n\nError que penaliza: calcular el seguro sobre el precio FCA.\n\nLa explicación completa, en el blog (enlace en la biografía). Busca «valor en aduana ejemplo resuelto».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #comerciointernacional",
-   "pie_fb": "Importas en FCA: ¿sobre qué base pagas el IVA?\n\n1) Valor en aduana: 51.065,85 €. 2) Arancel: 1.378,78 €. 3) Base del IVA: 53.644,63 €.\n\nError que penaliza: calcular el seguro sobre el precio FCA.\n\nLa explicación completa, en el blog: https://organizacionygestioncomercial.es/blog/supuesto-resuelto-incoterms-valor-en-aduana/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a11&utm_content=feed\nBusca «valor en aduana ejemplo resuelto».\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #comerciointernacional",
+   "pie_ig": "Importas en FCA: ¿en qué orden se calcula?\n\n1) El seguro: suma asegurada del 110 % de la mercancía con el flete. 2) El valor en aduana: qué gastos entran y cuáles no (arts. 70 a 72 del código aduanero de la Unión). 3) El arancel, sobre el valor en aduana, y la base del IVA (art. 83 de la Ley 37/1992).\n\nError que penaliza: calcular el seguro sobre el precio FCA solo. Un error en el primer paso se arrastra hasta la cuota final.\n\nCómo se plantea cada apartado, en el blog (enlace en la biografía). Busca «valor en aduana ejemplo». La resolución completa está en el material de supuestos.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #comerciointernacional",
+   "pie_fb": "Importas en FCA: ¿en qué orden se calcula?\n\n1) El seguro: suma asegurada del 110 % de la mercancía con el flete. 2) El valor en aduana: qué gastos entran y cuáles no (arts. 70 a 72 del código aduanero de la Unión). 3) El arancel, sobre el valor en aduana, y la base del IVA (art. 83 de la Ley 37/1992).\n\nError que penaliza: calcular el seguro sobre el precio FCA solo. Un error en el primer paso se arrastra hasta la cuota final.\n\nCómo se plantea cada apartado, en el blog (https://organizacionygestioncomercial.es/blog/supuesto-resuelto-incoterms-valor-en-aduana/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a11&utm_content=feed). Busca «valor en aduana ejemplo». La resolución completa está en el material de supuestos.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #comerciointernacional",
    "enlace": "https://organizacionygestioncomercial.es/blog/supuesto-resuelto-incoterms-valor-en-aduana/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a11&utm_content=feed",
-   "retenida": "Supuesto con resultados: en redes y blog solo el planteamiento (Vicente, 10/12/2026)"
+   "retenida": ""
   },
   {
    "id": "S02",
