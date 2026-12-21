@@ -14,8 +14,11 @@ on:
     - cron: "35 17 * * *"  # reserva de las felicitaciones
     - cron: "10 19 * * *"
   push:
+    # 21/12/2026 (reunión con PGA): cualquier push a main publica lo que ya haya vencido, como redes.yml de PGA
+    # (los crons de GitHub llegan con 5-18 h de retraso). Si el push toca sync/redes/prueba/, solo diagnostica.
+    # Los commits del propio workflow (GITHUB_TOKEN) no lo vuelven a lanzar.
     branches: [main]
-    paths: ["sync/redes/prueba/**"]
+    paths-ignore: ["sync/redes/estado/**"]
   workflow_dispatch:
     inputs:
       modo:
@@ -41,13 +44,13 @@ jobs:
       - name: Publicar o diagnosticar
         env:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
-          MODO: ${{ github.event_name == 'push' && 'diagnostico' || inputs.modo || 'publicar' }}
+          MODO: ${{ (github.event_name == 'push' && contains(toJSON(github.event.commits), 'sync/redes/prueba/')) && 'diagnostico' || inputs.modo || 'publicar' }}
         run: |
           echo "::add-mask::$META_ACCESS_TOKEN"
           export MEDIA_SHA=$(git rev-parse HEAD)
           if [ "$MODO" = "diagnostico" ]; then node .github/scripts/publicar-redes.mjs --diagnostico; else node .github/scripts/publicar-redes.mjs; fi
       - name: Cifras de redes para la secretaria (una vez al día)
-        if: always() && (github.event.schedule == '40 12 * * *' || github.event_name == 'workflow_dispatch' || github.event_name == 'push')
+        if: always() && (github.event.schedule == '40 12 * * *' || github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && contains(toJSON(github.event.commits), 'sync/redes/prueba/')))
         continue-on-error: true
         env:
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
