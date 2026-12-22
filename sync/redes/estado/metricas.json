@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-21T21:17:07.845Z",
+  "fecha": "2026-12-22T19:37:30.261Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2026-12-22T17:44:19+0000",
+        "texto": "Importas en FCA: ¿en qué orden se calcula?\n\n1) El seguro: su",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-12-19T17:18:10+0000",
         "texto": "Opositar a Organización y Gestión Comercial (OGC): expectati",
@@ -32,21 +39,22 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0
-      },
-      {
-        "fecha": "2026-12-11T17:21:07+0000",
-        "texto": "Región de Murcia 2027: Organización y Gestión Comercial (OGC",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
       }
     ]
   },
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 4,
-    "publicaciones": 15,
+    "publicaciones": 16,
     "ultimas": [
+      {
+        "fecha": "2026-12-22T17:43:56+0000",
+        "tipo": "VIDEO",
+        "texto": "Importas en FCA: ¿en qué orden se calcula?\n\n1) El seguro: su",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/reel/DhQneMXJlAp/"
+      },
       {
         "fecha": "2026-12-19T17:17:42+0000",
         "tipo": "VIDEO",
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/p/Dg6i5wkDU7M/"
-      },
-      {
-        "fecha": "2026-12-11T17:20:54+0000",
-        "tipo": "CAROUSEL_ALBUM",
-        "texto": "Región de Murcia 2027: Organización y Gestión Comercial (OGC",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/p/Dg0QIWoDB3G/"
       }
     ]
   },
@@ -247,6 +247,11 @@
     },
     {
       "dia": "2026-12-21",
+      "ig": 4,
+      "fb": 0
+    },
+    {
+      "dia": "2026-12-22",
       "ig": 4,
       "fb": 0
     }
