@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-redes",
  "formato": 1,
- "serie": 1797855356,
- "fecha_unix": 1797855356,
- "fecha": "2026-12-21T13:15:56+01:00",
+ "serie": 1798018126,
+ "fecha_unix": 1798018126,
+ "fecha": "2026-12-23T10:28:46+01:00",
  "cuenta_ig": "preparadorogc",
  "publicaciones": [
   {
@@ -681,9 +681,9 @@
    "retenida": ""
   },
   {
-   "id": "A12",
-   "carpeta": "2026-12-16_reforma-aduanera-ue-2026-temas-ogc",
-   "descripcion": "A12 carrusel estilo Noche (8 diapositivas)",
+   "id": "A97",
+   "carpeta": "2026-12-25_convocatoria-oposiciones-ogc-murcia-2027-borm",
+   "descripcion": "A97 carrusel estilo Infografía (6 diapositivas, novedad: Murcia convocada con 22 plazas y Canarias 15, revisión semanal 23/12/2026)",
    "fecha": "2026-12-25",
    "hora": "13:30",
    "zona": "Europe/Madrid",
@@ -692,81 +692,63 @@
    "formato": "carrusel",
    "medios": [
     {
-     "ruta": "medios/a12/c01-39bcec16ac.jpg",
+     "ruta": "medios/a97/c01-6b063d537e.jpg",
      "tipo": "image/jpeg",
-     "bytes": 193631,
-     "sha256": "39bcec16ac883ffb3f21310edd7b75da03dfebce4dfb0521705a1bc53f0d9776",
-     "alt": "Portada. Microlección · Temas 45-49. Derecho de 3 €, tasa de 2 € y nuevo código aduanero: qué actualizar. Lo que ya se aplica y lo que tiene fecha futura en los temas 45 a 49",
+     "bytes": 155218,
+     "sha256": "6b063d537e3ec2260bf4dd63d1f6cae99e91476d2e97d78e163ef64fa1fd8290",
+     "alt": "Portada. Convocatorias · Región de Murcia. Ya está convocada: 22 plazas de OGC en Murcia. BORM de 23/12/2026. Solicitudes del 12 de enero al 1 de febrero de 2027.",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a12/c02-24af344584.jpg",
+     "ruta": "medios/a97/c02-466130e0a1.jpg",
      "tipo": "image/jpeg",
-     "bytes": 222251,
-     "sha256": "24af34458414d01d07b9571bd90832a2e213cdba27416656a791c37f7f2392c4",
-     "alt": "«Tres novedades, tres fechas».",
+     "bytes": 129087,
+     "sha256": "466130e0a1f6e2894b4bfcc745090ffed8b6b7fbdcfe53ae4a355b5cc628b2b2",
+     "alt": "Cifra destacada: 22 plazas de OGC en la Región de Murcia en 2027. Orden de 18/12/2026, BORM n.º 295, suplemento n.º 11, de 23/12/2026. 19 de ingreso libre, 2 de reserva por discapacidad y 1 de acceso desde A2, las mismas que en 2025.",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a12/c03-dd44aa928f.jpg",
+     "ruta": "medios/a97/c03-77dd25f74b.jpg",
      "tipo": "image/jpeg",
-     "bytes": 135901,
-     "sha256": "dd44aa928ff20c4a0bfe45ad0bd82317a5fdaffbd01bab4d4608eac5f94c3ef2",
-     "alt": "Cifra destacada: 3 € por artículo. Derecho fijo desde el 1/7/2026 hasta el 1/7/2028, solo con IOSS o envío postal (art. 2 del Reglamento (UE) 2026/382). Sustituye a la franquicia de derechos de aduana de los envíos de hasta 150 €.",
+     "bytes": 139695,
+     "sha256": "77dd25f74bdc9754ec69deaeecfb94085cbae7b1e1c61124457b2eeede6bf54b",
+     "alt": "Tabla «Fechas clave en Murcia»: convocatoria en el BORM n.º 295 de 23/12/2026; solicitudes del 12/01 al 01/02/2027 por internet; primera prueba a partir del 10/06/2027; 370 plazas más pendientes de la Mesa Sectorial (información sindical).",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a12/c04-6795513b3d.jpg",
+     "ruta": "medios/a97/c04-03af77a1f7.jpg",
      "tipo": "image/jpeg",
-     "bytes": 189790,
-     "sha256": "6795513b3d19b5c95d7f8c5f1b6de25cd7cf3be2eb1c373771fa94ccb4ee4007",
-     "alt": "«Cómo se cuentan los artículos».",
+     "bytes": 179688,
+     "sha256": "03af77a1f72d32e83a831278082a5095cfa65823fe9b7f5dc1b40100dc4d50c5",
+     "alt": "Mapa de España por comunidades: plazas de OGC para 2027. Convocadas: CAT 44, MUR 22, CV 14 y NAV 4. Anunciadas, propuestas o con reparto acordado: CAN 15, CLM 10, EXT 7 y CTB 2. Estado a 23/12/2026.",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a12/c05-bf9a70e656.jpg",
+     "ruta": "medios/a97/c05-54744683d2.jpg",
      "tipo": "image/jpeg",
-     "bytes": 235148,
-     "sha256": "bf9a70e656ca7b0f7c0eea72bf091d7ea935253127c2b41d17434be596b8254d",
-     "alt": "«La tasa de gestión de 2 €».",
+     "bytes": 126360,
+     "sha256": "54744683d2eff7bd06766e99faa099b22ba57027d1652e763a6b76b1ade60e1f",
+     "alt": "Recuadro «Antes de Reyes»: ten listos título, máster y méritos escaneados. El plazo abre el 12 de enero; práctica y tema valen 5 puntos cada uno en la primera prueba.",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a12/c06-3c044a1a52.jpg",
+     "ruta": "medios/a97/c06-5ea440af56.jpg",
      "tipo": "image/jpeg",
-     "bytes": 216563,
-     "sha256": "3c044a1a526efcd9f4229d801b79311ca35215aa288b5f70c26d486f9ca386b4",
-     "alt": "«El nuevo código: en vigor, aplicación futura».",
-     "ancho": 1080,
-     "alto": 1350
-    },
-    {
-     "ruta": "medios/a12/c07-6cd1ff61d3.jpg",
-     "tipo": "image/jpeg",
-     "bytes": 216789,
-     "sha256": "6cd1ff61d391d1fe6ef042ebf12b304233b34762de9adfb10f2f4b2d778c8b8f",
-     "alt": "«Qué tocar en cada tema».",
-     "ancho": 1080,
-     "alto": 1350
-    },
-    {
-     "ruta": "medios/a12/c08-42d8241113.jpg",
-     "tipo": "image/jpeg",
-     "bytes": 224805,
-     "sha256": "42d82411134fe2f0639b46607a77d048019d82285fe3791261d719f410789d32",
-     "alt": "Cierre: el desarrollo completo, en el blog; busca «reforma aduanera UE 2026» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
+     "bytes": 167522,
+     "sha256": "5ea440af56e547a5f4e8d8bacfc1a3414237684867d365814ba1bf16450f932b",
+     "alt": "Cierre: el desarrollo completo, en el blog; busca «convocatoria OGC Murcia 2027» en organizacionygestioncomercial.es/blog. Fuentes: Orden de 18/12/2026, BORM n.º 295, según ANPE Murcia, y Gobierno de Canarias, y logo de Preparador OGC.",
      "ancho": 1080,
      "alto": 1350
     }
    ],
-   "pie_ig": "En los temas de aduanas de Organización y Gestión Comercial (OGC) hay que separar lo vigente de lo futuro: derecho de 3 €, tasa de 2 € y nuevo código aduanero.\n\nEn el carrusel: el derecho fijo de 3 € por artículo (solo con IOSS o envío postal, art. 2 del Reglamento (UE) 2026/382), cómo se cuentan los artículos, la tasa de gestión de 2 € desde el 1/11/2026, el calendario del nuevo código (Reglamento (UE) 2026/2108) y qué tocar en los temas 45 a 49.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #aduanas",
-   "pie_fb": "En los temas de aduanas de Organización y Gestión Comercial (OGC) hay que separar lo vigente de lo futuro: derecho de 3 €, tasa de 2 € y nuevo código aduanero.\n\nEn el carrusel: el derecho fijo de 3 € por artículo (solo con IOSS o envío postal, art. 2 del Reglamento (UE) 2026/382), cómo se cuentan los artículos, la tasa de gestión de 2 € desde el 1/11/2026, el calendario del nuevo código (Reglamento (UE) 2026/2108) y qué tocar en los temas 45 a 49.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/reforma-aduanera-ue-2026-temas-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a12&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #aduanas",
-   "enlace": "https://organizacionygestioncomercial.es/blog/reforma-aduanera-ue-2026-temas-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a12&utm_content=feed",
+   "pie_ig": "Región de Murcia 2027: ya está convocada. La Orden de 18 de diciembre de 2026 (BORM n.º 295, de 23/12/2026) reserva 22 plazas a Organización y Gestión Comercial (OGC): 19 de ingreso libre, 2 de reserva por discapacidad y 1 de acceso desde A2.\n\nLas solicitudes se presentan del 12 de enero al 1 de febrero de 2027, por internet, y la primera prueba empieza a partir del 10 de junio. Aprovecha estos días para tener listos el título, el máster y los méritos.\n\nTambién hay novedad en Canarias: el reparto acordado el 22/12/2026 da 15 plazas a OGC, con pruebas en junio de 2027.\n\nEn el carrusel: las plazas, las fechas clave y el mapa de OGC en 2027.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposicionesMurcia",
+   "pie_fb": "Región de Murcia 2027: ya está convocada. La Orden de 18 de diciembre de 2026 (BORM n.º 295, de 23/12/2026) reserva 22 plazas a Organización y Gestión Comercial (OGC): 19 de ingreso libre, 2 de reserva por discapacidad y 1 de acceso desde A2.\n\nLas solicitudes se presentan del 12 de enero al 1 de febrero de 2027, por internet, y la primera prueba empieza a partir del 10 de junio. Aprovecha estos días para tener listos el título, el máster y los méritos.\n\nTambién hay novedad en Canarias: el reparto acordado el 22/12/2026 da 15 plazas a OGC, con pruebas en junio de 2027.\n\nEn el carrusel: las plazas, las fechas clave y el mapa de OGC en 2027.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/convocatoria-oposiciones-ogc-murcia-2027-borm/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a97&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #oposicionesMurcia",
+   "enlace": "https://organizacionygestioncomercial.es/blog/convocatoria-oposiciones-ogc-murcia-2027-borm/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a97&utm_content=feed",
    "retenida": ""
   },
   {
