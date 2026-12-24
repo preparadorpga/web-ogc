@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-23T19:17:40.488Z",
+  "fecha": "2026-12-24T19:14:05.525Z",
   "paginas": {
     "/": 200,
     "/tienda/": 200,
@@ -11,6 +11,11 @@
   "estado": "ok",
   "errores": [],
   "blog": [
+    {
+      "titulo": "Ratios y horas lectivas del profesorado de FP: lo que ya es norma y las mejoras que todavía no llegan",
+      "enlace": "https://organizacionygestioncomercial.es/blog/ratios-horas-lectivas-profesorado-fp-ogc/",
+      "fecha": "2026-12-24T08:00:00.000Z"
+    },
     {
       "titulo": "Cuánto cuesta preparar las oposiciones de OGC: tasas, material y clases en 2027",
       "enlace": "https://organizacionygestioncomercial.es/blog/cuanto-cuesta-preparar-oposiciones-ogc/",
@@ -30,11 +35,6 @@
       "titulo": "VeriFactu, aplazado a 2028, y factura electrónica: fechas y qué actualizar en los temas de OGC",
       "enlace": "https://organizacionygestioncomercial.es/blog/verifactu-factura-electronica-2027-temas-ogc/",
       "fecha": "2026-12-10T08:00:00.000Z"
-    },
-    {
-      "titulo": "Préstamo con sistema francés en el supuesto de OGC: cuota, cuadro y TAE con el euríbor de octubre",
-      "enlace": "https://organizacionygestioncomercial.es/blog/prestamo-sistema-frances-ejercicio-ogc/",
-      "fecha": "2026-12-07T08:00:00.000Z"
     }
   ]
 }
