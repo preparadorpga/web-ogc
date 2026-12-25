@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-24T19:14:02.090Z",
+  "fecha": "2026-12-25T18:59:10.024Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2026-12-25T17:44:35+0000",
+        "texto": "Región de Murcia 2027: ya está convocada. La Orden de 18 de ",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-12-24T17:42:50+0000",
         "texto": "Feliz Navidad de parte de todo el equipo de Preparador OGC \ud83c",
@@ -32,26 +39,27 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0
-      },
-      {
-        "fecha": "2026-12-16T06:07:28+0000",
-        "texto": "Comunitat Valenciana 2027: ya está convocada. La Orden 30/20",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
       }
     ]
   },
   "instagram": {
     "usuario": "preparadorogc",
-    "seguidores": 4,
-    "publicaciones": 17,
+    "seguidores": 6,
+    "publicaciones": 18,
     "ultimas": [
+      {
+        "fecha": "2026-12-25T17:44:21+0000",
+        "tipo": "CAROUSEL_ALBUM",
+        "texto": "Región de Murcia 2027: ya está convocada. La Orden de 18 de ",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/p/DhYV8I5nGng/"
+      },
       {
         "fecha": "2026-12-24T17:42:47+0000",
         "tipo": "IMAGE",
         "texto": "Feliz Navidad de parte de todo el equipo de Preparador OGC \ud83c",
-        "me_gusta": 0,
+        "me_gusta": 2,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/p/DhVw-Z-ngLt/"
       },
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/p/DhBj2mSACci/"
-      },
-      {
-        "fecha": "2026-12-16T06:07:14+0000",
-        "tipo": "CAROUSEL_ALBUM",
-        "texto": "Comunitat Valenciana 2027: ya está convocada. La Orden 30/20",
-        "me_gusta": 1,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/p/Dg_7BIXjRKD/"
       }
     ]
   },
@@ -263,6 +263,11 @@
     {
       "dia": "2026-12-24",
       "ig": 4,
+      "fb": 0
+    },
+    {
+      "dia": "2026-12-25",
+      "ig": 6,
       "fb": 0
     }
   ]

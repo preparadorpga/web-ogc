@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-24T19:14:05.525Z",
+  "fecha": "2026-12-25T18:59:12.536Z",
   "paginas": {
     "/": 200,
     "/tienda/": 200,
@@ -11,6 +11,11 @@
   "estado": "ok",
   "errores": [],
   "blog": [
+    {
+      "titulo": "Oposiciones de OGC en Murcia 2027: convocatoria publicada con 22 plazas",
+      "enlace": "https://organizacionygestioncomercial.es/blog/convocatoria-oposiciones-ogc-murcia-2027-borm/",
+      "fecha": "2026-12-25T08:00:00.000Z"
+    },
     {
       "titulo": "Ratios y horas lectivas del profesorado de FP: lo que ya es norma y las mejoras que todavía no llegan",
       "enlace": "https://organizacionygestioncomercial.es/blog/ratios-horas-lectivas-profesorado-fp-ogc/",
@@ -30,11 +35,6 @@
       "titulo": "Oposiciones de OGC en Murcia 2027: 22 plazas en el reparto provisional",
       "enlace": "https://organizacionygestioncomercial.es/blog/plazas-ogc-murcia-2027-reparto-provisional/",
       "fecha": "2026-12-11T17:00:00.000Z"
-    },
-    {
-      "titulo": "VeriFactu, aplazado a 2028, y factura electrónica: fechas y qué actualizar en los temas de OGC",
-      "enlace": "https://organizacionygestioncomercial.es/blog/verifactu-factura-electronica-2027-temas-ogc/",
-      "fecha": "2026-12-10T08:00:00.000Z"
     }
   ]
 }
