@@ -1,9 +1,9 @@
 {
  "tipo": "ogc-redes",
  "formato": 1,
- "serie": 1798018126,
- "fecha_unix": 1798018126,
- "fecha": "2026-12-23T10:28:46+01:00",
+ "serie": 1798286712,
+ "fecha_unix": 1798286712,
+ "fecha": "2026-12-26T13:05:12+01:00",
  "cuenta_ig": "preparadorogc",
  "publicaciones": [
   {
@@ -1960,11 +1960,11 @@
    "formato": "imagen",
    "medios": [
     {
-     "ruta": "medios/a34/imagen-4ec69f25f6.jpg",
+     "ruta": "medios/a34/imagen-c42698416d.jpg",
      "tipo": "image/jpeg",
-     "bytes": 177317,
-     "sha256": "4ec69f25f69a21356337d482adb73f650477403aa15959289448e73df61384d4",
-     "alt": "Imagen de Preparador OGC con la etiqueta «Publicidad · Clases». Una clase individual de OGC, por dentro. Antes. Resuelves un supuesto con tiempo de examen y lo envías. Durante. Planteamiento, cálculos y redacción, uno a uno. Después. Una lista de errores y, si hace falta, otro ejercicio para la siguiente sesión. Fuente: Preparador OGC · Precios desde el 11/01/2027. Pie con organizacionygestioncomercial.es y @preparadorogc.",
+     "bytes": 178769,
+     "sha256": "c42698416d625c4c18cc0d2e02019cf8a3120c0280a7b38520eaa9cfe879fa9f",
+     "alt": "Imagen de Preparador OGC con la etiqueta «Publicidad · Clases». Una clase individual de OGC, por dentro. Antes. Resuelves un supuesto con tiempo de examen y lo envías. Durante. Planteamiento, cálculos y redacción, uno a uno. Después. Una lista de errores y, si hace falta, otro ejercicio para la siguiente sesión. Fuente: Preparador OGC · Reserva y pago en la web, con Stripe. Pie con organizacionygestioncomercial.es y @preparadorogc.",
      "ancho": 1080,
      "alto": 1350
     }
@@ -2209,26 +2209,26 @@
      "alto": 1350
     },
     {
-     "ruta": "medios/a39/c07-c2342e9cc4.jpg",
+     "ruta": "medios/a39/c07-3fffb04b0b.jpg",
      "tipo": "image/jpeg",
-     "bytes": 142207,
-     "sha256": "c2342e9cc4b710782ba16b1b060ce712816b59dd91f3f0f3c133f6eb44c4696e",
+     "bytes": 152120,
+     "sha256": "3fffb04b0b42db3f0492833acb34ba1f83caec765db5302f164338c01b70754d",
      "alt": "«El material completo».",
      "ancho": 1080,
      "alto": 1350
     },
     {
-     "ruta": "medios/a39/c08-1f14119a94.jpg",
+     "ruta": "medios/a39/c08-376c41222d.jpg",
      "tipo": "image/jpeg",
-     "bytes": 176658,
-     "sha256": "1f14119a947f4822ce155ac78f5b14f54a50182d8c03f2f635afb3ca6e892aa9",
+     "bytes": 179461,
+     "sha256": "376c41222d979fbb8adf1ae5da3d1a1916b08e82a239b2ef5e0b4f9e5ef4fc1a",
      "alt": "Cierre: el desarrollo completo, en el blog; busca «muestras temario OGC» en organizacionygestioncomercial.es/blog. Fuentes citadas y logo de Preparador OGC.",
      "ancho": 1080,
      "alto": 1350
     }
    ],
-   "pie_ig": "Publicidad · Cuatro muestras del material de Organización y Gestión Comercial (OGC), en formato incompleto y previo registro. Así se aprovechan en una tarde.\n\nEn el carrusel: qué incluye cada muestra, en qué orden trabajarlas, por qué el supuesto de aduanas se resuelve antes de leerlo, cinco comprobaciones antes de comprar y los precios del material completo desde el 11/01/2027.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #temarioOGC",
-   "pie_fb": "Publicidad · Cuatro muestras del material de Organización y Gestión Comercial (OGC), en formato incompleto y previo registro. Así se aprovechan en una tarde.\n\nEn el carrusel: qué incluye cada muestra, en qué orden trabajarlas, por qué el supuesto de aduanas se resuelve antes de leerlo, cinco comprobaciones antes de comprar y los precios del material completo desde el 11/01/2027.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/como-aprovechar-muestras-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a39&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #temarioOGC",
+   "pie_ig": "Publicidad · Cuatro muestras del material de Organización y Gestión Comercial (OGC), en formato incompleto y previo registro. Así se aprovechan en una tarde.\n\nEn el carrusel: qué incluye cada muestra, en qué orden trabajarlas, por qué el supuesto de aduanas se resuelve antes de leerlo, cinco comprobaciones antes de comprar y los precios del material completo.\n\nEl artículo completo está en el enlace de la biografía.\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #temarioOGC",
+   "pie_fb": "Publicidad · Cuatro muestras del material de Organización y Gestión Comercial (OGC), en formato incompleto y previo registro. Así se aprovechan en una tarde.\n\nEn el carrusel: qué incluye cada muestra, en qué orden trabajarlas, por qué el supuesto de aduanas se resuelve antes de leerlo, cinco comprobaciones antes de comprar y los precios del material completo.\n\nEl artículo completo: https://organizacionygestioncomercial.es/blog/como-aprovechar-muestras-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a39&utm_content=feed\n\n\n#oposicionesOGC #organizacionygestioncomercial #oposicionesFP #oposicionesdocentes #temarioOGC",
    "enlace": "https://organizacionygestioncomercial.es/blog/como-aprovechar-muestras-ogc/?utm_source=facebook&utm_medium=social&utm_campaign=blog_a39&utm_content=feed",
    "retenida": "Artículo guardado en reserva: el blog pasa a 1 artículo por semana (Vicente, 10/12/2026)"
   },
