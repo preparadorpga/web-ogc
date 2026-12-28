@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-27T18:13:42.185Z",
+  "fecha": "2026-12-28T22:58:11.218Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2026-12-28T13:06:04+0000",
+        "texto": "7 de 10 puntos son conocimientos actualizados y en profundid",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-12-25T17:44:35+0000",
         "texto": "Región de Murcia 2027: ya está convocada. La Orden de 18 de ",
@@ -32,21 +39,22 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0
-      },
-      {
-        "fecha": "2026-12-16T21:23:21+0000",
-        "texto": "9 errores que más puntos quitan en el supuesto de comercio e",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
       }
     ]
   },
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 6,
-    "publicaciones": 18,
+    "publicaciones": 19,
     "ultimas": [
+      {
+        "fecha": "2026-12-28T13:06:01+0000",
+        "tipo": "IMAGE",
+        "texto": "7 de 10 puntos son conocimientos actualizados y en profundid",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/p/DhfkeHHpSl3/"
+      },
       {
         "fecha": "2026-12-25T17:44:21+0000",
         "tipo": "CAROUSEL_ALBUM",
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/reel/DhI2DfrMXsa/"
-      },
-      {
-        "fecha": "2026-12-16T21:23:18+0000",
-        "tipo": "IMAGE",
-        "texto": "9 errores que más puntos quitan en el supuesto de comercio e",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/p/DhBj2mSACci/"
       }
     ]
   },
@@ -277,6 +277,11 @@
     },
     {
       "dia": "2026-12-27",
+      "ig": 6,
+      "fb": 0
+    },
+    {
+      "dia": "2026-12-28",
       "ig": 6,
       "fb": 0
     }
