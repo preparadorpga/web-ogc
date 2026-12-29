@@ -2,7 +2,7 @@
  "formato": 1,
  "plugin": "ogc-paginas",
  "version": "2.3.1",
- "generado": "2026-12-29T19:16:40+01:00",
+ "generado": "2026-12-29T19:19:15+01:00",
  "protegidas": [
   "",
   "my-services",
@@ -4941,10 +4941,10 @@
    },
    "sameAs": [
     "https://www.instagram.com/preparadorogc/",
-    "https://www.facebook.com/profile.php?id=61596312638510"
+    "https://www.facebook.com/61596312638510"
    ]
   },
-  "hash": "ac40aab6132aae8205a576ff0110b7c82a8c406579fa5e8a34b8b4a19f214674"
+  "hash": "9113a9a9e1ff3a99fb5fe6b3e81defbb1d009285185b64978e94f036b8ffba36"
  },
  "analitica": {
   "meta_pixel_id": "1913990389771105",
@@ -4953,7 +4953,7 @@
   ],
   "politica_cookies": "/cookies/"
  },
- "serie": 1798568200,
- "fecha_unix": 1798568200,
- "fecha": "2026-12-29T19:16:40+01:00"
+ "serie": 1798568355,
+ "fecha_unix": 1798568355,
+ "fecha": "2026-12-29T19:19:15+01:00"
 }
