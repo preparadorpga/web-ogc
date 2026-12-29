@@ -1,14 +1,14 @@
 {
  "tipo": "ogc-paginas-plugin",
  "plugin": "ogc-paginas",
- "version": "2.3.1",
- "zip": "ogc-paginas-2.3.1.zip",
- "sha256": "85dc4457d0c455032f875dddccab6747cd8190fc14b83f2ef89ae009f75d8580",
- "bytes": 2230918,
- "fecha_unix": 1798568200,
- "fecha": "2026-12-29T19:16:40+01:00",
+ "version": "2.3.2",
+ "zip": "ogc-paginas-2.3.2.zip",
+ "sha256": "e7f126ca437c62c1cdf2fe93d76dbc266dd118d7dce6bf151b97969393afb6c2",
+ "bytes": 2231137,
+ "fecha_unix": 1798568777,
+ "fecha": "2026-12-29T19:26:17+01:00",
  "requiere_wp": "6.0",
  "requiere_php": "7.4",
  "probado_wp": "6.8",
- "notas": "OGC Páginas 2.3.1. Actualización firmada por Preparador OGC."
+ "notas": "OGC Páginas 2.3.2. Actualización firmada por Preparador OGC."
 }
