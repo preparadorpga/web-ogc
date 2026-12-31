@@ -1,11 +1,11 @@
 {
  "tipo": "ogc-materiales",
  "formato": 1,
- "serie": 1798568249,
- "fecha_unix": 1798568249,
- "fecha": "2026-12-29T19:17:29+01:00",
+ "serie": 1798746678,
+ "fecha_unix": 1798746678,
+ "fecha": "2026-12-31T20:51:18+01:00",
  "clave_id": "a3d210574e6a6c7c",
- "version_productos": "2026-12-26",
+ "version_productos": "2026-12-31",
  "productos": {
   "temario": {
    "nombre": "Temario completo OGC (71 temas, PDF)",
@@ -119,7 +119,9 @@
     "temario",
     "supuestos",
     "programacion",
-    "plan_estudio"
+    "plan_estudio",
+    "guia_estudio",
+    "normativa"
    ]
   },
   "pack_clases": {
@@ -127,13 +129,19 @@
    "incluye": [
     "temario",
     "supuestos",
-    "programacion"
+    "programacion",
+    "plan_estudio",
+    "guia_estudio",
+    "normativa"
    ]
   },
   "pack_programacion": {
    "nombre": "Pack Programación OGC (6 programaciones modelo + 5 h: 4 h de corrección de la programación y 1 h de clase individual)",
    "incluye": [
-    "programacion"
+    "programacion",
+    "plan_estudio",
+    "guia_estudio",
+    "normativa"
    ]
   },
   "plan_estudio": {
@@ -141,6 +149,20 @@
    "carpeta_zip": "plan_de_estudio",
    "archivos": [
     "estrategia/Plan_de_estudio_OGC_32_temas.pdf"
+   ]
+  },
+  "guia_estudio": {
+   "nombre": "Guía de estudio OGC 2026-2027: método y técnicas (PDF)",
+   "carpeta_zip": "guia_de_estudio",
+   "archivos": [
+    "estrategia/Guia_de_estudio_OGC_2026-2027.pdf"
+   ]
+  },
+  "normativa": {
+   "nombre": "Normativa OGC 2026-2027: programación didáctica y temas (PDF)",
+   "carpeta_zip": "normativa",
+   "archivos": [
+    "estrategia/Normativa_OGC_2026-2027.pdf"
    ]
   }
  },
@@ -3642,6 +3664,108 @@
     ]
    },
    "novedades": "Nuria, te dejo en tu zona de descargas el Plan de estudio OGC: los 32 temas que más rentan y, al lado de cada uno, la práctica que conviene repasar a la vez. No hace falta hacerlo perfecto: hace falta hacerlo cada semana. Sigue el orden del plan, marca lo que vayas cerrando y verás cómo el temario deja de ser una montaña. Cualquier duda, me escribes. ¡Vamos a por ello! Vicente"
+  },
+  {
+   "ruta": "estrategia/Guia_de_estudio_OGC_2026-2027.pdf",
+   "tipo": "pdf",
+   "blob": "b/b82c06b3b2d8c8f20ef77b7f454d5e7d.bin",
+   "bytes": 358851,
+   "sha256": "204839d96671826cb48c1164af51ac49217441888f5ee29a265d687888505de3",
+   "bytes_cifrado": 358884,
+   "sha256_cifrado": "7e3edec3961378a71e7f1454d1b9b5cdd7b0352203b96fd644bc1eb321d917aa",
+   "origen_sha256": "ab6f53c310f1306ee09e5ebe697a25f8e704c2005e7dc1c4498e85403a01b8ce",
+   "actualizado": "2026-12-31",
+   "mapa": {
+    "xref": 357220,
+    "size": 73,
+    "raiz": "1 0 R",
+    "encrypt": "72 0 R",
+    "id": "[<ce0d02053f8b2deb750d815c24ea280f><ce0d02053f8b2deb750d815c24ea280f>]",
+    "formato": 1,
+    "clave": "44e5166b18a4ce6acfd61f20e66e0222eef6ea858596d32e58da4cd394eec802",
+    "paginas": 6,
+    "logo": [
+     600,
+     306
+    ],
+    "sellos": [
+     {
+      "obj": 14,
+      "gen": 0,
+      "caja": [
+       0.0,
+       0.0,
+       595.91998,
+       841.91998
+      ],
+      "rot": 0,
+      "paginas": 1
+     },
+     {
+      "obj": 26,
+      "gen": 0,
+      "caja": [
+       0.0,
+       0.0,
+       595.91998,
+       842.88
+      ],
+      "rot": 0,
+      "paginas": 5
+     }
+    ]
+   }
+  },
+  {
+   "ruta": "estrategia/Normativa_OGC_2026-2027.pdf",
+   "tipo": "pdf",
+   "blob": "b/85d7f5c9b5615bbdaa3da5f1e224a4f4.bin",
+   "bytes": 957340,
+   "sha256": "5532f8c2ce0beebf38990d6d4a56bd6fa8cf9ff3cf38085ea864e0ab793d1680",
+   "bytes_cifrado": 957373,
+   "sha256_cifrado": "52acfef8e88394ce9cf53fd70dbe7f728dfe162256894e65ef30e4e1403ac792",
+   "origen_sha256": "16ea8183b9ea28d91be78c145685ca45a7b2eaa96bbec79852d7444404a73cb9",
+   "actualizado": "2026-12-31",
+   "mapa": {
+    "xref": 950906,
+    "size": 313,
+    "raiz": "1 0 R",
+    "encrypt": "312 0 R",
+    "id": "[<b1c1e3e4146309c843edc50db0925556><b1c1e3e4146309c843edc50db0925556>]",
+    "formato": 1,
+    "clave": "8f37da91fb72116abe0690753907fb29f49a369e233d865d79d6abae941ad4ac",
+    "paginas": 59,
+    "logo": [
+     600,
+     306
+    ],
+    "sellos": [
+     {
+      "obj": 67,
+      "gen": 0,
+      "caja": [
+       0.0,
+       0.0,
+       595.91998,
+       841.91998
+      ],
+      "rot": 0,
+      "paginas": 1
+     },
+     {
+      "obj": 79,
+      "gen": 0,
+      "caja": [
+       0.0,
+       0.0,
+       595.91998,
+       842.88
+      ],
+      "rot": 0,
+      "paginas": 58
+     }
+    ]
+   }
   }
  ],
  "muestras": [
