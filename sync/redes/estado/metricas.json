@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-30T20:28:53.435Z",
+  "fecha": "2026-12-31T20:12:13.291Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2026-12-31T17:44:55+0000",
+        "texto": "Crédito documentario: los plazos que se preguntan\n\n1) 5 días",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-12-28T13:06:04+0000",
         "texto": "7 de 10 puntos son conocimientos actualizados y en profundid",
@@ -32,21 +39,22 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0
-      },
-      {
-        "fecha": "2026-12-19T17:18:10+0000",
-        "texto": "Opositar a Organización y Gestión Comercial (OGC): expectati",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
       }
     ]
   },
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 6,
-    "publicaciones": 19,
+    "publicaciones": 20,
     "ultimas": [
+      {
+        "fecha": "2026-12-31T17:44:20+0000",
+        "tipo": "VIDEO",
+        "texto": "Crédito documentario: los plazos que se preguntan\n\n1) 5 días",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/reel/DhnyrO3yyUa/"
+      },
       {
         "fecha": "2026-12-28T13:06:01+0000",
         "tipo": "IMAGE",
@@ -78,14 +86,6 @@
         "me_gusta": 0,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/reel/DhQneMXJlAp/"
-      },
-      {
-        "fecha": "2026-12-19T17:17:42+0000",
-        "tipo": "VIDEO",
-        "texto": "Opositar a Organización y Gestión Comercial (OGC): expectati",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/reel/DhI2DfrMXsa/"
       }
     ]
   },
@@ -292,6 +292,11 @@
     },
     {
       "dia": "2026-12-30",
+      "ig": 6,
+      "fb": 0
+    },
+    {
+      "dia": "2026-12-31",
       "ig": 6,
       "fb": 0
     }

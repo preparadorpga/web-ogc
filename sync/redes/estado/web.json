@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-30T20:28:57.685Z",
+  "fecha": "2026-12-31T20:12:15.934Z",
   "paginas": {
     "/": 200,
     "/tienda/": 200,
@@ -11,6 +11,11 @@
   "estado": "ok",
   "errores": [],
   "blog": [
+    {
+      "titulo": "Convocatorias docentes de 2027: qué comunidades suelen publicar en enero, febrero y marzo",
+      "enlace": "https://organizacionygestioncomercial.es/blog/calendario-convocatorias-oposiciones-docentes-2027/",
+      "fecha": "2026-12-31T08:00:00.000Z"
+    },
     {
       "titulo": "Oposiciones de OGC en Murcia 2027: convocatoria publicada con 22 plazas",
       "enlace": "https://organizacionygestioncomercial.es/blog/convocatoria-oposiciones-ogc-murcia-2027-borm/",
@@ -30,11 +35,6 @@
       "titulo": "Oposiciones de OGC en la Comunitat Valenciana 2027: convocatoria e inscripción",
       "enlace": "https://organizacionygestioncomercial.es/blog/convocatoria-oposiciones-ogc-comunitat-valenciana-2027-inscripcion/",
       "fecha": "2026-12-15T18:30:00.000Z"
-    },
-    {
-      "titulo": "Oposiciones de OGC en Murcia 2027: 22 plazas en el reparto provisional",
-      "enlace": "https://organizacionygestioncomercial.es/blog/plazas-ogc-murcia-2027-reparto-provisional/",
-      "fecha": "2026-12-11T17:00:00.000Z"
     }
   ]
 }
