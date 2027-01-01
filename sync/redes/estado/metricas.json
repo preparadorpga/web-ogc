@@ -1,10 +1,17 @@
 {
-  "fecha": "2026-12-31T20:12:13.291Z",
+  "fecha": "2027-01-01T20:28:25.357Z",
   "errores": [],
   "facebook": {
     "seguidores": 0,
     "me_gusta_pagina": 0,
     "ultimas": [
+      {
+        "fecha": "2027-01-01T17:43:49+0000",
+        "texto": "¡Feliz 2027! Gracias por acompañarnos en nuestro primer año:",
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
       {
         "fecha": "2026-12-31T17:44:55+0000",
         "texto": "Crédito documentario: los plazos que se preguntan\n\n1) 5 días",
@@ -32,21 +39,22 @@
         "reacciones": 0,
         "comentarios": 0,
         "compartidos": 0
-      },
-      {
-        "fecha": "2026-12-22T17:44:19+0000",
-        "texto": "Importas en FCA: ¿en qué orden se calcula?\n\n1) El seguro: su",
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
       }
     ]
   },
   "instagram": {
     "usuario": "preparadorogc",
     "seguidores": 6,
-    "publicaciones": 20,
+    "publicaciones": 21,
     "ultimas": [
+      {
+        "fecha": "2027-01-01T17:43:38+0000",
+        "tipo": "CAROUSEL_ALBUM",
+        "texto": "¡Feliz 2027! Gracias por acompañarnos en nuestro primer año:",
+        "me_gusta": 0,
+        "comentarios": 0,
+        "enlace": "https://www.instagram.com/p/DhqXbx9Ebr_/"
+      },
       {
         "fecha": "2026-12-31T17:44:20+0000",
         "tipo": "VIDEO",
@@ -78,14 +86,6 @@
         "me_gusta": 2,
         "comentarios": 0,
         "enlace": "https://www.instagram.com/p/DhVw-Z-ngLt/"
-      },
-      {
-        "fecha": "2026-12-22T17:43:56+0000",
-        "tipo": "VIDEO",
-        "texto": "Importas en FCA: ¿en qué orden se calcula?\n\n1) El seguro: su",
-        "me_gusta": 0,
-        "comentarios": 0,
-        "enlace": "https://www.instagram.com/reel/DhQneMXJlAp/"
       }
     ]
   },
@@ -297,6 +297,11 @@
     },
     {
       "dia": "2026-12-31",
+      "ig": 6,
+      "fb": 0
+    },
+    {
+      "dia": "2027-01-01",
       "ig": 6,
       "fb": 0
     }
